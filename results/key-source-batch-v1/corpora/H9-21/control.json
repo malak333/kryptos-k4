@@ -1,0 +1,71 @@
+{
+ "A": {
+  "config": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+  "planted_word_offset": 1074,
+  "hyphen_word_index": 1104,
+  "results": {
+   "adjacent": {
+    "words": 5000,
+    "cli_full_matches": 1,
+    "cli_top": [
+     {
+      "offset": 1074,
+      "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+      "matches": 24
+     },
+     {
+      "offset": 1140,
+      "tableau": "standard variant-beaufort pt=standard ct=standard key=pt",
+      "matches": 7
+     },
+     {
+      "offset": 1342,
+      "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos key=pt",
+      "matches": 7
+     }
+    ],
+    "py_score_at_planted": 24,
+    "py_hist_equals_cli": true
+   },
+   "none": {
+    "words": 5001,
+    "cli_full_matches": 0,
+    "cli_top": [
+     {
+      "offset": 1075,
+      "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+      "matches": 14
+     },
+     {
+      "offset": 1074,
+      "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+      "matches": 10
+     },
+     {
+      "offset": 1141,
+      "tableau": "standard variant-beaufort pt=standard ct=standard key=pt",
+      "matches": 7
+     }
+    ],
+    "py_score_at_planted": 10,
+    "py_hist_equals_cli": true
+   }
+  },
+  "passed": true
+ },
+ "B": {
+  "config": "quagmire-ii vigenere pt=standard ct=kryptos key=ct",
+  "planted_word_offset": 32487,
+  "synthetic_ct": "CZFXRAJQJUMNNVBNVUMSVBTVTMASJEFDVPFQUVEXOVACRASTTLMULUTFIGOOBVUBOHBOUUPLSVUOEYRINXLKMTDDOTGLVEBSO",
+  "full_score_configs": [
+   [
+    "quagmire-ii vigenere pt=standard ct=kryptos key=ct",
+    32487
+   ]
+  ],
+  "score_at_planted": 24,
+  "decrypt_round_trip": true,
+  "passed": true
+ },
+ "passed": true
+}

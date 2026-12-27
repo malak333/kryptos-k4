@@ -250,8 +250,8 @@ or transposed is not covered.
 Preregistration: `experiments/key-source-batch/preregistration.md`, committed
 before scoring. Results: `results/key-source-batch-v1/summary.md`.
 
-Twenty-two specific hypotheses were registered; the 18 that need no download
-were scored. Each scorer recovered planted keys at 24/24 first, and an
+Twenty-two specific hypotheses were registered and 21 were scored. Downloaded
+corpora were pinned by SHA-256 before scoring. Each scorer recovered planted keys at 24/24 first, and an
 independent verifier re-implemented every check. None reproduces all 24
 anchor letters, and every best partial score is at chance.
 
@@ -271,10 +271,15 @@ anchor letters, and every best partial score is at chance.
 - **Sculpture and layout.** Morse-plate and CIA-inscription keys; keyed
   columnar at widths 9–16; sculpture-phrase Quagmire alphabets; the carved
   panel layout; K3-style rotations of `?` plus K4.
+- **Corpus keys.** 27 routes combined with the eight v1 running-key corpora
+  (553 million configurations, best 11/24 against 0.24 expected); a running
+  key from any German prose, by trigram test on Fontane's *Effi Briest* (0 of
+  8,103 tableaux compatible); word-initial keys from K1–K3 and Carter (best
+  7/24).
 
 Limits: two- and four-square with two different squares, and Hill combined
-with a transposition, are not covered. H9-18 to H9-21 need downloaded corpora
-and are registered but not yet scored.
+with a transposition, are not covered. H9-19 (the German 1989 travel
+regulation) is not scored, because its registered source needs a login.
 
 ## Lessons
 

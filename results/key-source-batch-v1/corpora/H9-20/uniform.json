@@ -1,0 +1,27 @@
+{
+ "cli_uniform_samples": 200000,
+ "cli_pass_rate": 0.0,
+ "cli_passes": 0,
+ "cli_rule_of_three_95_upper": 1.5e-05,
+ "mc_samples": 20000000,
+ "mc_passes": 49,
+ "mc_pass_rate": 2.45e-06,
+ "mc_seed": 20261227,
+ "mc_uniform_median": -12.268064160497808,
+ "dp_exact_bounds": {
+  "lower_bound": 2.4218003756040633e-06,
+  "upper_bound": 2.5444297726023956e-06,
+  "bin_width": 0.01,
+  "mass_check": [
+   0.9999999999999998,
+   0.9999999999999998
+  ]
+ },
+ "expected_compatible_cli": 0.0,
+ "expected_compatible_mc": 0.019852349999999998,
+ "expected_compatible_dp_bounds": [
+  0.019623848443519724,
+  0.020617514447397213
+ ],
+ "expected_compatible_upper95_from_cli_samples": 0.121545
+}

@@ -1,0 +1,962 @@
+[
+ {
+  "label": "quagmire-iv beaufort pt=shadow ct=invisible key=ct",
+  "cli_fragments": [
+   "AGENNOCHALSIC",
+   "TAUFEINRICH"
+  ],
+  "want": [
+   "AGENNOCHALSIC",
+   "TAUFEINRICH"
+  ],
+  "match": true,
+  "cli_score": -6.84141159239671,
+  "my_score": -6.84141159239671,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=berlin ct=howardcarter key=ct",
+  "cli_fragments": [
+   "ITHAKAMMITANN",
+   "SGESPRAECHF"
+  ],
+  "want": [
+   "ITHAKAMMITANN",
+   "SGESPRAECHF"
+  ],
+  "match": true,
+  "cli_score": -7.937457753081334,
+  "my_score": -7.937457753081334,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=undergruund key=pt",
+  "cli_fragments": [
+   "ALSCRAMPASVON",
+   "HRICHTBRACH"
+  ],
+  "want": [
+   "ALSCRAMPASVON",
+   "HRICHTBRACH"
+  ],
+  "match": true,
+  "cli_score": -7.689213685903636,
+  "my_score": -7.689213685903636,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=enigma ct=shadow key=ct",
+  "cli_fragments": [
+   "ICHTVIELZUBED",
+   "RUEHERABGER"
+  ],
+  "want": [
+   "ICHTVIELZUBED",
+   "RUEHERABGER"
+  ],
+  "match": true,
+  "cli_score": -7.456324663295493,
+  "my_score": -7.456324663295493,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=urania ct=sanborn key=ct",
+  "cli_fragments": [
+   "ARALLESUNDNUN",
+   "SCHICKTERMI"
+  ],
+  "want": [
+   "ARALLESUNDNUN",
+   "SCHICKTERMI"
+  ],
+  "match": true,
+  "cli_score": -6.945166639482406,
+  "my_score": -6.945166639482406,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iii beaufort pt=sanborn ct=sanborn key=pt",
+  "cli_fragments": [
+   "NNSINKTMANEIN",
+   "REDASKENNIC"
+  ],
+  "want": [
+   "NNSINKTMANEIN",
+   "REDASKENNIC"
+  ],
+  "match": true,
+  "cli_score": -7.28609878255372,
+  "my_score": -7.28609878255372,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=weltzeituhr ct=alexanderplatz key=ct",
+  "cli_fragments": [
+   "HOENERUNDEFFI",
+   "GEFUEHLDASR"
+  ],
+  "want": [
+   "HOENERUNDEFFI",
+   "GEFUEHLDASR"
+  ],
+  "match": true,
+  "cli_score": -7.066570374632316,
+  "my_score": -7.066570374632316,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=berlinwall ct=eastnortheast key=pt",
+  "cli_fragments": [
+   "HUEBLERBEGLEI",
+   "WARWIEBENOM"
+  ],
+  "want": [
+   "HUEBLERBEGLEI",
+   "WARWIEBENOM"
+  ],
+  "match": true,
+  "cli_score": -7.17513977823216,
+  "my_score": -7.17513977823216,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=northeast ct=berlinclock key=pt",
+  "cli_fragments": [
+   "BEVIELLEICHTD",
+   "IESEBEMERKU"
+  ],
+  "want": [
+   "BEVIELLEICHTD",
+   "IESEBEMERKU"
+  ],
+  "match": true,
+  "cli_score": -6.958317407083802,
+  "my_score": -6.958317407083802,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=weltzeituhr ct=scheidt key=ct",
+  "cli_fragments": [
+   "KAUFMEINEREHR",
+   "ENERSTENWOR"
+  ],
+  "want": [
+   "KAUFMEINEREHR",
+   "ENERSTENWOR"
+  ],
+  "match": true,
+  "cli_score": -6.727801870616996,
+  "my_score": -6.727801870616996,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=kryptos ct=iqlusion key=ct",
+  "cli_fragments": [
+   "IEGUTENWOHNUN",
+   "ENISTSCHONR"
+  ],
+  "want": [
+   "IEGUTENWOHNUN",
+   "ENISTSCHONR"
+  ],
+  "match": true,
+  "cli_score": -7.1377542297407075,
+  "my_score": -7.1377542297407075,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-i beaufort pt=northeast ct=standard key=ct",
+  "cli_fragments": [
+   "TSAGTESIEZUDE",
+   "PLAUDERFUSS"
+  ],
+  "want": [
+   "TSAGTESIEZUDE",
+   "PLAUDERFUSS"
+  ],
+  "match": true,
+  "cli_score": -7.446958073393576,
+  "my_score": -7.446958073393576,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=langley ct=northeast key=ct",
+  "cli_fragments": [
+   "NNIEWARINDERL",
+   "SROSWITHAGE"
+  ],
+  "want": [
+   "NNIEWARINDERL",
+   "SROSWITHAGE"
+  ],
+  "match": true,
+  "cli_score": -7.335622023622402,
+  "my_score": -7.335622023622402,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=egypt ct=carter key=ct",
+  "cli_fragments": [
+   "UERLICHVIELZE",
+   "STOERTWORDE"
+  ],
+  "want": [
+   "UERLICHVIELZE",
+   "STOERTWORDE"
+  ],
+  "match": true,
+  "cli_score": -7.458562116149153,
+  "my_score": -7.458562116149153,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=worldclock ct=layertwo key=pt",
+  "cli_fragments": [
+   "NEMFORTICHNAE",
+   "STEICHBESSE"
+  ],
+  "want": [
+   "NEMFORTICHNAE",
+   "STEICHBESSE"
+  ],
+  "match": true,
+  "cli_score": -7.120772273223423,
+  "my_score": -7.120772273223423,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=layertwo ct=tutankhamun key=ct",
+  "cli_fragments": [
+   "AOBENFEHLTENO",
+   "HENEINDRUCK"
+  ],
+  "want": [
+   "AOBENFEHLTENO",
+   "HENEINDRUCK"
+  ],
+  "match": true,
+  "cli_score": -7.390367941368874,
+  "my_score": -7.390367941368874,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=iqlusion ct=shadow key=pt",
+  "cli_fragments": [
+   "ASSOLLDASHEIS",
+   "HULDENHATAB"
+  ],
+  "want": [
+   "ASSOLLDASHEIS",
+   "HULDENHATAB"
+  ],
+  "match": true,
+  "cli_score": -7.3527668243765,
+  "my_score": -7.3527668243765,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=memory ct=howardcarter key=pt",
+  "cli_fragments": [
+   "DUDIREINEFFIN",
+   "ESAERGERTMI"
+  ],
+  "want": [
+   "DUDIREINEFFIN",
+   "ESAERGERTMI"
+  ],
+  "match": true,
+  "cli_score": -7.274560194290878,
+  "my_score": -7.274560194290878,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=invisible ct=weltzeituhr key=ct",
+  "cli_fragments": [
+   "ORFBENUTZTHAT",
+   "AUFDERBAHNS"
+  ],
+  "want": [
+   "ORFBENUTZTHAT",
+   "AUFDERBAHNS"
+  ],
+  "match": true,
+  "cli_score": -8.16670831715586,
+  "my_score": -8.16670831715586,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=layertwo ct=berlinclock key=ct",
+  "cli_fragments": [
+   "SISTESWARUMIC",
+   "ASTETDASIST"
+  ],
+  "want": [
+   "SISTESWARUMIC",
+   "ASTETDASIST"
+  ],
+  "match": true,
+  "cli_score": -6.987440301581796,
+  "my_score": -6.987440301581796,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=berlinwall ct=enigma key=pt",
+  "cli_fragments": [
+   "TALLESAUSICHW",
+   "DAVORUNDICH"
+  ],
+  "want": [
+   "TALLESAUSICHW",
+   "DAVORUNDICH"
+  ],
+  "match": true,
+  "cli_score": -6.699842462986591,
+  "my_score": -6.699842462986591,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=scheidt ct=urania key=ct",
+  "cli_fragments": [
+   "RBLEIBTUEBRIG",
+   "ERHERRERGIL"
+  ],
+  "want": [
+   "RBLEIBTUEBRIG",
+   "ERHERRERGIL"
+  ],
+  "match": true,
+  "cli_score": -7.761619719377782,
+  "my_score": -7.761619719377782,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=eastnortheast ct=egypt key=pt",
+  "cli_fragments": [
+   "URUECKKAMERGA",
+   "EUNDORDNETE"
+  ],
+  "want": [
+   "URUECKKAMERGA",
+   "EUNDORDNETE"
+  ],
+  "match": true,
+  "cli_score": -7.936415120779522,
+  "my_score": -7.936415120779522,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=invisible ct=berlin key=pt",
+  "cli_fragments": [
+   "WARENSCHONHEL",
+   "ESCHNEEMASS"
+  ],
+  "want": [
+   "WARENSCHONHEL",
+   "ESCHNEEMASS"
+  ],
+  "match": true,
+  "cli_score": -7.146320554526272,
+  "my_score": -7.146320554526272,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=undergruund ct=carter key=ct",
+  "cli_fragments": [
+   "ISTDASSCHRECK",
+   "TUNDDASSESS"
+  ],
+  "want": [
+   "ISTDASSCHRECK",
+   "TUNDDASSESS"
+  ],
+  "match": true,
+  "cli_score": -6.350309526927385,
+  "my_score": -6.350309526927385,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-ii variant-beaufort pt=standard ct=abscissa key=ct",
+  "cli_fragments": [
+   "HMSEHRWAHRSCH",
+   "ENPULSGEFUE"
+  ],
+  "want": [
+   "HMSEHRWAHRSCH",
+   "ENPULSGEFUE"
+  ],
+  "match": true,
+  "cli_score": -8.242214369778049,
+  "my_score": -8.242214369778049,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=alexanderplatz ct=langley key=ct",
+  "cli_fragments": [
+   "REINSCHWACHER",
+   "NDFREUDEWAE"
+  ],
+  "want": [
+   "REINSCHWACHER",
+   "NDFREUDEWAE"
+  ],
+  "match": true,
+  "cli_score": -7.1993509378528895,
+  "my_score": -7.1993509378528895,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=clock ct=palimpsest key=pt",
+  "cli_fragments": [
+   "SORDERINDERMA",
+   "NDERTUNDZUG"
+  ],
+  "want": [
+   "SORDERINDERMA",
+   "NDERTUNDZUG"
+  ],
+  "match": true,
+  "cli_score": -6.679668948335758,
+  "my_score": -6.679668948335758,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=scheidt ct=iqlusion key=pt",
+  "cli_fragments": [
+   "LTINNSTETTENV",
+   "PENHINAUFUN"
+  ],
+  "want": [
+   "LTINNSTETTENV",
+   "PENHINAUFUN"
+  ],
+  "match": true,
+  "cli_score": -7.0266144806782,
+  "my_score": -7.0266144806782,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-i vigenere pt=pyramid ct=standard key=ct",
+  "cli_fragments": [
+   "CHLOSGANZNACH",
+   "ENNAUCHBEIE"
+  ],
+  "want": [
+   "CHLOSGANZNACH",
+   "ENNAUCHBEIE"
+  ],
+  "match": true,
+  "cli_score": -7.756413977392759,
+  "my_score": -7.756413977392759,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=sanborn ct=palimpsest key=pt",
+  "cli_fragments": [
+   "FIWURDEROTUND",
+   "TWIEICHDIRS"
+  ],
+  "want": [
+   "FIWURDEROTUND",
+   "TWIEICHDIRS"
+  ],
+  "match": true,
+  "cli_score": -7.392490946343036,
+  "my_score": -7.392490946343036,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=berlinclock ct=cairo key=ct",
+  "cli_fragments": [
+   "ZUNAECHSTSCHW",
+   "DREIWOCHENU"
+  ],
+  "want": [
+   "ZUNAECHSTSCHW",
+   "DREIWOCHENU"
+  ],
+  "match": true,
+  "cli_score": -7.249557911417355,
+  "my_score": -7.249557911417355,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=langley ct=clock key=ct",
+  "cli_fragments": [
+   "RHOLTEINNSTET",
+   "ECKLICHETAG"
+  ],
+  "want": [
+   "RHOLTEINNSTET",
+   "ECKLICHETAG"
+  ],
+  "match": true,
+  "cli_score": -6.964226907801138,
+  "my_score": -6.964226907801138,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=eastnortheast ct=scheidt key=pt",
+  "cli_fragments": [
+   "HOHERAEDERUND",
+   "NGEWOEHNTAB"
+  ],
+  "want": [
+   "HOHERAEDERUND",
+   "NGEWOEHNTAB"
+  ],
+  "match": true,
+  "cli_score": -7.188602069773474,
+  "my_score": -7.188602069773474,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=memory ct=tutankhamun key=ct",
+  "cli_fragments": [
+   "DRENIEBINICHD",
+   "NOCHKEINEVI"
+  ],
+  "want": [
+   "DRENIEBINICHD",
+   "NOCHKEINEVI"
+  ],
+  "match": true,
+  "cli_score": -6.883014633743434,
+  "my_score": -6.883014633743434,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=howardcarter ct=layertwo key=ct",
+  "cli_fragments": [
+   "DIEVORLAEUFIG",
+   "ENUNDSAHDAS"
+  ],
+  "want": [
+   "DIEVORLAEUFIG",
+   "ENUNDSAHDAS"
+  ],
+  "match": true,
+  "cli_score": -7.459280610194456,
+  "my_score": -7.459280610194456,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=eastnortheast ct=mengenlehreuhr key=pt",
+  "cli_fragments": [
+   "TGEHEEFFIHATT",
+   "HNTUNDDIEAU"
+  ],
+  "want": [
+   "TGEHEEFFIHATT",
+   "HNTUNDDIEAU"
+  ],
+  "match": true,
+  "cli_score": -7.407756733990216,
+  "my_score": -7.407756733990216,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=shadow key=pt",
+  "cli_fragments": [
+   "VERDROSSBALDN",
+   "ACHAMANDERE"
+  ],
+  "want": [
+   "VERDROSSBALDN",
+   "ACHAMANDERE"
+  ],
+  "match": true,
+  "cli_score": -7.603474956982422,
+  "my_score": -7.603474956982422,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=memory ct=undergruund key=ct",
+  "cli_fragments": [
+   "ICHTUNDWASFRA",
+   "NDKELLNERDA"
+  ],
+  "want": [
+   "ICHTUNDWASFRA",
+   "NDKELLNERDA"
+  ],
+  "match": true,
+  "cli_score": -7.406458832203036,
+  "my_score": -7.406458832203036,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=compass ct=kryptos key=pt",
+  "cli_fragments": [
+   "DENNAEHTISCHA",
+   "LOSSAUFBREC"
+  ],
+  "want": [
+   "DENNAEHTISCHA",
+   "LOSSAUFBREC"
+  ],
+  "match": true,
+  "cli_score": -7.340876330010991,
+  "my_score": -7.340876330010991,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=berlinclock ct=giza key=ct",
+  "cli_fragments": [
+   "NKEWIRBLEIBEN",
+   "ENNATUERLIC"
+  ],
+  "want": [
+   "NKEWIRBLEIBEN",
+   "ENNATUERLIC"
+  ],
+  "match": true,
+  "cli_score": -7.400488133076711,
+  "my_score": -7.400488133076711,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=berlin ct=sanborn key=pt",
+  "cli_fragments": [
+   "RFRAUVONBRIES",
+   "LAGENUNDALS"
+  ],
+  "want": [
+   "RFRAUVONBRIES",
+   "LAGENUNDALS"
+  ],
+  "match": true,
+  "cli_score": -6.9402227755943855,
+  "my_score": -6.9402227755943855,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=sanborn ct=northeast key=pt",
+  "cli_fragments": [
+   "TSCHLIESSLICH",
+   "DENUNDGEGEN"
+  ],
+  "want": [
+   "TSCHLIESSLICH",
+   "DENUNDGEGEN"
+  ],
+  "match": true,
+  "cli_score": -6.454058706815336,
+  "my_score": -6.454058706815336,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=palimpsest ct=eastnortheast key=ct",
+  "cli_fragments": [
+   "ENNDENWUNSCHE",
+   "HTHEIMLICHU"
+  ],
+  "want": [
+   "ENNDENWUNSCHE",
+   "HTHEIMLICHU"
+  ],
+  "match": true,
+  "cli_score": -6.83225492559245,
+  "my_score": -6.83225492559245,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=worldclock ct=alexanderplatz key=pt",
+  "cli_fragments": [
+   "RSONUNDWENNSI",
+   "OHABENSIESI"
+  ],
+  "want": [
+   "RSONUNDWENNSI",
+   "OHABENSIESI"
+  ],
+  "match": true,
+  "cli_score": -6.486175369779725,
+  "my_score": -6.486175369779725,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=kryptos ct=layertwo key=ct",
+  "cli_fragments": [
+   "AUNDWENNSIEDA",
+   "INTRATKAMIH"
+  ],
+  "want": [
+   "AUNDWENNSIEDA",
+   "INTRATKAMIH"
+  ],
+  "match": true,
+  "cli_score": -7.440491229891556,
+  "my_score": -7.440491229891556,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=tutankhamun ct=lucid key=ct",
+  "cli_fragments": [
+   "ASUNWENNICHEI",
+   "INKNOPPUNSO"
+  ],
+  "want": [
+   "ASUNWENNICHEI",
+   "INKNOPPUNSO"
+  ],
+  "match": true,
+  "cli_score": -8.026590288221517,
+  "my_score": -8.026590288221517,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=pyramid ct=enigma key=pt",
+  "cli_fragments": [
+   "ETTENUNDANNIE",
+   "DASSANNIEER"
+  ],
+  "want": [
+   "ETTENUNDANNIE",
+   "DASSANNIEER"
+  ],
+  "match": true,
+  "cli_score": -6.518210685388415,
+  "my_score": -6.518210685388415,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=shadow ct=kryptos key=ct",
+  "cli_fragments": [
+   "DERSEHENSWARG",
+   "ESTELLTEDIE"
+  ],
+  "want": [
+   "DERSEHENSWARG",
+   "ESTELLTEDIE"
+  ],
+  "match": true,
+  "cli_score": -6.651970147580879,
+  "my_score": -6.651970147580879,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=howardcarter ct=worldclock key=ct",
+  "cli_fragments": [
+   "ENNESDANNMORG",
+   "ADETESNICHT"
+  ],
+  "want": [
+   "ENNESDANNMORG",
+   "ADETESNICHT"
+  ],
+  "match": true,
+  "cli_score": -7.086003811095632,
+  "my_score": -7.086003811095632,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=layertwo ct=berlin key=pt",
+  "cli_fragments": [
+   "GEGESCHICHTEK",
+   "NDMEINEFRAU"
+  ],
+  "want": [
+   "GEGESCHICHTEK",
+   "NDMEINEFRAU"
+  ],
+  "match": true,
+  "cli_score": -6.599466547954959,
+  "my_score": -6.599466547954959,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=invisible ct=shadow key=ct",
+  "cli_fragments": [
+   "UNGIHRESHERRN",
+   "UNGDAHINGEH"
+  ],
+  "want": [
+   "UNGIHRESHERRN",
+   "UNGDAHINGEH"
+  ],
+  "match": true,
+  "cli_score": -7.561593908310786,
+  "my_score": -7.561593908310786,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=kryptos ct=langley key=pt",
+  "cli_fragments": [
+   "IGENTLICHNICH",
+   "SDERWAGENHI"
+  ],
+  "want": [
+   "IGENTLICHNICH",
+   "SDERWAGENHI"
+  ],
+  "match": true,
+  "cli_score": -6.419873573376632,
+  "my_score": -6.419873573376632,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=kryptos ct=memory key=pt",
+  "cli_fragments": [
+   "NIGPASSAGIERE",
+   "GESALSERMIT"
+  ],
+  "want": [
+   "NIGPASSAGIERE",
+   "GESALSERMIT"
+  ],
+  "match": true,
+  "cli_score": -7.622778369485189,
+  "my_score": -7.622778369485189,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=eastnortheast ct=lodestone key=pt",
+  "cli_fragments": [
+   "IEBEARMEFRAUU",
+   "SWITHAWASDE"
+  ],
+  "want": [
+   "IEBEARMEFRAUU",
+   "SWITHAWASDE"
+  ],
+  "match": true,
+  "cli_score": -7.989222646767857,
+  "my_score": -7.989222646767857,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=giza ct=lucid key=pt",
+  "cli_fragments": [
+   "CHESCHWAMMENZ",
+   "CHNACHSOWAS"
+  ],
+  "want": [
+   "CHESCHWAMMENZ",
+   "CHNACHSOWAS"
+  ],
+  "match": true,
+  "cli_score": -7.154125658344928,
+  "my_score": -7.154125658344928,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=lucid ct=enigma key=pt",
+  "cli_fragments": [
+   "RDNETEDANNAND",
+   "MMERBRINGED"
+  ],
+  "want": [
+   "RDNETEDANNAND",
+   "MMERBRINGED"
+  ],
+  "match": true,
+  "cli_score": -7.1917507492106605,
+  "my_score": -7.1917507492106605,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv variant-beaufort pt=cairo ct=undergruund key=pt",
+  "cli_fragments": [
+   "TWARMITTAGHER",
+   "MAPPEAUFDEM"
+  ],
+  "want": [
+   "TWARMITTAGHER",
+   "MAPPEAUFDEM"
+  ],
+  "match": true,
+  "cli_score": -8.137993023845407,
+  "my_score": -8.137993023845407,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv vigenere pt=egypt ct=urania key=pt",
+  "cli_fragments": [
+   "DIELAMPEKAMAU",
+   "ICHHALBDURC"
+  ],
+  "want": [
+   "DIELAMPEKAMAU",
+   "ICHHALBDURC"
+  ],
+  "match": true,
+  "cli_score": -8.135089093660639,
+  "my_score": -8.135089093660639,
+  "compatible": true,
+  "rank": 1
+ },
+ {
+  "label": "quagmire-iv beaufort pt=cairo ct=berlin key=ct",
+  "cli_fragments": [
+   "RFURCHEAUFFLO",
+   "CHNOCHSOGLU"
+  ],
+  "want": [
+   "RFURCHEAUFFLO",
+   "CHNOCHSOGLU"
+  ],
+  "match": true,
+  "cli_score": -8.232617577959337,
+  "my_score": -8.232617577959337,
+  "compatible": true,
+  "rank": 1
+ }
+]

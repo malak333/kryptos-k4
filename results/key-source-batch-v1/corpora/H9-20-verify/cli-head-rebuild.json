@@ -1,0 +1,112 @@
+{
+  "training_letters": 238786,
+  "heldout_windows": 238714,
+  "anchor_runs": [
+    13,
+    11
+  ],
+  "configurations": 8103,
+  "quantile": 0.001,
+  "threshold": -9.006933817301457,
+  "english_median": -7.190702677625184,
+  "uniform_samples": 200000,
+  "uniform_median": -12.266605156753183,
+  "uniform_pass_rate": 0.0,
+  "expected_compatible_by_chance": 0.0,
+  "compatible": 0,
+  "top": [
+    {
+      "tableau": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+      "key_fragments": [
+        "RRLODEHMLSEMN",
+        "ECHEINKKGVO"
+      ],
+      "score": -9.185877159009472,
+      "english_quantile": 0.0005739085265212765
+    },
+    {
+      "tableau": "quagmire-iv vigenere pt=urania ct=shadow key=ct",
+      "key_fragments": [
+        "HJSAMANZWAICB",
+        "INNENPFIRIS"
+      ],
+      "score": -9.213109495903426,
+      "english_quantile": 0.0005194500532017393
+    },
+    {
+      "tableau": "quagmire-iv variant-beaufort pt=lucid ct=langley key=ct",
+      "key_fragments": [
+        "XYAXWXNNDERLA",
+        "ENNEFTMABJZ"
+      ],
+      "score": -9.7174666429169,
+      "english_quantile": 0.0000963496066422581
+    },
+    {
+      "tableau": "quagmire-iii variant-beaufort pt=layertwo ct=layertwo key=pt",
+      "key_fragments": [
+        "NAMBXHFASMFLD",
+        "KAFECHNAUKL"
+      ],
+      "score": -9.823322015398443,
+      "english_quantile": 0.00006283669998408137
+    },
+    {
+      "tableau": "quagmire-iv variant-beaufort pt=memory ct=tutankhamun key=pt",
+      "key_fragments": [
+        "NNMZXGIEDLEZM",
+        "RRITINENPNG"
+      ],
+      "score": -9.893238122905066,
+      "english_quantile": 0.00005445847331953719
+    },
+    {
+      "tableau": "quagmire-iv beaufort pt=eastnortheast ct=weltzeituhr key=pt",
+      "key_fragments": [
+        "ITDEZEEFZJMYZ",
+        "EZEILHEUPTO"
+      ],
+      "score": -9.960026620553887,
+      "english_quantile": 0.00005445847331953719
+    },
+    {
+      "tableau": "quagmire-iv variant-beaufort pt=weltzeituhr ct=berlinclock key=ct",
+      "key_fragments": [
+        "PCUKERSERMEIF",
+        "NLSOGZWLKVK"
+      ],
+      "score": -9.982338152044626,
+      "english_quantile": 0.000046080246654993006
+    },
+    {
+      "tableau": "quagmire-iv beaufort pt=memory ct=pyramid key=pt",
+      "key_fragments": [
+        "HTUNDTRVEISIJ",
+        "VORHBGHKICO"
+      ],
+      "score": -10.081187165417838,
+      "english_quantile": 0.00003770201999044882
+    },
+    {
+      "tableau": "quagmire-iv beaufort pt=invisible ct=abscissa key=ct",
+      "key_fragments": [
+        "MTVORFHLANRDW",
+        "RIHATUVIXYZ"
+      ],
+      "score": -10.158425039941077,
+      "english_quantile": 0.00003770201999044882
+    },
+    {
+      "tableau": "quagmire-iv beaufort pt=northeast ct=howardcarter key=ct",
+      "key_fragments": [
+        "LUGZQSSTUMSOX",
+        "ZASISTZLGOA"
+      ],
+      "score": -10.188551618123286,
+      "english_quantile": 0.00003770201999044882
+    }
+  ],
+  "seed": 1,
+  "promoted_candidate": false,
+  "note": "A configuration is compatible if its anchor-implied key scores at least as English-like as the given quantile of held-out English windows. Compare compatible with expected_compatible_by_chance; a compatible configuration is a lead to test, not a decryption."
+}

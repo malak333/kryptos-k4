@@ -1,0 +1,49 @@
+{
+ "control_A_german_windows": {
+  "heldout_german_windows": 238714,
+  "heldout_german_pass_fraction": 0.9989988019135869,
+  "heldout_german_median": -7.190702677625184,
+  "uniform_median_cli": -12.266605156753183,
+  "german_median_minus_uniform_median": 5.075902479127999,
+  "supplementary_english_carter_heldout_windows_under_german_model": {
+   "windows": 141123,
+   "median": -9.318554692095837,
+   "pass_fraction_at_german_threshold": 0.32988952899243923
+  }
+ },
+ "control_B_planted_key": {
+  "primary": {
+   "tableau": "quagmire-iv vigenere pt=carter ct=tutankhamun key=pt",
+   "heldout_window_start": 189477,
+   "synthetic_ciphertext": "HJAJZNYLOCFFKNURTIRXHXFXJODAGZRBVXVRKXDAHPWLYJNULILFGBCFEHQEYISLKFOHZKTWUBIHGYRNSEFOICTECUQVEVAIG",
+   "planted_key_fragments": [
+    "SIEJASCHONDRU",
+    "ICHTVIELDAV"
+   ],
+   "recovered_key_fragments": [
+    "SIEJASCHONDRU",
+    "ICHTVIELDAV"
+   ],
+   "recovered_equals_planted": true,
+   "full_decrypt_ok": true,
+   "score": -7.339555448907346,
+   "threshold": -9.006933817301457,
+   "compatible": true,
+   "rank_among_8103_on_synthetic": 1,
+   "compatible_configs_on_synthetic": 1
+  },
+  "batch_trials": 5000,
+  "batch_key_recovered": 5000,
+  "batch_compatible": 4995,
+  "batch_pass_fraction": 0.999,
+  "expected_pass_fraction": 0.999
+ },
+ "control_C_uniform_rate": {
+  "cli_pass_rate": 0.0,
+  "independent_mc_pass_rate": 2.45e-06,
+  "dp_bounds": [
+   2.4218003756040633e-06,
+   2.5444297726023956e-06
+  ]
+ }
+}

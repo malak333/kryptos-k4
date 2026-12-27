@@ -1,0 +1,92 @@
+REPLICA {
+ "configurations_replica": 8103,
+ "configurations_cli": 8103,
+ "labels_identical_set": true,
+ "training_letters": 238786,
+ "heldout_windows": 238714,
+ "threshold_replica": -9.006933817301457,
+ "threshold_cli": -9.006933817301457,
+ "median_replica": -7.190702677625184,
+ "median_cli": -7.190702677625184,
+ "compatible_replica": 0,
+ "compatible_cli": 0,
+ "max_abs_score_diff_vs_cli": 0.0,
+ "key_fragment_mismatches": 0,
+ "quantile_mismatches": 0
+}
+UNIFORM {
+ "cli_uniform_samples": 200000,
+ "cli_pass_rate": 0.0,
+ "cli_passes": 0,
+ "cli_rule_of_three_95_upper": 1.5e-05,
+ "mc_samples": 20000000,
+ "mc_passes": 49,
+ "mc_pass_rate": 2.45e-06,
+ "mc_seed": 20261227,
+ "mc_uniform_median": -12.268064160497808,
+ "dp_exact_bounds": {
+  "lower_bound": 2.4218003756040633e-06,
+  "upper_bound": 2.5444297726023956e-06,
+  "bin_width": 0.01,
+  "mass_check": [
+   0.9999999999999998,
+   0.9999999999999998
+  ]
+ },
+ "expected_compatible_cli": 0.0,
+ "expected_compatible_mc": 0.019852349999999998,
+ "expected_compatible_dp_bounds": [
+  0.019623848443519724,
+  0.020617514447397213
+ ],
+ "expected_compatible_upper95_from_cli_samples": 0.121545
+}
+CONTROL {
+ "control_A_german_windows": {
+  "heldout_german_windows": 238714,
+  "heldout_german_pass_fraction": 0.9989988019135869,
+  "heldout_german_median": -7.190702677625184,
+  "uniform_median_cli": -12.266605156753183,
+  "german_median_minus_uniform_median": 5.075902479127999,
+  "supplementary_english_carter_heldout_windows_under_german_model": {
+   "windows": 141123,
+   "median": -9.318554692095837,
+   "pass_fraction_at_german_threshold": 0.32988952899243923
+  }
+ },
+ "control_B_planted_key": {
+  "primary": {
+   "tableau": "quagmire-iv vigenere pt=carter ct=tutankhamun key=pt",
+   "heldout_window_start": 189477,
+   "synthetic_ciphertext": "HJAJZNYLOCFFKNURTIRXHXFXJODAGZRBVXVRKXDAHPWLYJNULILFGBCFEHQEYISLKFOHZKTWUBIHGYRNSEFOICTECUQVEVAIG",
+   "planted_key_fragments": [
+    "SIEJASCHONDRU",
+    "ICHTVIELDAV"
+   ],
+   "recovered_key_fragments": [
+    "SIEJASCHONDRU",
+    "ICHTVIELDAV"
+   ],
+   "recovered_equals_planted": true,
+   "full_decrypt_ok": true,
+   "score": -7.339555448907346,
+   "threshold": -9.006933817301457,
+   "compatible": true,
+   "rank_among_8103_on_synthetic": 1,
+   "compatible_configs_on_synthetic": 1
+  },
+  "batch_trials": 5000,
+  "batch_key_recovered": 5000,
+  "batch_compatible": 4995,
+  "batch_pass_fraction": 0.999,
+  "expected_pass_fraction": 0.999
+ },
+ "control_C_uniform_rate": {
+  "cli_pass_rate": 0.0,
+  "independent_mc_pass_rate": 2.45e-06,
+  "dp_bounds": [
+   2.4218003756040633e-06,
+   2.5444297726023956e-06
+  ]
+ }
+}

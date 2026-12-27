@@ -1,0 +1,326 @@
+{
+ "hypothesis": "H9-20",
+ "promoted_candidate": false,
+ "command": "Registered run (defaults):\ntarget/release/kryptos-k4 key-language --corpus <corpus dir>/german-v1.txt --format json > cli-registered.json\nFull listing (same defaults, only --top raised so every configuration's score is listed; not a different statistic):\ntarget/release/kryptos-k4 key-language --corpus <corpus dir>/german-v1.txt --format json --top 8103 > cli-all-configs.json\n",
+ "corpus": {
+  "file": "german-v1.txt",
+  "sha256": "feb2c22041ce9d8d2f6f34e3f5dd19dc17f3d4235ac283ce6a4547ae4dec626f",
+  "letters": 477573,
+  "raw": "pg5323.txt sha256 fc2cc841038004b845426452f808e6537045604d66d2878c7007a8909e9240df",
+  "normalization_rederived_identical": true
+ },
+ "registered_statistic": {
+  "training_letters": 238786,
+  "heldout_windows": 238714,
+  "anchor_runs": [
+   13,
+   11
+  ],
+  "configurations": 8103,
+  "quantile": 0.001,
+  "threshold": -9.006933817301457,
+  "english_median": -7.190702677625184,
+  "uniform_samples": 200000,
+  "uniform_median": -12.266605156753183,
+  "uniform_pass_rate": 0.0,
+  "expected_compatible_by_chance": 0.0,
+  "compatible": 0,
+  "seed": 1,
+  "promoted_candidate": false,
+  "note": "A configuration is compatible if its anchor-implied key scores at least as English-like as the given quantile of held-out English windows. Compare compatible with expected_compatible_by_chance; a compatible configuration is a lead to test, not a decryption."
+ },
+ "top10_cli": [
+  {
+   "tableau": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+   "key_fragments": [
+    "RRLODEHMLSEMN",
+    "ECHEINKKGVO"
+   ],
+   "score": -9.185877159009472,
+   "english_quantile": 0.0005739085265212765
+  },
+  {
+   "tableau": "quagmire-iv vigenere pt=urania ct=shadow key=ct",
+   "key_fragments": [
+    "HJSAMANZWAICB",
+    "INNENPFIRIS"
+   ],
+   "score": -9.213109495903426,
+   "english_quantile": 0.0005194500532017393
+  },
+  {
+   "tableau": "quagmire-iv variant-beaufort pt=lucid ct=langley key=ct",
+   "key_fragments": [
+    "XYAXWXNNDERLA",
+    "ENNEFTMABJZ"
+   ],
+   "score": -9.7174666429169,
+   "english_quantile": 9.63496066422581e-05
+  },
+  {
+   "tableau": "quagmire-iii variant-beaufort pt=layertwo ct=layertwo key=pt",
+   "key_fragments": [
+    "NAMBXHFASMFLD",
+    "KAFECHNAUKL"
+   ],
+   "score": -9.823322015398443,
+   "english_quantile": 6.283669998408137e-05
+  },
+  {
+   "tableau": "quagmire-iv variant-beaufort pt=memory ct=tutankhamun key=pt",
+   "key_fragments": [
+    "NNMZXGIEDLEZM",
+    "RRITINENPNG"
+   ],
+   "score": -9.893238122905066,
+   "english_quantile": 5.445847331953719e-05
+  },
+  {
+   "tableau": "quagmire-iv beaufort pt=eastnortheast ct=weltzeituhr key=pt",
+   "key_fragments": [
+    "ITDEZEEFZJMYZ",
+    "EZEILHEUPTO"
+   ],
+   "score": -9.960026620553887,
+   "english_quantile": 5.445847331953719e-05
+  },
+  {
+   "tableau": "quagmire-iv variant-beaufort pt=weltzeituhr ct=berlinclock key=ct",
+   "key_fragments": [
+    "PCUKERSERMEIF",
+    "NLSOGZWLKVK"
+   ],
+   "score": -9.982338152044626,
+   "english_quantile": 4.6080246654993006e-05
+  },
+  {
+   "tableau": "quagmire-iv beaufort pt=memory ct=pyramid key=pt",
+   "key_fragments": [
+    "HTUNDTRVEISIJ",
+    "VORHBGHKICO"
+   ],
+   "score": -10.081187165417838,
+   "english_quantile": 3.770201999044882e-05
+  },
+  {
+   "tableau": "quagmire-iv beaufort pt=invisible ct=abscissa key=ct",
+   "key_fragments": [
+    "MTVORFHLANRDW",
+    "RIHATUVIXYZ"
+   ],
+   "score": -10.158425039941077,
+   "english_quantile": 3.770201999044882e-05
+  },
+  {
+   "tableau": "quagmire-iv beaufort pt=northeast ct=howardcarter key=ct",
+   "key_fragments": [
+    "LUGZQSSTUMSOX",
+    "ZASISTZLGOA"
+   ],
+   "score": -10.188551618123286,
+   "english_quantile": 3.770201999044882e-05
+  }
+ ],
+ "configs": 8103,
+ "compatible": 0,
+ "expected_compatible_by_chance": {
+  "cli_registered": 0.0,
+  "cli_95pct_upper_bound_0_of_200000": 0.121545,
+  "refined_mc_20M": 0.019852349999999998,
+  "refined_exact_dp_bounds": [
+   0.019623848443519724,
+   0.020617514447397213
+  ]
+ },
+ "uniform_pass_rate": {
+  "cli": 0.0,
+  "mc_20M": 2.45e-06,
+  "exact_dp_bounds": [
+   2.4218003756040633e-06,
+   2.5444297726023956e-06
+  ]
+ },
+ "poisson_p_value_P_X_ge_observed": 1.0,
+ "batch_threshold": 0.002,
+ "decision": "eliminated: 0 compatible vs expected about 0.02 (CLI 0.0); consistent with Poisson at the batch-corrected level",
+ "best": {
+  "tableau": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+  "key_fragments": [
+   "RRLODEHMLSEMN",
+   "ECHEINKKGVO"
+  ],
+  "score": -9.185877159009472,
+  "english_quantile": 0.0005739085265212765
+ },
+ "best_uniform_tail": [
+  6.7115846768131975e-06,
+  7.027566921470056e-06
+ ],
+ "best_familywise_expected": [
+  0.05438397063621734,
+  0.05694437476467186
+ ],
+ "best_p_any_of_8103": [
+  0.05293178261613096,
+  0.05535357492033288
+ ],
+ "histogram_k4_scores": {
+  "bin_edges": [
+   -16.0,
+   -15.75,
+   -15.5,
+   -15.25,
+   -15.0,
+   -14.75,
+   -14.5,
+   -14.25,
+   -14.0,
+   -13.75,
+   -13.5,
+   -13.25,
+   -13.0,
+   -12.75,
+   -12.5,
+   -12.25,
+   -12.0,
+   -11.75,
+   -11.5,
+   -11.25,
+   -11.0,
+   -10.75,
+   -10.5,
+   -10.25,
+   -10.0,
+   -9.75,
+   -9.5,
+   -9.25,
+   -9.0,
+   -8.75,
+   -8.5,
+   -8.25,
+   -8.0,
+   -7.75,
+   -7.5,
+   -7.25,
+   -7.0,
+   -6.75,
+   -6.5,
+   -6.25,
+   -6.0
+  ],
+  "counts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   229,
+   1000,
+   1499,
+   1622,
+   1365,
+   967,
+   660,
+   398,
+   194,
+   108,
+   35,
+   15,
+   4,
+   4,
+   1,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "below_min_edge": 0,
+  "above_max_edge": 0,
+  "min": -13.112603908335895,
+  "median": -12.301006158385379,
+  "max": -9.185877159009472
+ },
+ "full_score_configs": [],
+ "full_score_note": "No exact-match test in H9-20; no configuration is compatible, so none is decrypted.",
+ "control": {
+  "control_A_german_windows": {
+   "heldout_german_windows": 238714,
+   "heldout_german_pass_fraction": 0.9989988019135869,
+   "heldout_german_median": -7.190702677625184,
+   "uniform_median_cli": -12.266605156753183,
+   "german_median_minus_uniform_median": 5.075902479127999,
+   "supplementary_english_carter_heldout_windows_under_german_model": {
+    "windows": 141123,
+    "median": -9.318554692095837,
+    "pass_fraction_at_german_threshold": 0.32988952899243923
+   }
+  },
+  "control_B_planted_key": {
+   "primary": {
+    "tableau": "quagmire-iv vigenere pt=carter ct=tutankhamun key=pt",
+    "heldout_window_start": 189477,
+    "synthetic_ciphertext": "HJAJZNYLOCFFKNURTIRXHXFXJODAGZRBVXVRKXDAHPWLYJNULILFGBCFEHQEYISLKFOHZKTWUBIHGYRNSEFOICTECUQVEVAIG",
+    "planted_key_fragments": [
+     "SIEJASCHONDRU",
+     "ICHTVIELDAV"
+    ],
+    "recovered_key_fragments": [
+     "SIEJASCHONDRU",
+     "ICHTVIELDAV"
+    ],
+    "recovered_equals_planted": true,
+    "full_decrypt_ok": true,
+    "score": -7.339555448907346,
+    "threshold": -9.006933817301457,
+    "compatible": true,
+    "rank_among_8103_on_synthetic": 1,
+    "compatible_configs_on_synthetic": 1
+   },
+   "batch_trials": 5000,
+   "batch_key_recovered": 5000,
+   "batch_compatible": 4995,
+   "batch_pass_fraction": 0.999,
+   "expected_pass_fraction": 0.999
+  },
+  "control_C_uniform_rate": {
+   "cli_pass_rate": 0.0,
+   "independent_mc_pass_rate": 2.45e-06,
+   "dp_bounds": [
+    2.4218003756040633e-06,
+    2.5444297726023956e-06
+   ]
+  }
+ },
+ "replica_check": {
+  "configurations_replica": 8103,
+  "configurations_cli": 8103,
+  "labels_identical_set": true,
+  "training_letters": 238786,
+  "heldout_windows": 238714,
+  "threshold_replica": -9.006933817301457,
+  "threshold_cli": -9.006933817301457,
+  "median_replica": -7.190702677625184,
+  "median_cli": -7.190702677625184,
+  "compatible_replica": 0,
+  "compatible_cli": 0,
+  "max_abs_score_diff_vs_cli": 0.0,
+  "key_fragment_mismatches": 0,
+  "quantile_mismatches": 0
+ }
+}

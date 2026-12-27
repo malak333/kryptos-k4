@@ -3,11 +3,12 @@
 Scored: 2026-12-27, against `experiments/key-source-batch/hypotheses-v1.json`
 (preregistered in commit `a980f70` before any scoring). Not a claimed solution.
 
-**No configuration reproduced all 24 anchor letters.** 18 of the 22
-registered hypotheses were scored. Each scorer first recovered planted true
+**No configuration reproduced all 24 anchor letters.** 21 of the 22
+registered hypotheses were scored: 18 first, then H9-18, H9-20 and H9-21
+after their corpora were downloaded and pinned (commit `008b465`). Each scorer first recovered planted true
 keys at 24/24. Then an independent verifier re-implemented the core check,
 planted keys with its own encryption code, and compared coverage with the
-registration. All 18 verdicts are `confirmed`, with no bugs found. Every best
+registration. All 21 verdicts are `confirmed`, with no bugs found. Every best
 partial score is at the level expected by chance.
 
 | ID | Hypothesis | Result | Best partial vs chance |
@@ -30,11 +31,13 @@ partial score is at the level expected by chance.
 | H9-16 | K3-style rotations of `?` + K4 (98 symbols, `?` as pad) | Eliminated | 0 survivors |
 | H9-17 | K1/K2-style key restarting at each carved line | Eliminated | 13/24 in (c); 2.88 expected |
 | H9-22 | CIA lobby John 8:32 and Memorial Wall inscriptions as cyclic keys | Eliminated | 8/24 secondary; 6.72 expected |
+| H9-18 | 27 routes (reversal, carved layout, K3 double rotations) × the 8 v1 running-key corpora, 553M configs | Eliminated | 11/24; 0.236 expected |
+| H9-20 | Running key from any German prose (Fontane, *Effi Briest*), trigram test on all 8,103 tableaux | Eliminated: 0 of 8,103 compatible | 0.02 expected by chance |
+| H9-21 | Word-initial (acrostic) keys from K1–K3 plaintext and Carter Vol. I | Eliminated | 7/24; 54.5 expected (33 observed) |
 
-Not scored: H9-18 (route plus running-key corpus), H9-19 (GDR travel regulation
-of 9 Nov 1989), H9-20 (German-prose key-language test), and H9-21 (acrostic
-keys from K1–K3 and Carter). Each needs a downloaded corpus. They stay
-registered as written and can be scored later without changes.
+Not scored: H9-19 (German text of the GDR travel regulation of 9 Nov 1989).
+Its registered source, the *Neues Deutschland* facsimile on ZEFYS, redirects
+to a login page. It stays registered as written.
 
 ## Caveats
 
@@ -50,6 +53,13 @@ registered as written and can be scored later without changes.
   matches the registered letters exactly, so the result is unchanged.
 - **H9-17**: the K1 ciphertext line used only in the control test was typed
   from memory. Its readable decryption under the K1 key confirms it.
+- **H9-18** has 27 distinct routes, not the registered estimate of about 37.
+  The carved layout gives 20 distinct routes, and one double-rotation pair
+  coincides on 97 letters.
+- **H9-20**: the registered CLI run came before the control. Nothing is tuned;
+  the statistic is fixed by the CLI defaults. The verifier ran the real CLI
+  code on planted ciphertexts (`corpora/H9-20-verify/plant-patch.diff` makes
+  it read the ciphertext from an environment variable).
 - Scorers added a few things that were not registered and disclosed each one:
   extra planted controls, alternative readings of ambiguous steps (each
   scored, none changing a result), and a family-wise minimum p in H9-10. These
@@ -60,6 +70,9 @@ registered as written and can be scored later without changes.
 - `g1-numeric/` … `g5-layout-text/`: scorer scripts, per-hypothesis
   `result.json` and `summary.md`.
 - `*-verify/`: the verifiers' independent re-implementations.
+- `corpora/`: H9-18, H9-20 and H9-21, with their verifiers, and
+  `corpus-build/`, which rebuilds the corpus files from the downloads. The
+  corpus texts themselves are not committed; see the preregistration addendum.
 - `k4lib/k4.py`: the shared anchor helper.
 - `verdicts.json`: every scorer result and verifier verdict.
 - Large intermediates (>1 MB: per-config dumps, cached constant digits) are not

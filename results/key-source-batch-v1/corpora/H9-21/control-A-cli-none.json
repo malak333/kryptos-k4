@@ -1,0 +1,64 @@
+{
+ "corpus_letters": 5001,
+ "offsets": 4928,
+ "configurations": 88704,
+ "anchor_letters": 24,
+ "match_histogram": [
+  38192,
+  32579,
+  13511,
+  3582,
+  731,
+  93,
+  11,
+  3,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "expected_at_best": 1.87156653457427e-09,
+ "best_matches": 14,
+ "full_matches": 0,
+ "top_hits": [
+  {
+   "offset": 1075,
+   "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+   "matches": 14
+  },
+  {
+   "offset": 1074,
+   "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+   "matches": 10
+  },
+  {
+   "offset": 1141,
+   "tableau": "standard variant-beaufort pt=standard ct=standard key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 1343,
+   "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 3566,
+   "tableau": "quagmire-ii vigenere pt=standard ct=kryptos key=ct",
+   "matches": 7
+  }
+ ],
+ "promoted_candidate": false
+}

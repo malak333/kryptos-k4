@@ -1,0 +1,23 @@
+{
+ "best": {
+  "tableau": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+  "key_fragments": [
+   "RRLODEHMLSEMN",
+   "ECHEINKKGVO"
+  ],
+  "score": -9.185877159009472,
+  "english_quantile": 0.0005739085265212765
+ },
+ "uniform_tail_at_best_bounds": [
+  6.7115846768131975e-06,
+  7.027566921470056e-06
+ ],
+ "familywise_expected_at_or_above_best": [
+  0.05438397063621734,
+  0.05694437476467186
+ ],
+ "p_any_of_8103_at_or_above_best": [
+  0.05293178261613096,
+  0.05535357492033288
+ ]
+}

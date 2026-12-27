@@ -1,0 +1,4 @@
+Registered run (defaults):
+target/release/kryptos-k4 key-language --corpus <corpus dir>/german-v1.txt --format json > cli-registered.json
+Full listing (same defaults, only --top raised so every configuration's score is listed; not a different statistic):
+target/release/kryptos-k4 key-language --corpus <corpus dir>/german-v1.txt --format json --top 8103 > cli-all-configs.json

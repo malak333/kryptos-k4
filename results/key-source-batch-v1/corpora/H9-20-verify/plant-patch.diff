@@ -1,0 +1,13 @@
+diff -ru repo-head/src/eliminate.rs repo-plant/src/eliminate.rs
+--- repo-head/src/eliminate.rs	2026-12-27 11:23:31
++++ repo-plant/src/eliminate.rs	2026-12-27 11:31:21
+@@ -215,7 +215,8 @@
+ }
+ 
+ pub fn anchor_letters() -> Vec<AnchorLetter> {
+-    let ciphertext = K4_CIPHERTEXT.as_bytes();
++    let planted = std::env::var("PLANT_CT").ok();
++    let ciphertext = match &planted { Some(s) => s.as_bytes(), None => K4_CIPHERTEXT.as_bytes() };
+     let mut letters = Vec::new();
+     for span in known_plaintext_spans() {
+         for (offset, letter) in span.plaintext.bytes().enumerate() {
