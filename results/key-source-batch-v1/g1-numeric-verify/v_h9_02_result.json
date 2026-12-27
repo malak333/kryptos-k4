@@ -1,0 +1,298 @@
+{
+ "configs": 168624,
+ "k4_hist": [
+  67991,
+  63382,
+  27715,
+  7696,
+  1590,
+  209,
+  37,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "k4_best": 7,
+ "k4_best_hits": [
+  [
+   [
+    "b",
+    "g2",
+    1,
+    108
+   ],
+   [
+    "KRY",
+    "KRY",
+    "vig"
+   ]
+  ],
+  [
+   [
+    "d",
+    "g1",
+    null,
+    521
+   ],
+   [
+    "KRY",
+    "KRY",
+    "vig"
+   ]
+  ],
+  [
+   [
+    "e",
+    "g2",
+    1,
+    188
+   ],
+   [
+    "STD",
+    "KRY",
+    "vig"
+   ]
+  ],
+  [
+   [
+    "g",
+    "term",
+    null,
+    810
+   ],
+   [
+    "KRY",
+    "KRY",
+    "var"
+   ]
+  ]
+ ],
+ "hist_equals_scorer": true,
+ "familywise_expected": 4.071367056709637,
+ "controls": [
+  {
+   "plant": [
+    "b_copeland_erdos",
+    "g2",
+    1,
+    300,
+    [
+     "KRY",
+     "KRY",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "g_primes_mod26",
+    "term",
+    null,
+    97,
+    [
+     "STD",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "a_champernowne",
+    "g1",
+    null,
+    999,
+    [
+     "STD",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "f_one_over_97",
+    "g2",
+    1,
+    499,
+    [
+     "STD",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 11
+  },
+  {
+   "plant": [
+    "c_fibonacci_F0",
+    "g2",
+    0,
+    0,
+    [
+     "STD",
+     "KRY",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "g_primes_mod26",
+    "term",
+    null,
+    1000,
+    [
+     "STD",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "h_primes_mod10",
+    "term",
+    null,
+    1,
+    [
+     "STD",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "i_triangular_mod26",
+    "term",
+    null,
+    51,
+    [
+     "KRY",
+     "STD",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "i_triangular_mod26",
+    "term",
+    null,
+    0,
+    [
+     "KRY",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "h_primes_mod10",
+    "term",
+    null,
+    1000,
+    [
+     "KRY",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "d_triangular_T1",
+    "g1",
+    null,
+    0,
+    [
+     "KRY",
+     "KRY",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "e_squares_1",
+    "g2",
+    1,
+    250,
+    [
+     "KRY",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 1
+  },
+  {
+   "plant": [
+    "f_one_over_97",
+    "g1",
+    null,
+    777,
+    [
+     "KRY",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_24_hits": 11
+  }
+ ],
+ "all_controls_pass": true
+}

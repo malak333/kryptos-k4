@@ -1,0 +1,313 @@
+{
+ "phrase_alphabets": {
+  "canyouseeanything": "CANYOUSETHIGBDFJKLMPQRVWXZ",
+  "virtuallyinvisible": "VIRTUALYNSBECDFGHJKMOPQWXZ",
+  "shadowforces": "SHADOWFRCEBGIJKLMNPQTUVXYZ",
+  "lucidmemory": "LUCIDMEORYABFGHJKNPQSTVWXZ",
+  "tisyourposition": "TISYOURPNABCDEFGHJKLMQVWXZ",
+  "digetalinterpretatiu": "DIGETALNRPUBCFHJKMOQSVWXYZ",
+  "digetalinterpretatit": "DIGETALNRPBCFHJKMOQSUVWXYZ",
+  "xlayertwo": "XLAYERTWOBCDFGHIJKMNPQSUVZ"
+ },
+ "validation_reproduce_F15_periodic_tableau": {
+  "mine": [
+   106782,
+   106594,
+   188,
+   158.19555659939775
+  ],
+  "cli": [
+   106782,
+   106594,
+   188,
+   158.19555659939775
+  ],
+  "survivor_sets_equal": true,
+  "match": true,
+  "palimpsest_kryptos": {
+   "cli_survivors": [],
+   "my_survivors": [],
+   "registered_cells_p8_13_16": {
+    "vigenere": {
+     "8": {
+      "checks": 16,
+      "failures": 15
+     },
+     "13": {
+      "checks": 11,
+      "failures": 11
+     },
+     "16": {
+      "checks": 8,
+      "failures": 8
+     }
+    },
+    "beaufort": {
+     "8": {
+      "checks": 16,
+      "failures": 16
+     },
+     "13": {
+      "checks": 11,
+      "failures": 10
+     },
+     "16": {
+      "checks": 8,
+      "failures": 7
+     }
+    },
+    "variant-beaufort": {
+     "8": {
+      "checks": 16,
+      "failures": 15
+     },
+     "13": {
+      "checks": 11,
+      "failures": 11
+     },
+     "16": {
+      "checks": 8,
+      "failures": 8
+     }
+    }
+   },
+   "agree": true
+  }
+ },
+ "validation_cli_dictionary_quagmire": {
+  "mine": [
+   1872,
+   1868,
+   4
+  ],
+  "cli": [
+   1872,
+   1868,
+   4
+  ],
+  "survivors_equal": true,
+  "cli_survivors": [
+   [
+    "quagmire-i variant-beaufort pt=shadowforces ct=standard period=26",
+    1
+   ],
+   [
+    "quagmire-i variant-beaufort pt=tisyourposition ct=standard period=26",
+    1
+   ],
+   [
+    "quagmire-i vigenere pt=shadowforces ct=standard period=26",
+    1
+   ],
+   [
+    "quagmire-i vigenere pt=tisyourposition ct=standard period=26",
+    1
+   ]
+  ]
+ },
+ "control": {
+  "vigenere": {
+   "planted": "quagmire-iv vigenere pt=shadowforces ct=kryptos",
+   "planted_survives": true,
+   "checks": 16,
+   "other_survivors_on_synthetic": {},
+   "one_anchor_changed": {
+    "checks": 16,
+    "failures": 1
+   }
+  },
+  "beaufort": {
+   "planted": "quagmire-iv beaufort pt=shadowforces ct=kryptos",
+   "planted_survives": true,
+   "checks": 16,
+   "other_survivors_on_synthetic": {},
+   "one_anchor_changed": {
+    "checks": 16,
+    "failures": 1
+   }
+  },
+  "variant-beaufort": {
+   "planted": "quagmire-iv variant-beaufort pt=shadowforces ct=kryptos",
+   "planted_survives": true,
+   "checks": 16,
+   "other_survivors_on_synthetic": {},
+   "one_anchor_changed": {
+    "checks": 16,
+    "failures": 1
+   }
+  }
+ },
+ "registered": {
+  "configs": 1152,
+  "survivors": [],
+  "min_failures": 5,
+  "best_configs": [
+   {
+    "family": "Quagmire II",
+    "tableau": "quagmire-ii vigenere pt=standard ct=lucidmemory",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "passed": 3,
+    "best_fit_anchors_reproduced": 19
+   },
+   {
+    "family": "Quagmire II",
+    "tableau": "quagmire-ii variant-beaufort pt=standard ct=lucidmemory",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "passed": 3,
+    "best_fit_anchors_reproduced": 19
+   },
+   {
+    "family": "Quagmire IV",
+    "tableau": "quagmire-iv vigenere pt=shadowforces ct=digetalinterpretatit",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "passed": 3,
+    "best_fit_anchors_reproduced": 19
+   },
+   {
+    "family": "Quagmire IV",
+    "tableau": "quagmire-iv variant-beaufort pt=shadowforces ct=digetalinterpretatit",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "passed": 3,
+    "best_fit_anchors_reproduced": 19
+   },
+   {
+    "family": "Quagmire IV",
+    "tableau": "quagmire-ii vigenere pt=standard ct=lucidmemory",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "passed": 3,
+    "best_fit_anchors_reproduced": 19
+   },
+   {
+    "family": "Quagmire IV",
+    "tableau": "quagmire-ii variant-beaufort pt=standard ct=lucidmemory",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "passed": 3,
+    "best_fit_anchors_reproduced": 19
+   }
+  ],
+  "n_best": 6,
+  "histogram_passed_checks_by_cell": {
+   "p=13 c=11": {
+    "1": 132,
+    "0": 242,
+    "2": 8,
+    "3": 1,
+    "4": 1
+   },
+   "p=16 c=8": {
+    "0": 297,
+    "1": 92,
+    "3": 6,
+    "2": 13
+   },
+   "p=8 c=16": {
+    "1": 120,
+    "0": 171,
+    "2": 53,
+    "3": 12,
+    "4": 4
+   }
+  },
+  "chance_expected_full_survivors": 1.9538743639608088e-09,
+  "familywise_expected_configs_at_or_better_than_best": 1.124121137746111,
+  "max_best_fit_reproduced": 19
+ },
+ "optional_all_periods": {
+  "configs": 9360,
+  "survivors": 11,
+  "expected_poisson": 13.86666675816694,
+  "p_value_poisson_ge_observed": 0.8153121025342964,
+  "survivors_list": [
+   {
+    "family": "Quagmire I",
+    "tableau": "quagmire-i vigenere pt=shadowforces ct=standard",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire I",
+    "tableau": "quagmire-i variant-beaufort pt=shadowforces ct=standard",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire I",
+    "tableau": "quagmire-i vigenere pt=tisyourposition ct=standard",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire I",
+    "tableau": "quagmire-i variant-beaufort pt=tisyourposition ct=standard",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv vigenere pt=shadowforces ct=xlayertwo",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv variant-beaufort pt=shadowforces ct=xlayertwo",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv vigenere pt=tisyourposition ct=xlayertwo",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv variant-beaufort pt=tisyourposition ct=xlayertwo",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv beaufort pt=digetalinterpretatit ct=kryptos",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv vigenere pt=abscissa ct=xlayertwo",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   },
+   {
+    "family": "Quagmire IV pool",
+    "tableau": "quagmire-iv variant-beaufort pt=abscissa ct=xlayertwo",
+    "period": 26,
+    "checks": 1,
+    "decidable": false
+   }
+  ],
+  "note": "survivors with c<8 are chance-level and carry no weight"
+ }
+}

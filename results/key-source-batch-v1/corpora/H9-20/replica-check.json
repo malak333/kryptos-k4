@@ -1,0 +1,16 @@
+{
+ "configurations_replica": 8103,
+ "configurations_cli": 8103,
+ "labels_identical_set": true,
+ "training_letters": 238786,
+ "heldout_windows": 238714,
+ "threshold_replica": -9.006933817301457,
+ "threshold_cli": -9.006933817301457,
+ "median_replica": -7.190702677625184,
+ "median_cli": -7.190702677625184,
+ "compatible_replica": 0,
+ "compatible_cli": 0,
+ "max_abs_score_diff_vs_cli": 0.0,
+ "key_fragment_mismatches": 0,
+ "quantile_mismatches": 0
+}

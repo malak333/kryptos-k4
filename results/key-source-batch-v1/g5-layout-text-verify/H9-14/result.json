@@ -1,0 +1,263 @@
+{
+ "phrase_alphabets": {
+  "CANYOUSEEANYTHING": "CANYOUSETHIGBDFJKLMPQRVWXZ",
+  "VIRTUALLYINVISIBLE": "VIRTUALYNSBECDFGHJKMOPQWXZ",
+  "SHADOWFORCES": "SHADOWFRCEBGIJKLMNPQTUVXYZ",
+  "LUCIDMEMORY": "LUCIDMEORYABFGHJKNPQSTVWXZ",
+  "TISYOURPOSITION": "TISYOURPNABCDEFGHJKLMQVWXZ",
+  "DIGETALINTERPRETATIU": "DIGETALNRPUBCFHJKMOQSVWXYZ",
+  "DIGETALINTERPRETATIT": "DIGETALNRPBCFHJKMOQSUVWXYZ",
+  "XLAYERTWO": "XLAYERTWOBCDFGHIJKMNPQSUVZ"
+ },
+ "plants": [
+  {
+   "P": "SHADOWFORCES",
+   "Q": "KRYPTOS",
+   "sign": "vig",
+   "period": 8,
+   "mine": [
+    16,
+    0
+   ],
+   "scorer_lib": [
+    16,
+    0
+   ]
+  },
+  {
+   "P": "SHADOWFORCES",
+   "Q": "KRYPTOS",
+   "sign": "beau",
+   "period": 8,
+   "mine": [
+    16,
+    0
+   ],
+   "scorer_lib": [
+    16,
+    0
+   ]
+  },
+  {
+   "P": "SHADOWFORCES",
+   "Q": "KRYPTOS",
+   "sign": "var",
+   "period": 8,
+   "mine": [
+    16,
+    0
+   ],
+   "scorer_lib": [
+    16,
+    0
+   ]
+  },
+  {
+   "P": "LUCIDMEMORY",
+   "Q": "STANDARD",
+   "sign": "vig",
+   "period": 13,
+   "mine": [
+    11,
+    0
+   ],
+   "scorer_lib": [
+    11,
+    0
+   ]
+  },
+  {
+   "P": "LUCIDMEMORY",
+   "Q": "STANDARD",
+   "sign": "beau",
+   "period": 13,
+   "mine": [
+    11,
+    0
+   ],
+   "scorer_lib": [
+    11,
+    0
+   ]
+  },
+  {
+   "P": "LUCIDMEMORY",
+   "Q": "STANDARD",
+   "sign": "var",
+   "period": 13,
+   "mine": [
+    11,
+    0
+   ],
+   "scorer_lib": [
+    11,
+    0
+   ]
+  },
+  {
+   "P": "STANDARD",
+   "Q": "XLAYERTWO",
+   "sign": "vig",
+   "period": 16,
+   "mine": [
+    8,
+    0
+   ],
+   "scorer_lib": [
+    8,
+    0
+   ]
+  },
+  {
+   "P": "STANDARD",
+   "Q": "XLAYERTWO",
+   "sign": "beau",
+   "period": 16,
+   "mine": [
+    8,
+    0
+   ],
+   "scorer_lib": [
+    8,
+    0
+   ]
+  },
+  {
+   "P": "STANDARD",
+   "Q": "XLAYERTWO",
+   "sign": "var",
+   "period": 16,
+   "mine": [
+    8,
+    0
+   ],
+   "scorer_lib": [
+    8,
+    0
+   ]
+  },
+  {
+   "P": "ABSCISSA",
+   "Q": "DIGETALINTERPRETATIU",
+   "sign": "vig",
+   "period": 16,
+   "mine": [
+    8,
+    0
+   ],
+   "scorer_lib": [
+    8,
+    0
+   ]
+  },
+  {
+   "P": "ABSCISSA",
+   "Q": "DIGETALINTERPRETATIU",
+   "sign": "beau",
+   "period": 16,
+   "mine": [
+    8,
+    0
+   ],
+   "scorer_lib": [
+    8,
+    0
+   ]
+  },
+  {
+   "P": "ABSCISSA",
+   "Q": "DIGETALINTERPRETATIU",
+   "sign": "var",
+   "period": 16,
+   "mine": [
+    8,
+    0
+   ],
+   "scorer_lib": [
+    8,
+    0
+   ]
+  }
+ ],
+ "k4": {
+  "configs": 1152,
+  "survivors": [],
+  "min_failures": 5,
+  "best": [
+   {
+    "family": "QII",
+    "P": "STANDARD",
+    "Q": "LUCIDMEMORY",
+    "sign": "vig",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "best_fit": 19
+   },
+   {
+    "family": "QII",
+    "P": "STANDARD",
+    "Q": "LUCIDMEMORY",
+    "sign": "var",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "best_fit": 19
+   },
+   {
+    "family": "QIV",
+    "P": "SHADOWFORCES",
+    "Q": "DIGETALINTERPRETATIT",
+    "sign": "vig",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "best_fit": 19
+   },
+   {
+    "family": "QIV",
+    "P": "SHADOWFORCES",
+    "Q": "DIGETALINTERPRETATIT",
+    "sign": "var",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "best_fit": 19
+   },
+   {
+    "family": "QIV",
+    "P": "STANDARD",
+    "Q": "LUCIDMEMORY",
+    "sign": "vig",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "best_fit": 19
+   },
+   {
+    "family": "QIV",
+    "P": "STANDARD",
+    "Q": "LUCIDMEMORY",
+    "sign": "var",
+    "period": 16,
+    "checks": 8,
+    "failures": 5,
+    "best_fit": 19
+   }
+  ],
+  "rows_agree_with_scorer": true,
+  "expected_false": 1.9538743639608088e-09,
+  "max_best_fit": 19,
+  "checks_by_period": {
+   "8": [
+    16
+   ],
+   "13": [
+    11
+   ],
+   "16": [
+    8
+   ]
+  }
+ }
+}

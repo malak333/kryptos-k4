@@ -1,0 +1,4 @@
+# H9-13 verification: confirmed
+- My columnar code works by selection-based column reading and literal grid writing, not the rank-sort and range-step approach. It passes the ZEBRAS textbook case and the TOMATO repeated-letter ranks (5,3,2,1,6,4). All 14,352 rows (checks and failures) are identical to the scorer's per_config.json.
+- Plants made with my own encryption, in both orders: BERLINCLOCK tau.tau with Kryptos Beaufort p9, D11 right-to-left tau^-1 with Vigenere ABSCISSA, and extras KRYPTOSSCULPTURE (tau.tau)^-1 with variant Beaufort p13, D10 right-to-left tau with Beaufort p1, and UNDERGRUUND tau with variant Beaufort p12. All give 0 failures in my scorer and in the scorer's score_all.
+- K4: 0 survivors. Best partial 8 failures of 11 (3 configs). Max best fit 16/24. Expected false full survivors 2.0e-13.

@@ -1,0 +1,185 @@
+{
+ "n_routes": 20,
+ "routes": [
+  "a",
+  "a-inv",
+  "a-rev",
+  "a-inv-rev",
+  "b",
+  "b-inv",
+  "b-rev",
+  "b-inv-rev",
+  "c-inv",
+  "c-inv-rev",
+  "d-inv",
+  "d-inv-rev",
+  "e",
+  "e-inv",
+  "e-rev",
+  "e-inv-rev",
+  "f",
+  "f-rev",
+  "g-inv",
+  "g-inv-rev"
+ ],
+ "route_sets_equal": true,
+ "plants": [
+  {
+   "route": "b-inv",
+   "scorer_route": "b cols BtT LtR inverse",
+   "order": "substitute-then-transpose",
+   "alpha": "KRYPTOS",
+   "sign": "vig",
+   "p": 7,
+   "mine": [
+    17,
+    0
+   ],
+   "scorer": [
+    17,
+    0
+   ]
+  },
+  {
+   "route": "b-inv",
+   "scorer_route": "b cols BtT LtR inverse",
+   "order": "transpose-then-substitute",
+   "alpha": "KRYPTOS",
+   "sign": "vig",
+   "p": 7,
+   "mine": [
+    17,
+    0
+   ],
+   "scorer": [
+    17,
+    0
+   ]
+  },
+  {
+   "route": "e-rev",
+   "scorer_route": "e col serpentine reversed",
+   "order": "substitute-then-transpose",
+   "alpha": "ABCDEFG",
+   "sign": "beau",
+   "p": 12,
+   "mine": [
+    12,
+    0
+   ],
+   "scorer": [
+    12,
+    0
+   ]
+  },
+  {
+   "route": "e-rev",
+   "scorer_route": "e col serpentine reversed",
+   "order": "transpose-then-substitute",
+   "alpha": "ABCDEFG",
+   "sign": "beau",
+   "p": 12,
+   "mine": [
+    15,
+    0
+   ],
+   "scorer": [
+    15,
+    0
+   ]
+  },
+  {
+   "route": "f-rev",
+   "scorer_route": "f lines RtL reversed",
+   "order": "substitute-then-transpose",
+   "alpha": "KRYPTOS",
+   "sign": "var",
+   "p": 11,
+   "mine": [
+    13,
+    0
+   ],
+   "scorer": [
+    13,
+    0
+   ]
+  },
+  {
+   "route": "f-rev",
+   "scorer_route": "f lines RtL reversed",
+   "order": "transpose-then-substitute",
+   "alpha": "KRYPTOS",
+   "sign": "var",
+   "p": 11,
+   "mine": [
+    13,
+    0
+   ],
+   "scorer": [
+    13,
+    0
+   ]
+  },
+  {
+   "route": "d-inv-rev",
+   "scorer_route": "d cols BtT RtL inverse reversed",
+   "order": "substitute-then-transpose",
+   "alpha": "ABCDEFG",
+   "sign": "vig",
+   "p": 3,
+   "mine": [
+    21,
+    0
+   ],
+   "scorer": [
+    21,
+    0
+   ]
+  },
+  {
+   "route": "d-inv-rev",
+   "scorer_route": "d cols BtT RtL inverse reversed",
+   "order": "transpose-then-substitute",
+   "alpha": "ABCDEFG",
+   "sign": "vig",
+   "p": 3,
+   "mine": [
+    21,
+    0
+   ],
+   "scorer": [
+    21,
+    0
+   ]
+  }
+ ],
+ "k4": {
+  "configs": 2880,
+  "survivors": [],
+  "min_failures": 9,
+  "best": [
+   {
+    "route": "g-inv",
+    "order": "substitute-then-transpose",
+    "alpha": "ABCDEFG",
+    "sign": "vig",
+    "period": 11,
+    "checks": 13,
+    "failures": 9,
+    "best_fit": 15
+   },
+   {
+    "route": "g-inv",
+    "order": "substitute-then-transpose",
+    "alpha": "ABCDEFG",
+    "sign": "var",
+    "period": 11,
+    "checks": 13,
+    "failures": 9,
+    "best_fit": 15
+   }
+  ],
+  "max_best_fit": 15,
+  "expected_false": 2.224184419388034e-15
+ }
+}

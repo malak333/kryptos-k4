@@ -1,0 +1,61 @@
+{
+ "id": "H9-20",
+ "verdict": "confirmed",
+ "status": "eliminated",
+ "registered": {
+  "configs": 8103,
+  "compatible": 0,
+  "threshold": -9.006933817301457,
+  "r_u_cli": "0/200000",
+  "r_u_independent": "10/4000000 = 2.5e-06",
+  "expected": 0.0202575,
+  "poisson_p": 1.0,
+  "best": {
+   "label": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+   "fragments": [
+    "RRLODEHMLSEMN",
+    "ECHEINKKGVO"
+   ],
+   "score": -9.185877159009472,
+   "quantile": 0.0005739085265212765
+  }
+ },
+ "cli_agreement": {
+  "threshold_cli": -9.006933817301457,
+  "same_label_set": true,
+  "max_score_diff": 0.0,
+  "fragment_mismatches": 0,
+  "cli_compatible": 0
+ },
+ "fresh_head_build_identical_to_registered_json": true,
+ "control_independent": {
+  "n": 300,
+  "recovered": 300,
+  "compatible": 299
+ },
+ "control_actual_cli_planted": {
+  "n": 60,
+  "fragments_match": 60,
+  "compatible": 60
+ },
+ "supplementary_unregistered": {
+  "configs": 311766,
+  "compatible": 1,
+  "expected": 0.7794150000000001,
+  "compatible_list": [
+   {
+    "label": "quagmire-iv beaufort pt=berlinclock ct=scheidt key=pt shift=16",
+    "fragments": [
+     "BGEIHMARSEFKA",
+     "NMAJBEDSCHD"
+    ],
+    "score": -8.95324619691891
+   }
+  ]
+ },
+ "corpus": {
+  "sha256": "feb2c22041ce9d8d2f6f34e3f5dd19dc17f3d4235ac283ce6a4547ae4dec626f",
+  "letters": 477573,
+  "normalization_rederived_identical": true
+ }
+}

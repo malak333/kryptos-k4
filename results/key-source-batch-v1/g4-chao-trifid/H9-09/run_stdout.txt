@@ -1,0 +1,2 @@
+{'hypothesis': 'H9-09', 'periods': [2, 97], 'k4_solvable_periods': [], 'solver_disagreements_k4': 0, 'all_k4_unsat_have_identical_triple_certificate': True, 'null_shuffles_per_period': 10000, 'null_seed': 20261227, 'expected_chance_solvable_periods_sum_r_p': 0.0, 'null_solver2_crosscheck_instances': 28800, 'null_solver2_disagreements': 0, 'null_example_solvable_shuffle_indices': {}, 'elapsed_s': 255.14201092720032}
+pass counts {}

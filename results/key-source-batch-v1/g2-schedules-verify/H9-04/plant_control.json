@@ -1,0 +1,70 @@
+[
+ {
+  "plant": {
+   "tableau": "variant-beaufort pt=tutankhamun ct=sanborn",
+   "index": 3590,
+   "m": 2,
+   "s": 1,
+   "b": 25,
+   "a": 0
+  },
+  "scorer_recovered_24": true,
+  "scorer_tableau_label_matches_index": true,
+  "scorer_n_full": 2,
+  "verifier_recovered_24": true,
+  "verifier_n_full": 2,
+  "same_full_sets": true,
+  "hist_equal": true
+ },
+ {
+  "plant": {
+   "tableau": "beaufort pt=tutankhamun ct=weltzeituhr",
+   "index": 3610,
+   "m": 48,
+   "s": 47,
+   "b": 1,
+   "a": 13
+  },
+  "scorer_recovered_24": true,
+  "scorer_tableau_label_matches_index": true,
+  "scorer_n_full": 451,
+  "verifier_recovered_24": true,
+  "verifier_n_full": 451,
+  "same_full_sets": true,
+  "hist_equal": true
+ },
+ {
+  "plant": {
+   "tableau": "beaufort pt=kryptos ct=palimpsest",
+   "index": 118,
+   "m": 23,
+   "s": 5,
+   "b": 7,
+   "a": 9
+  },
+  "scorer_recovered_24": true,
+  "scorer_tableau_label_matches_index": true,
+  "scorer_n_full": 9,
+  "verifier_recovered_24": true,
+  "verifier_n_full": 9,
+  "same_full_sets": true,
+  "hist_equal": true
+ },
+ {
+  "plant": {
+   "tableau": "vigenere pt=tutankhamun ct=weltzeituhr",
+   "index": 3609,
+   "m": 32,
+   "s": 15,
+   "b": 8,
+   "a": 15
+  },
+  "scorer_recovered_24": true,
+  "scorer_tableau_label_matches_index": true,
+  "scorer_n_full": 1142,
+  "verifier_recovered_24": true,
+  "verifier_n_full": 1142,
+  "same_full_sets": true,
+  "hist_equal": true
+ }
+]

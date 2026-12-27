@@ -1,0 +1,201 @@
+{
+ "n_perms": 13,
+ "perms": {
+  "double-rot-cw(2,2)": [
+   "double-rot-cw(2,2)",
+   "double-rot-cw(49,49) inverse",
+   "double-rot-ccw(2,2)",
+   "double-rot-ccw(49,49) inverse"
+  ],
+  "double-rot-cw(2,2) inverse": [
+   "double-rot-cw(2,2) inverse",
+   "double-rot-cw(49,49)",
+   "double-rot-ccw(2,2) inverse",
+   "double-rot-ccw(49,49)"
+  ],
+  "double-rot-cw(2,7)": [
+   "double-rot-cw(2,7)",
+   "double-rot-cw(7,2)",
+   "double-rot-cw(14,49) inverse",
+   "double-rot-cw(49,14) inverse",
+   "double-rot-ccw(2,7)",
+   "double-rot-ccw(7,2)",
+   "double-rot-ccw(14,49) inverse",
+   "double-rot-ccw(49,14) inverse",
+   "rot-cw(7) inverse",
+   "rot-ccw(14)"
+  ],
+  "double-rot-cw(2,7) inverse": [
+   "double-rot-cw(2,7) inverse",
+   "double-rot-cw(7,2) inverse",
+   "double-rot-cw(14,49)",
+   "double-rot-cw(49,14)",
+   "double-rot-ccw(2,7) inverse",
+   "double-rot-ccw(7,2) inverse",
+   "double-rot-ccw(14,49)",
+   "double-rot-ccw(49,14)",
+   "rot-cw(7)",
+   "rot-ccw(14) inverse"
+  ],
+  "double-rot-cw(2,14)": [
+   "double-rot-cw(2,14)",
+   "double-rot-cw(7,49) inverse",
+   "double-rot-cw(14,2)",
+   "double-rot-cw(49,7) inverse",
+   "double-rot-ccw(2,14)",
+   "double-rot-ccw(7,49) inverse",
+   "double-rot-ccw(14,2)",
+   "double-rot-ccw(49,7) inverse"
+  ],
+  "double-rot-cw(2,14) inverse": [
+   "double-rot-cw(2,14) inverse",
+   "double-rot-cw(7,49)",
+   "double-rot-cw(14,2) inverse",
+   "double-rot-cw(49,7)",
+   "double-rot-ccw(2,14) inverse",
+   "double-rot-ccw(7,49)",
+   "double-rot-ccw(14,2) inverse",
+   "double-rot-ccw(49,7)"
+  ],
+  "double-rot-cw(2,49)": [
+   "double-rot-cw(2,49)",
+   "double-rot-cw(2,49) inverse",
+   "double-rot-cw(7,14)",
+   "double-rot-cw(7,14) inverse",
+   "double-rot-cw(14,7)",
+   "double-rot-cw(14,7) inverse",
+   "double-rot-cw(49,2)",
+   "double-rot-cw(49,2) inverse",
+   "double-rot-ccw(2,49)",
+   "double-rot-ccw(2,49) inverse",
+   "double-rot-ccw(7,14)",
+   "double-rot-ccw(7,14) inverse",
+   "double-rot-ccw(14,7)",
+   "double-rot-ccw(14,7) inverse",
+   "double-rot-ccw(49,2)",
+   "double-rot-ccw(49,2) inverse"
+  ],
+  "double-rot-cw(7,7)": [
+   "double-rot-cw(7,7)",
+   "double-rot-cw(14,14) inverse",
+   "double-rot-ccw(7,7)",
+   "double-rot-ccw(14,14) inverse",
+   "rot-cw(2) inverse",
+   "rot-ccw(49)"
+  ],
+  "double-rot-cw(7,7) inverse": [
+   "double-rot-cw(7,7) inverse",
+   "double-rot-cw(14,14)",
+   "double-rot-ccw(7,7) inverse",
+   "double-rot-ccw(14,14)",
+   "rot-cw(2)",
+   "rot-ccw(49) inverse"
+  ],
+  "rot-cw(14)": [
+   "rot-cw(14)",
+   "rot-ccw(7) inverse"
+  ],
+  "rot-cw(14) inverse": [
+   "rot-cw(14) inverse",
+   "rot-ccw(7)"
+  ],
+  "rot-cw(49)": [
+   "rot-cw(49)",
+   "rot-ccw(2) inverse"
+  ],
+  "rot-cw(49) inverse": [
+   "rot-cw(49) inverse",
+   "rot-ccw(2)"
+  ]
+ },
+ "identity_in_set": false,
+ "k3_sanity": {
+  "k3_ct_len": 336,
+  "source": "typed from memory (no download); CT and PT letter multisets are identical",
+  "exact_reproductions": [
+   "double-rot-cw(4,48)",
+   "double-rot-cw(7,84) inverse",
+   "double-rot-cw(8,24)",
+   "double-rot-cw(12,16)",
+   "double-rot-cw(14,42) inverse",
+   "double-rot-cw(16,12)",
+   "double-rot-cw(21,28) inverse",
+   "double-rot-cw(24,8)",
+   "double-rot-cw(28,21) inverse",
+   "double-rot-cw(42,14) inverse",
+   "double-rot-cw(48,4)",
+   "double-rot-cw(84,7) inverse",
+   "double-rot-ccw(4,48)",
+   "double-rot-ccw(7,84) inverse",
+   "double-rot-ccw(8,24)",
+   "double-rot-ccw(12,16)",
+   "double-rot-ccw(14,42) inverse",
+   "double-rot-ccw(16,12)",
+   "double-rot-ccw(21,28) inverse",
+   "double-rot-ccw(24,8)",
+   "double-rot-ccw(28,21) inverse",
+   "double-rot-ccw(42,14) inverse",
+   "double-rot-ccw(48,4)",
+   "double-rot-ccw(84,7) inverse"
+  ],
+  "passed": true
+ },
+ "controls": [
+  {
+   "plant": "Order A: '?' inserted at plaintext-stream index 97, Kryptos Vigenere p5, then double-rot-cw(14,7) inverse applied",
+   "recovered_row": [
+    {
+     "perm": "double-rot-cw(2,49)",
+     "order": "A: transpose(?+CT), delete ?, decrypt",
+     "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+     "period": 5,
+     "checks": 19,
+     "failures": 0,
+     "best_fit": 24,
+     "q_landing_index": 97
+    }
+   ],
+   "survives": true,
+   "n_survivors_synthetic": 8
+  },
+  {
+   "plant": "Order B (extra): same key/permutation",
+   "recovered_row": [
+    {
+     "perm": "double-rot-cw(2,49)",
+     "order": "B: decrypt CT, prepend ?, transpose, delete ?",
+     "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+     "period": 5,
+     "checks": 19,
+     "failures": 0,
+     "best_fit": 24,
+     "q_landing_index": 97
+    }
+   ],
+   "survives": true,
+   "n_survivors_synthetic": 8
+  }
+ ],
+ "plant_perm_label_in_set": "double-rot-cw(2,49)",
+ "k4": {
+  "configs": 1872,
+  "survivors": [],
+  "min_failures": 9,
+  "n_best": 1,
+  "best_configs": [
+   {
+    "perm": "rot-cw(14)",
+    "order": "B: decrypt CT, prepend ?, transpose, delete ?",
+    "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    "period": 12,
+    "checks": 12,
+    "failures": 9,
+    "best_fit": 15,
+    "q_landing_index": 6
+   }
+  ],
+  "familywise_expected_configs_at_or_better_than_best": 1.4389803461544366,
+  "chance_expected_full_survivors": 1.3926256981711042e-15,
+  "max_best_fit_reproduced": 15
+ }
+}

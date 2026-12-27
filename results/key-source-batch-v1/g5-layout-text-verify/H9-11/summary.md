@@ -1,0 +1,4 @@
+# H9-11 verification: confirmed
+- I rebuilt the streams from scratch by parsing the registered material in hypotheses-v1.json. The rebuild reproduces the registered 107- and 81-letter streams. The encipher function and brute-force implied-key solver are my own (vlib.py).
+- Plants made with my own encryption: the registered plant (#1234, INTERPRETATIU, reversed, o=5, Beaufort, KRYPTOS) and two extras (a stripped stream at wrapping offset o=70 with variant Beaufort on the standard alphabet, and E106 at its last offset o=9 with Vigenere on the standard alphabet). All three scored 24/24 in my scanner and in the scorer's scanner. Changing one anchor dropped each to 23.
+- K4: my 12,337,920-config histogram is identical to the scorer's. Primary best 5/24 (4 configs, family-wise expected 2.37). Secondary best 8/24 (14 configs, family-wise expected 24.95). No 24/24.

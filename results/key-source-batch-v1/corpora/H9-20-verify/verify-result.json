@@ -1,0 +1,3582 @@
+{
+ "corpus_sha256": "feb2c22041ce9d8d2f6f34e3f5dd19dc17f3d4235ac283ce6a4547ae4dec626f",
+ "letters": 477573,
+ "training": 238786,
+ "heldout_windows": 238714,
+ "threshold": -9.006933817301457,
+ "heldout_pass": 0.9989988019135869,
+ "german_median": -7.190702677625184,
+ "uniform_samples": 4000000,
+ "uniform_pass": 10,
+ "r_u": 2.5e-06,
+ "configs": 8103,
+ "compatible": 0,
+ "expected": 0.0202575,
+ "best": {
+  "label": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+  "fragments": [
+   "RRLODEHMLSEMN",
+   "ECHEINKKGVO"
+  ],
+  "score": -9.185877159009472,
+  "quantile": 0.0005739085265212765
+ },
+ "top10": [
+  {
+   "label": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt",
+   "fragments": [
+    "RRLODEHMLSEMN",
+    "ECHEINKKGVO"
+   ],
+   "score": -9.185877159009472,
+   "quantile": 0.0005739085265212765
+  },
+  {
+   "label": "quagmire-iv vigenere pt=urania ct=shadow key=ct",
+   "fragments": [
+    "HJSAMANZWAICB",
+    "INNENPFIRIS"
+   ],
+   "score": -9.213109495903426,
+   "quantile": 0.0005194500532017393
+  },
+  {
+   "label": "quagmire-iv variant-beaufort pt=lucid ct=langley key=ct",
+   "fragments": [
+    "XYAXWXNNDERLA",
+    "ENNEFTMABJZ"
+   ],
+   "score": -9.7174666429169,
+   "quantile": 9.63496066422581e-05
+  },
+  {
+   "label": "quagmire-iii variant-beaufort pt=layertwo ct=layertwo key=pt",
+   "fragments": [
+    "NAMBXHFASMFLD",
+    "KAFECHNAUKL"
+   ],
+   "score": -9.823322015398443,
+   "quantile": 6.283669998408137e-05
+  },
+  {
+   "label": "quagmire-iv variant-beaufort pt=memory ct=tutankhamun key=pt",
+   "fragments": [
+    "NNMZXGIEDLEZM",
+    "RRITINENPNG"
+   ],
+   "score": -9.893238122905066,
+   "quantile": 5.445847331953719e-05
+  },
+  {
+   "label": "quagmire-iv beaufort pt=eastnortheast ct=weltzeituhr key=pt",
+   "fragments": [
+    "ITDEZEEFZJMYZ",
+    "EZEILHEUPTO"
+   ],
+   "score": -9.960026620553887,
+   "quantile": 5.445847331953719e-05
+  },
+  {
+   "label": "quagmire-iv variant-beaufort pt=weltzeituhr ct=berlinclock key=ct",
+   "fragments": [
+    "PCUKERSERMEIF",
+    "NLSOGZWLKVK"
+   ],
+   "score": -9.982338152044626,
+   "quantile": 4.6080246654993006e-05
+  },
+  {
+   "label": "quagmire-iv beaufort pt=memory ct=pyramid key=pt",
+   "fragments": [
+    "HTUNDTRVEISIJ",
+    "VORHBGHKICO"
+   ],
+   "score": -10.081187165417838,
+   "quantile": 3.770201999044882e-05
+  },
+  {
+   "label": "quagmire-iv beaufort pt=invisible ct=abscissa key=ct",
+   "fragments": [
+    "MTVORFHLANRDW",
+    "RIHATUVIXYZ"
+   ],
+   "score": -10.158425039941077,
+   "quantile": 3.770201999044882e-05
+  },
+  {
+   "label": "quagmire-iv beaufort pt=northeast ct=howardcarter key=ct",
+   "fragments": [
+    "LUGZQSSTUMSOX",
+    "ZASISTZLGOA"
+   ],
+   "score": -10.188551618123286,
+   "quantile": 3.770201999044882e-05
+  }
+ ],
+ "cli_compare": {
+  "threshold_cli": -9.006933817301457,
+  "same_label_set": true,
+  "max_score_diff": 0.0,
+  "fragment_mismatches": 0,
+  "cli_compatible": 0
+ },
+ "control": {
+  "n": 300,
+  "recovered": 300,
+  "compatible": 299,
+  "trials": [
+   {
+    "label": "quagmire-iv beaufort pt=shadow ct=invisible key=ct",
+    "offset_heldout": 112450,
+    "ct": "NQOIYBIVUNDMJBTOPSFYAZDEAGHMQEXNIKBTQGBSRCRWEFZECWTFUYPMZJNQWVGKZVWUFTLWNZSYKDXQVJLSECPLJKZOUKEKJ",
+    "key_window": "IEMEYERINSEINENGUTENTAGENNOCHALSICHNOCHEINHALBESKINDWARMALGESAGTAUFEINRICHTIGESGEFUEHLDARAUFKAEME",
+    "recovered": true,
+    "score": -6.84141159239671,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlin ct=howardcarter key=ct",
+    "offset_heldout": 107006,
+    "ct": "BQVWRJABBTPUSQUNUPSAHGOEFBKKXOCXZYCQBHDGZXJAYYOLFEGJOGSSLSWSUUKSFCNKZVDNQXBINSTIGDSMROHXZLCAUUZZQ",
+    "key_window": "INDNICHTIHRESACHEROSWITHAKAMMITANNIEUNDSOBRACHDASGESPRAECHABDIESGESPRAECHFUEHRTENBRIESTUNDFRAUAND",
+    "recovered": true,
+    "score": -7.937457753081334,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=undergruund key=pt",
+    "offset_heldout": 36510,
+    "ct": "HWDNTRTQWSXETHHKVZASRZIUTYRMIAYAXZMUATDFHCRPWENZTNIAWPILCNZICRYNTSBANNHRUCLUBFOVHRBEHPLGCQKWOKBTW",
+    "key_window": "ENWARERSTVIERTAGEFORTALSCRAMPASVONSTETTINWIEDEREINTRAFUNDDIENACHRICHTBRACHTEMANHAETTEHOEHERENORTS",
+    "recovered": true,
+    "score": -7.689213685903636,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=enigma ct=shadow key=ct",
+    "offset_heldout": 234853,
+    "ct": "KEBJTTAQEVGEOXGCPSGACMYPZWDFWIWZGNKDVTPKLKSUFJJBUKHDMRCXCJCWMPFKWFJTEWCOZRDHRVDLTKXZHJFZGVUUKKXON",
+    "key_window": "HMIREINGEPRAEGTESHATNICHTVIELZUBEDEUTENWENNMANVONDERTAFELETWASFRUEHERABGERUFENWIRDFRAUVONBRIESTSC",
+    "recovered": true,
+    "score": -7.456324663295493,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=urania ct=sanborn key=ct",
+    "offset_heldout": 204929,
+    "ct": "TTYGYFTJLVWIZVDMCSQIYTBEVIQZSPZSAEQYUVCBSKZURIIUCHNKQQDCXNDAALKVYGYNHJULGZDZZVPNRCSRNKTVOUWPUSCFG",
+    "key_window": "NNICHTLIEBTEDUMMHEITWARALLESUNDNUNBLUTUNDMORDUNDICHSCHULDUNDNUNSCHICKTERMIRDASKINDWEILEREINERMINI",
+    "recovered": true,
+    "score": -6.945166639482406,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iii beaufort pt=sanborn ct=sanborn key=pt",
+    "offset_heldout": 14904,
+    "ct": "NBICVNRYKELWDFXOEHLCEUASTSGKXMUDIFQTJEGLYOSXCDYNGNGCEBQJHEFFQLUNSNIKINJYCQHNVTCXJRPSYGXRAZPQDPIHT",
+    "key_window": "WILLDIEKEINEMEHRISTDANNSINKTMANEINALSOBESEINSUMPFODEREINMOORWAEREDASKENNICHSAGTEEFFILEBHAFTDASIST",
+    "recovered": true,
+    "score": -7.28609878255372,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=weltzeituhr ct=alexanderplatz key=ct",
+    "offset_heldout": 228786,
+    "ct": "MMQVGVKFZDZNXQLYRGOSCIEWPQYNPFXSTMYLPRESWYUMHPKSWSKMHMAEWCGDULSVXQWPRFPORUKPNFELLBAYPCIKCNCPXBRLA",
+    "key_window": "ARSCHOENDERJUNINOCHSCHOENERUNDEFFINACHDEMEINERSTESSCHMERZLICHESGEFUEHLDASROLLOSEINTREFFENINIHRGEW",
+    "recovered": true,
+    "score": -7.066570374632316,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=berlinwall ct=eastnortheast key=pt",
+    "offset_heldout": 62889,
+    "ct": "XRJTAAIQUIGOMMCPXNOZZISUUBMNUIGDUYDHUYKQENEHBBWHALJCTFWNIZBIWHMRBNCBRBNVYTYVCUREWGOVZRAQKARKIUQAI",
+    "key_window": "IBENDAMITGINGEFFIGIESHUEBLERBEGLEITETESIEBISAUFDENPLATZHINAUSERWARWIEBENOMMENSOSEHRDASSERUEBERMAN",
+    "recovered": true,
+    "score": -7.17513977823216,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=northeast ct=berlinclock key=pt",
+    "offset_heldout": 197559,
+    "ct": "HUPOYDSYXXLTXPPUZGANUHFRPNQSKQJDDHPKCNAZGYMUBCHZMCHBUJJSJVBDZVLVDAVVNBVLYACGXQXKFWWJOUWXBCNFGYULE",
+    "key_window": "ICHMIRKEINURTEILERLAUBEVIELLEICHTDASSERRECHTHATVERZEIHENSIEMIRDIESEBEMERKUNGGNAEDIGEFRAUEFFINICKT",
+    "recovered": true,
+    "score": -6.958317407083802,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=weltzeituhr ct=scheidt key=ct",
+    "offset_heldout": 140776,
+    "ct": "MTEHXOCEJLZTHHJMBJVBHNHHUIOIMIBTUGYSBZHXQVIOBTRUZBRQZPOHFGIIMZWAKDFDKBLXVXIRJEIMVDNYMIMNKNURZDJQQ",
+    "key_window": "SSCHWERERWIEGTDERFLECKAUFMEINEREHREEINENHALBENMITWISSERUNDNACHDENERSTENWORTENDIEWIRHIERGEWECHSELT",
+    "recovered": true,
+    "score": -6.727801870616996,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=iqlusion key=ct",
+    "offset_heldout": 55371,
+    "ct": "MAITRIMVDEDGRPQVCPEQSEPRAGKAIRZGCDUXXMXGUOMPJPMLQZNLVHGRMFGCUUTRMQVCXPODJRCZPJHLMJQYPEKJFCKISJSZD",
+    "key_window": "RTDANNISTJAALLESFORTDIEGUTENWOHNUNGENWERDENSCHWERLICHAUFUNSWARTENISTSCHONRECHTABERICHBINERSTSEITG",
+    "recovered": true,
+    "score": -7.1377542297407075,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i beaufort pt=northeast ct=standard key=ct",
+    "offset_heldout": 60816,
+    "ct": "AMHUOTPQOIEPAGRBAFPHOOMTDTDQFAUOWBRTSTCAUZMEFMEWOOMFIRESJGQJYLAHGYEQEIPTJDTQZCSRYRGZOQWTYTSYRBTMW",
+    "key_window": "WEISSNIEMITWEMMANREISTSAGTESIEZUDEMALTENGEHILFENMITDEMSIEAUFDEMPLAUDERFUSSESTANDUNDDERSIEANSCHWAE",
+    "recovered": true,
+    "score": -7.446958073393576,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=langley ct=northeast key=ct",
+    "offset_heldout": 103180,
+    "ct": "CDLSAANJPYCCAUAJJBKYCWZUFUMDQLAHCWUYPEKYNRJDWROZUXPHAFXGEBTNIJFOYCSFFWHMEPPGGPTXFKHHMXKQGXSSLYEAA",
+    "key_window": "SEEINTREFFENZUWOLLENANNIEWARINDERLANDLUFTPRAECHTIGGEDIEHENUNDWASROSWITHAGEPLANTHATTEDASSSIEDERMAM",
+    "recovered": true,
+    "score": -7.335622023622402,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=egypt ct=carter key=ct",
+    "offset_heldout": 86033,
+    "ct": "OTNKHJSBABUNOKECFPGIEUHWPCPRZUEQSGEVNPCXQKDKLKGGMLYCVWUIPUZIIVFZTHQLSTESLPVEAZWALIBMBEYFVZSZNYUZJ",
+    "key_window": "ESGETROFFENWODURCHNATUERLICHVIELZEITGESPARTUNDDIEGUTELAUNENIEGESTOERTWORDENSEIZULETZTKAMAUCHROSWI",
+    "recovered": true,
+    "score": -7.458562116149153,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=worldclock ct=layertwo key=pt",
+    "offset_heldout": 39086,
+    "ct": "GVXBLFAPKNYXBUESZXAHWOYUKFANPPECIJIGTCIEGWHCPMDVKSYXLUPJRNVQMWQFFODNUEWNIEPJOHQOGVKWJRXHQLSKILCNC",
+    "key_window": "EHTDARAUFUNDMEINTINEINEMFORTICHNAEHMEESNICHTERNSTGENUGSONSTMUESSTEICHBESSERAUSSEHENICHHABEABERKEI",
+    "recovered": true,
+    "score": -7.120772273223423,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=layertwo ct=tutankhamun key=ct",
+    "offset_heldout": 85744,
+    "ct": "GADPHZMTKQWTIJYKMZLNEUFJVLWSTYNPQLVKFAMCTDCOKYZIBMKUPNVSZVFJKVGNRUOULTBMUGICRXHZRSZMUOKRIBFVLHACT",
+    "key_window": "ERVETTERFUEHRTEDIEMAMAOBENFEHLTENOCHMANCHESABERFUEREINENWOHNLICHENEINDRUCKWARDOCHGESORGTUNDINNSTE",
+    "recovered": true,
+    "score": -7.390367941368874,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=iqlusion ct=shadow key=pt",
+    "offset_heldout": 226122,
+    "ct": "UKVMCUELYESVAIZTMDTVFODSMODFKGXVONSQTQYKXVAHCPSLLPWLDSMFGOEBBWHTEPQMSUUIAEJFBKRPWENKAYXRFDLAHPHIH",
+    "key_window": "AELLEQUERDURCHAFRIKAWASSOLLDASHEISSENDASISTFUERNENLEUTNANTDERSCHULDENHATABEREINMANNWIESIEWOLLENSI",
+    "recovered": true,
+    "score": -7.3527668243765,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=memory ct=howardcarter key=pt",
+    "offset_heldout": 217559,
+    "ct": "RAQUSODJYYGSIJELOAGAFQFGEJONRFPVTRMAPGTDYODEZUCYQKZBQXNKRHJXQEBDEYKBCCIETWSOFRPIKMGOUOOEWATBEQULQ",
+    "key_window": "CHADENWUERDEDASREDESTDUDIREINEFFINEINICHBINSOREIZBARGEWORDENALLESAERGERTMICHNICHTHIERBEIEUCHIHRVE",
+    "recovered": true,
+    "score": -7.274560194290878,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=invisible ct=weltzeituhr key=ct",
+    "offset_heldout": 142771,
+    "ct": "BMTVXTXTOJLHOKTRZKESDYJKZLRYVKAGDVDBYGCCTRMIHXEUXGKYPROSUJTWZHPFDUMEANGVWBAORMYOKVJAMYZKQAIELFBCE",
+    "key_window": "NAMTAGVORHERWUELLERSDORFBENUTZTHATTEUNDWARBALDNACHFUENFUHRFRUEHAUFDERBAHNSTATIONVONWODERWEGNACHKE",
+    "recovered": true,
+    "score": -8.16670831715586,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=berlinclock key=ct",
+    "offset_heldout": 111536,
+    "ct": "BNVNQBSXPZNUATJRPQEUMVNHYTZBJMXPZFAQDRQVBCFTTYEDGXDIEGMROHBBRAFQVXEORSSFEAXBKLFXQEDUEYHKFLMQPHCVJ",
+    "key_window": "FMEINERSEELENEINUNDDASISTESWARUMICHVORMIRSELBSTERSCHRECKEWASDALASTETDASISTETWASGANZANDERESANGSTTO",
+    "recovered": true,
+    "score": -6.987440301581796,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinwall ct=enigma key=pt",
+    "offset_heldout": 42937,
+    "ct": "CFIPHTSTQSUMJXGKJQHQBCEQRMXVZTXZCOITUEJPEUCITKKGGYIIVMYLJBVPYJMRUBLIHGUKEILVAPOQPELUGIHIEGBFUVXZR",
+    "key_window": "SWEISSALLESUNDPLAUDERTALLESAUSICHWEISSNICHTICHHABEEINENSCHAUDERDAVORUNDICHWETTEDASSDASALLESDAOBEN",
+    "recovered": true,
+    "score": -6.699842462986591,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=scheidt ct=urania key=ct",
+    "offset_heldout": 83444,
+    "ct": "IFHUCHDAASPQYSRDCKIVXYYLAMMRTCATIIXMIOYOAZMERKECYYPOMLSUVFQCMJEUYQVXJDLTNAOJVRIDCUUCYWIIAIYRLLRFV",
+    "key_window": "ENNERUNSAUCHALSARZTVERBLEIBTUEBRIGENSEINSEHRLIEBENSWUERDIGERALTERHERRERGILTAERZTLICHNICHTFUERERST",
+    "recovered": true,
+    "score": -7.761619719377782,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=egypt key=pt",
+    "offset_heldout": 133733,
+    "ct": "OHCCDUPSOMDCGUIRJVMHKSCVPKSUTXECLTHLCJVZNLXIQQKBWWAHJZTTEJCQGJGDSHEQHRSAJMVZYNBLCYJMXHCBSUMWYSADX",
+    "key_window": "NALSINNSTETTENWIEDERZURUECKKAMERGABANNIEDIEHANDFRAGTEWIESIHRGEHEUNDORDNETEDANNANDASSIHMJOHANNADIE",
+    "recovered": true,
+    "score": -7.936415120779522,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=invisible ct=berlin key=pt",
+    "offset_heldout": 34546,
+    "ct": "ECZHICDEXLXPBSLJQDGDRRMWBRTEARCTFZDXOJXXNRVHDEBYBSDTUDNAQZQAWTMGFEQECMUXHQUYQRKVOEYEQTOCQHQDLAJYA",
+    "key_window": "OCHKAUMDIEFENSTERABERWARENSCHONHELLUNDIHRLICHTSCHIMMERFIELAUFDIESCHNEEMASSENUNDETLICHEZURSEITESTE",
+    "recovered": true,
+    "score": -7.146320554526272,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=undergruund ct=carter key=ct",
+    "offset_heldout": 190425,
+    "ct": "USXAKCFPRBZVWZZAONEGKFLIKCTNDZZYFQJSPCTMQKZJQCTWMTQXVDIONAZISHCWPJQVCJBMJDVPTMXXLIRGGYWQAFIWMLAXL",
+    "key_window": "NNENESAUCHNICHTUNDDASISTDASSCHRECKLICHSTEDASSEINEMDIEWELTSOZUISTUNDDASSESSICHEINEMSOGARVERBIETETB",
+    "recovered": true,
+    "score": -6.350309526927385,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii variant-beaufort pt=standard ct=abscissa key=ct",
+    "offset_heldout": 79943,
+    "ct": "FVZXOWNJCUHWYUWSHNLMCVMPMIWVTYLYOJURBXLCOPMXFWFAQDQXLNHYBFXJTDLVPBQWKUDFGIWJORZXSFQXYWNRLQSRIFYCF",
+    "key_window": "EICHTEINERBSTUECKVONIHMSEHRWAHRSCHEINLICHSAGTERUMMSCHUETTELDERDENPULSGEFUEHLTUNDDIEPATIENTINLEICH",
+    "recovered": true,
+    "score": -8.242214369778049,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=alexanderplatz ct=langley key=ct",
+    "offset_heldout": 108185,
+    "ct": "KIGFVOKRFJJJFEGYOCQBXHVHBIJVIKUPQPFFHSBQTFJKWGDRNPNPUVFNCAVKHXUDTWFIFGWVHKKALJRZLVGVYOYKNSLZPDFXP",
+    "key_window": "TERGEHENKOENNENIEMEYEREINSCHWACHERVATERZEIGTEDIEBRIEFEMITSTOLZUNDFREUDEWAEHRENDDEREBENFALLSGANZIN",
+    "recovered": true,
+    "score": -7.1993509378528895,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=clock ct=palimpsest key=pt",
+    "offset_heldout": 191532,
+    "ct": "NGQOVYFPUKULFGXMPNQPIKLAHTFESMPHSKUSGLPAYOJYEBKSWKLCTBCNIGETHAVOADDQUGVIEUENQUQITTZRXWOJRJJTLOSAO",
+    "key_window": "MGANZALTENMALERPROFESSORDERINDERMAERKISCHENARISTOKRATIESEHRBEWANDERTUNDZUGLEICHSOFROMMWARDASSIHME",
+    "recovered": true,
+    "score": -6.679668948335758,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=scheidt ct=iqlusion key=pt",
+    "offset_heldout": 152729,
+    "ct": "WXKXFCZIUCXFOKVSFXPVWKQWMIKGUWXSEETTGDLHBUOXDNPHFIPUHAWZYYUZPFBMISEIITRAAXKDPMSFYSMXJCORYMPJCBSMU",
+    "key_window": "TVORMIRKURZVORZEHNHIELTINNSTETTENVORSEINERWOHNUNGERSTIEGDIETREPPENHINAUFUNDZOGDIEGLOCKEJOHANNAKAM",
+    "recovered": true,
+    "score": -7.0266144806782,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i vigenere pt=pyramid ct=standard key=ct",
+    "offset_heldout": 191455,
+    "ct": "GJWYLGASMYKUIQHZAPPGFLKEIIXCHLWDVBTQJHSECUFVKQVUAPMTECVOFIVEUNILWPPZSPQVQSWFJLPMFYWZLEFCGMPHWLDLQ",
+    "key_window": "IEWEILSTILLUNDGERAEUSCHLOSGANZNACHIHREMHERZENWARSIEMELDETESICHDENNAUCHBEIEINEMGANZALTENMALERPROFE",
+    "recovered": true,
+    "score": -7.756413977392759,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=sanborn ct=palimpsest key=pt",
+    "offset_heldout": 47907,
+    "ct": "QBIAHRKLPZGBDTOHKTJMOZKMZXXXJTKTYGDTZVAOLQJHETOWOQRTMYSMSBXEOTPDGRTPWVBQAJPMXZCWIRDIWCOOPALFIUNTE",
+    "key_window": "RTABERESKLEIDETDICHEFFIWURDEROTUNDNUNWIRSTDUAUCHNOCHROTABERESISTWIEICHDIRSAGEDUHATTESTSOWASVONEIN",
+    "recovered": true,
+    "score": -7.392490946343036,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinclock ct=cairo key=ct",
+    "offset_heldout": 119148,
+    "ct": "QRUGEETPFSPQVWFOSGHNRYJXFITFZDQQSRVDHZYNPLMFEFITATXKOGHIPUULNFEDIBZSZUECGKNFYSWRQNRZYBSMSHDXEQKBZ",
+    "key_window": "SSESABSCHLIESSENDALSOZUNAECHSTSCHWALBACHMEINEGNAEDIGSTESAGENWIRDREIWOCHENUNDDANNEBENSOLANGEEMSBEI",
+    "recovered": true,
+    "score": -7.249557911417355,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=langley ct=clock key=ct",
+    "offset_heldout": 52209,
+    "ct": "PXWFGMJCPIPVKEPDFRTMTMGGERSTUANSNZWGHOAQEZPOUHXIAQCWHHOYILFPKGILWILCYKEAXWDVYTVPZKXDLALERBWENYATZ",
+    "key_window": "UHALTENWASHASTDUWIEDERHOLTEINNSTETTENICHDACHTEDUHAETTESTHIERGLUECKLICHETAGEVERLEBTUNDNUNRUFSTDUGO",
+    "recovered": true,
+    "score": -6.964226907801138,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=scheidt key=pt",
+    "offset_heldout": 13802,
+    "ct": "OJBYNLPWMFCMXARYOLDBQATFEGTTLATVTLZZOBZWMEEIPZAKQEXTDOSHWVJCBGKKKTKQIOUBGXQOXWLWZUHQJBVAQYEQXUMQG",
+    "key_window": "AGENHERANSINDDIEHABENHOHERAEDERUNDUNSEREPFERDESINDAUSSERDEMDARANGEWOEHNTABERMITSOLCHEMSCHLITTENIS",
+    "recovered": true,
+    "score": -7.188602069773474,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=memory ct=tutankhamun key=ct",
+    "offset_heldout": 52551,
+    "ct": "OLIHCWLOSRYPJESGEVGEMQGDPNQWBCJXJFFVRHRDHYXLNHXLNMIFLJLFHQZFPISNFVECMSGQGUFZMERFXHWBRKAKFOIUUIOPI",
+    "key_window": "CHETAGEABERDOCHAUCHANDRENIEBINICHDIEANGSTHIERGANZLOSGEWORDENNIENOCHKEINEVIERZEHNTAGEDASSESMIRWIED",
+    "recovered": true,
+    "score": -6.883014633743434,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=howardcarter ct=layertwo key=ct",
+    "offset_heldout": 129279,
+    "ct": "KOWUTYVCCWSRWCLIMHIJTNMVRXTRBERIBPIWCWVDAPXMSGNNJQYQDKBNSRTCWLNGLLOUGOYFOCNJYEWCEHFDYTRDPUJQIIZRY",
+    "key_window": "TTENHATTEMITTLERWEILEDIEVORLAEUFIGAUFGELEGTEKOMPRESSEFORTGENOMMENUNDSAHDASSESEINTIEFERRISSSONSTAB",
+    "recovered": true,
+    "score": -7.459280610194456,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=mengenlehreuhr key=pt",
+    "offset_heldout": 184627,
+    "ct": "YMZGZDSVLKVJJSNWGSIMOGINCLHPJTUNHROTGPHJULGKDXHQZYXGPFYQWUQNUKUKLBCPJSGHCBUTBOCJOKTHGYAQPWZABIYIW",
+    "key_window": "GNAEDIGENFRAUWIEDERGUTGEHEEFFIHATTESICHINDIESOFAECKEZURUECKGELEHNTUNDDIEAUGENGESCHLOSSENABERMITEI",
+    "recovered": true,
+    "score": -7.407756733990216,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=shadow key=pt",
+    "offset_heldout": 72972,
+    "ct": "SOWDFICSMMUZEZPRMABTGWHVRYSOHZZIQZQQQDYBBTWISSCWGOGGMRDVYTDXITDCPZMVDWBWDMRLKSVEHROOXESSYXFHHGHAP",
+    "key_window": "AVONALSERSAHDASSESSIEVERDROSSBALDNACHZEHNUHRBRACHERAUFUNDVERSPRACHAMANDERENTAGEWIEDERZUKOMMENUMNA",
+    "recovered": true,
+    "score": -7.603474956982422,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=memory ct=undergruund key=ct",
+    "offset_heldout": 218252,
+    "ct": "BOLWNNNTDGRZBYTUSNLMJJKELOEGOPTLXUZBXCOXULTSGYOCPKKNINTQRMBGLTXBEOQURCQAFTHRDVBNZHDQNQQBVFYMAXQBU",
+    "key_window": "TWASIHNENHILFTUNDWASNICHTUNDWASFRAUEFFIDAGESAGTHATVONSCHAFFNERUNDKELLNERDASISTDOCHAUCHEIGENTLICHG",
+    "recovered": true,
+    "score": -7.406458832203036,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=compass ct=kryptos key=pt",
+    "offset_heldout": 157572,
+    "ct": "IINFZHURKEKRIGUNRXTLVRVIPFNAKZPTQIAARGOSIRPHNKYSNDNIRQIAPCIVXNALAGDBVLCCMHHZCXJDWOXWDKFDGJWPGXUNY",
+    "key_window": "MSTEMMEISENUNDBRACHENDENNAEHTISCHAUFWASMANNIEDARFMANDARFKEINSCHLOSSAUFBRECHENWASEINANDERERZUGESCH",
+    "recovered": true,
+    "score": -7.340876330010991,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinclock ct=giza key=ct",
+    "offset_heldout": 102226,
+    "ct": "YPWFTJQKZOXJQSGCTZLEJMXKVBOXEDGCKCTSLAZCMOTYJFDNSJMSPZEADJBZBKWSMNGJJYKUCAWWSZSNNSPNFNHTRFEFHRTZM",
+    "key_window": "RUEGENBEINAHAUCHICHDENKEWIRBLEIBENNOCHEINPAARTAGEHIERINKOPENHAGENNATUERLICHMITAUSFLUGNACHFREDERIK",
+    "recovered": true,
+    "score": -7.400488133076711,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=berlin ct=sanborn key=pt",
+    "offset_heldout": 67443,
+    "ct": "OEGMJQGYEKOVPXQJFOSXVBLUZZGPYHBGTHEKURCTHEXTBXSGVRBHWYBKAKDMRCEBDIOFZIHVGRQSSHGCQUUPHFIODXKAROOZC",
+    "key_window": "EERWARTETNEBENDENENDERFRAUVONBRIESTABERDOCHAUFDEMSELBENKORRIDORLAGENUNDALSALLESSEINENPLATZUNDSTAN",
+    "recovered": true,
+    "score": -6.9402227755943855,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 3
+   },
+   {
+    "label": "quagmire-iv vigenere pt=sanborn ct=northeast key=pt",
+    "offset_heldout": 97879,
+    "ct": "QSGNKYJUGHKNLRFFCCEMUOOAHMLIQFXIAHWAIIFWENHIPTBDUMRHNDQFIDVMYRHDLSCJCLXJJLCJKSJSEFVZHPFCRODFYXAQU",
+    "key_window": "HDASHOTELSELBSTEINSISTSCHLIESSLICHWIEDASANDEREEFFIWAREINVERSTANDENUNDGEGENMITTAGSCHONERREICHTENSI",
+    "recovered": true,
+    "score": -6.454058706815336,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=palimpsest ct=eastnortheast key=ct",
+    "offset_heldout": 197224,
+    "ct": "BSNSCUHOGZKGMPOQCBFFBROCMLVKAMBDGHIUNCFTUYDMHBFSNBLOAWVMFZSKUTMKCESLHZKELCYDDIGLDXRACPMRDOPWGNSGS",
+    "key_window": "CHZUHARTUNDSOHABEICHDENNDENWUNSCHESDANNUNDWANNSEHENZUDUERFENNICHTHEIMLICHUNDVERSTOHLENSONDERNMITW",
+    "recovered": true,
+    "score": -6.83225492559245,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=worldclock ct=alexanderplatz key=pt",
+    "offset_heldout": 153113,
+    "ct": "GCXGVGNPUDWGVLLKZNSKLCAQBCKRQSYVFPXNYFHAZWRAUAMBAJKNRZTQEGMREKIZSZCURWJBWOIZKDVQOEOWDRHYITKYHYHPG",
+    "key_window": "JOHANNAISTEINEKLUGEPERSONUNDWENNSIESNICHTMITBESTIMMTHEITWISSENSOHABENSIESICHSZURECHTGELEGTUNDWISS",
+    "recovered": true,
+    "score": -6.486175369779725,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=kryptos ct=layertwo key=ct",
+    "offset_heldout": 34764,
+    "ct": "PJSULLPTJDFUZXYYHJELADFIQHYCGPVRUENVARLXKBMUSMMGPILXTKQHDJSVFUIQPUHIIPKISHNEGMZHIHCYBLDPQEZXRHNUK",
+    "key_window": "UPPENANKAMWARNIEMANDDAUNDWENNSIEDANNZURUECKKAMUNDINDENHAUSFLUREINTRATKAMIHREFFISCHONENTGEGENUNDSA",
+    "recovered": true,
+    "score": -7.440491229891556,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=tutankhamun ct=lucid key=ct",
+    "offset_heldout": 41067,
+    "ct": "JECFOQQPZNRDFELGGMCTVOVVNZXENFKKUITEVETHFQKJMMNLEIKTKFJJQBWITZAHYAICSYPDUSFCRGYCBCFRKDKSAMDJSJILJ",
+    "key_window": "SEHENERZAEHLTIMMERSOWASUNWENNICHEINREINESHEMDANZIEHENWILLFEHLTEINKNOPPUNSOISESNUSCHONSOLANGEWIRHI",
+    "recovered": true,
+    "score": -8.026590288221517,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=pyramid ct=enigma key=pt",
+    "offset_heldout": 210115,
+    "ct": "NCRFWQDHHFWKUNMAEEPXTEFZJEWKOFTLOJIPYKTWBAWYYBRINMGBIDAYLZGLDBTNBFWIESHDZKRHUTAHYBHBWKTKAESXWCZLO",
+    "key_window": "NSCHENEMPFANDVONINNSTETTENUNDANNIEWARNIEDIEREDEWIEWOHLFESTSTANDDASSANNIEERBTOCHTERSEIUNDHOHENCREM",
+    "recovered": true,
+    "score": -6.518210685388415,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=shadow ct=kryptos key=ct",
+    "offset_heldout": 67036,
+    "ct": "LHJFOXPDZCTCXNHZPZZIJYCRFUDMZOIORNLODCHEOSYQQSFQWCLSMHNPMZINSQBOXEWSRWWSBXJKCOPRGBOHKDHSRGXVHHYDC",
+    "key_window": "BRIESTDIEFREUDEDESWIEDERSEHENSWARGROSSDASWARTENINDERGEPAECKHALLESTELLTEDIEGEDULDAUFKEINEALLZUHART",
+    "recovered": true,
+    "score": -6.651970147580879,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=howardcarter ct=worldclock key=ct",
+    "offset_heldout": 40859,
+    "ct": "ZPMUJNIBBRLMTDQQUIEJKZIDYYXXPFSRQVOHOQFRHUMZLCTROTBYALLUDBKWXTDRDUULYNRVTTEWHBNXXOANQWIDGQEUMGHVM",
+    "key_window": "USSGLEICHTROCKNENUNDWENNESDANNMORGENNEBELTODERNASSFAELLTDANNSCHADETESNICHTSMEHRABERDASMUSSICHDOCH",
+    "recovered": true,
+    "score": -7.086003811095632,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=layertwo ct=berlin key=pt",
+    "offset_heldout": 40974,
+    "ct": "KFXABUJWJANJFCIEMJENZFRQYLRFFWGIDHYAOVBUEVWJXBSTBBYYISOXVPUZXEKGCKLBBUHXSAJVWDLNIEMCWEQWHZDNXGUXP",
+    "key_window": "ESENISTEINEMERKWUERDIGEGESCHICHTEKRUSELACHTEUNSINNISESROSWITHAUNDMEINEFRAUSTATTAUFSRICHTIGEZUSEHE",
+    "recovered": true,
+    "score": -6.599466547954959,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=invisible ct=shadow key=ct",
+    "offset_heldout": 197433,
+    "ct": "IMXIPNBRGFBFYWNNRUKYTIPRFSXITIYLGOFCRYUSUOMDREAHGKOLMRUUVCTKGOKFNFAYSXMBSKCIBBXCMRLWVBROVPVVGUUIL",
+    "key_window": "EISSTALSOUNTERZUSTIMMUNGIHRESHERRNGEMAHLSICHSEHEDASSSEINEERZIEHUNGDAHINGEHTDASKINDVONDERMUTTERFER",
+    "recovered": true,
+    "score": -7.561593908310786,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=kryptos ct=langley key=pt",
+    "offset_heldout": 193577,
+    "ct": "SLMUIBYBRWKVDDESBXEIQVTUIOMJULRRWPXBBRVFVCIWMJTPUMHMOGEJNNAVFVPNAPPRJVBJUITVYGSYBRPESLJSABFFAIZAE",
+    "key_window": "CHHINSAGTESINDSOLLESEIGENTLICHNICHABERESWIRDJAWOLLMALGEHENUNDALSDERWAGENHIELTNAHMERDASGITTERAUSUN",
+    "recovered": true,
+    "score": -6.419873573376632,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=kryptos ct=memory key=pt",
+    "offset_heldout": 143376,
+    "ct": "GIIFCURILSYVAYOAAACLGQQSEIZUWEVVASKOZMFQRQEVNAULWQGDMVJFMCYALZIUMUGXJXNJTVPVJYQKHFLTDATHHHJUZTEHL",
+    "key_window": "HELLEMORGENSONNENURWENIGPASSAGIEREANBORDINNSTETTENGEDACHTEDESTAGESALSERMITEFFIVONDERHOCHZEITSREIS",
+    "recovered": true,
+    "score": -7.622778369485189,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=lodestone key=pt",
+    "offset_heldout": 156886,
+    "ct": "WDWXXSKNSEOTWMOXPSCAQIOFETGXEQNDWXFRTVMEKEYPAFXWNCDNPWCCNYLQCIJFWRRUTTPARKONUDSYXUDQLQUNUFSJZYKDJ",
+    "key_window": "SCHIMPFIERENMIRMEINELIEBEARMEFRAUUNDDERARMEMAJORNUNISTERTOTJAROSWITHAWASDENKENSIESICHEIGENTLICHSO",
+    "recovered": true,
+    "score": -7.989222646767857,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=giza ct=lucid key=pt",
+    "offset_heldout": 98452,
+    "ct": "MBJWURXOPPQVSESWRPABUYBNZQTAGDBDVFEVIDFOCSBMDDHQVUFSBUGGUMUUKTHUCWQDVNIFYFHAXQLCQYWMTYKDZNNTHCBUX",
+    "key_window": "ENSCHWARZENWASSERFLAECHESCHWAMMENZAHLREICHEMUMMELNESSIEHTWIRKLICHNACHSOWASAUSSAGTEEFFINACHHERTHAD",
+    "recovered": true,
+    "score": -7.154125658344928,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=lucid ct=enigma key=pt",
+    "offset_heldout": 133780,
+    "ct": "QNGNYAHZSOTBKVYNDDBCAJZVLBSKJMCEVHBOFXBDUGHZNVACFVZJLLNWVTQTDCBCBPSGMNOUASCKYWZUUPQKJBCTQFVLSUEQB",
+    "key_window": "FRAGTEWIESIHRGEHEUNDORDNETEDANNANDASSIHMJOHANNADIELAMPEINSEINZIMMERBRINGEDIELAMPEKAMAUCHINDEMGRUE",
+    "recovered": true,
+    "score": -7.1917507492106605,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=cairo ct=undergruund key=pt",
+    "offset_heldout": 127295,
+    "ct": "CCEBHFLDHPDLYDMWUCAJQLGPONDHUFYPIOPVCLROLYUVFRDQZDZDPIPJUMABJUKPAKXVLAGYSYEFVMWSHKNQIOHOFKSCAZNOC",
+    "key_window": "AUFDASMINISTERIUMJETZTWARMITTAGHERANDIESCHULEAUSUNDALSANNIEIHREMAPPEAUFDEMRUECKENEBENVOMKANALHERA",
+    "recovered": true,
+    "score": -8.137993023845407,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=egypt ct=urania key=pt",
+    "offset_heldout": 133832,
+    "ct": "WLQOJPBBVRFIZZNLZOQRTEOTQVCWIXBTZZPWSYSEWXDVRYVMXSWJTDTFDXSIGOCPDNYOIKWJUTFFDARWOYQPIFSZZCRTVHEAP",
+    "key_window": "MPEINSEINZIMMERBRINGEDIELAMPEKAMAUCHINDEMGRUENENSCHIRMBEFANDENSICHHALBDURCHSICHTIGEOVALEMITFOTOGR",
+    "recovered": true,
+    "score": -8.135089093660639,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=cairo ct=berlin key=ct",
+    "offset_heldout": 231202,
+    "ct": "MTOXCORZURIUXWXQLSBGRVDRFSCYKGRDHWXRJGDZHSKTJSVMJFTTIIHEECSEGHKRIRRNWSRALDYMRXCKHDBSTXOHXTSJCJUKZ",
+    "key_window": "EBENIHMAUSEINERNACHBARFURCHEAUFFLOGENWIESCHOENDIESERSOMMERDASSICHNOCHSOGLUECKLICHSEINKOENNTELIEBE",
+    "recovered": true,
+    "score": -8.232617577959337,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i vigenere pt=memory ct=standard key=pt",
+    "offset_heldout": 9354,
+    "ct": "XYUTEMCRFEICXKDFQRITURFFOKDSAQEAJCFSQZDXCZVIVPXFZZMQHTCADORHIXAGQIFUTMQWWAFXDCBXXZCTLBWIIBHCDRZHI",
+    "key_window": "UNDLINDEQUISTFOLGTENUNMITTELBARUNDALSGLEICHDANACHAUCHKRUSEMITDEMLANDRAETLICHENSCHLITTENVORFUHRTRA",
+    "recovered": true,
+    "score": -7.410249557690752,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=tutankhamun ct=sanborn key=ct",
+    "offset_heldout": 212624,
+    "ct": "ZPPVNVUZAIFAMNRVOGONRYGEAEQFAAAUQSBIBUMRTFVYENGKVCLWDHUHAASIMQYVFWXTEJLIJEPIFFUIBXKHDDBXUKJBEVCVQ",
+    "key_window": "EKOMMENDENKENSIESICHBEINAHENACHWISBYESISTKOMISCHABERICHKANNEIGENTLICHVONVIELEMINMEINEMLEBENSAGENB",
+    "recovered": true,
+    "score": -6.94236876962883,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=digetal ct=lodestone key=ct",
+    "offset_heldout": 236042,
+    "ct": "RYRYHWJHEYHSQGTAJJICJLOWCQIVDRFOFKYPKQCDZSOHTOPXNPMHQXNDJSRQZGCUCKISKWFYGVSMTUUWZPEQKBSQHOYEMPMTU",
+    "key_window": "ERLETZTEDASSERMEINEIGENKINDINEINERARTABWEHRGEGENMICHERZOGENHATSOHARTESMIRANKOMMTUNDSOWEHESMIRTUTE",
+    "recovered": true,
+    "score": -7.034379164338506,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i vigenere pt=clock ct=standard key=ct",
+    "offset_heldout": 49200,
+    "ct": "DHQHMYCSPRXBFIACYWMZWZGZHSPVVYBWAGWELHAOYYZJRATZSAGWMTGAESEFRVRJHDMTSBTVEQBEJZXPAHGGIGFZMVGYODYZD",
+    "key_window": "EFFILEBENSAGTEERMEINESCHOENECOUSINEWISSENSIEINNSTETTENDASSICHSIEAMLIEBSTENFORDERNUNDTOTSCHIESSENM",
+    "recovered": true,
+    "score": -7.949709244609191,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=northeast ct=carter key=pt",
+    "offset_heldout": 32258,
+    "ct": "AQNMWTGIIEVMWUKLEDUHADDRERADGDISFGFAIHBWEYKWDEWMXCFVSZQANJMMDSKRFNZPFIDPMWKIDHLCTNVQQIMYBJUACPIDB",
+    "key_window": "CHNUNSEITWOCHENSTEHEVONVORNHEREINENTSCHULDIGENINNSTETTENLACHTEKURICHSOLLESAUFDIEKURSCHIEBENDASIST",
+    "recovered": true,
+    "score": -6.995646443719333,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=enigma ct=shadow key=pt",
+    "offset_heldout": 25853,
+    "ct": "LSFGLKUOBLGDBTHDXKOUZPGJXDUHHGHKXXHESBQCPALTYGYUZHFOAAKCPCBFVCGBHILFQJPDJOANRZPCVUCAABWMDVOQFYSBW",
+    "key_window": "HSIEBITTENGNAEDIGSTEFRAUMICHDENDAMENVORSTELLENZUWOLLENEFFINANNTENUNCRAMPASNAMENDERSEINERSEITSSCHO",
+    "recovered": true,
+    "score": -7.254823951124871,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i beaufort pt=compass ct=standard key=ct",
+    "offset_heldout": 29851,
+    "ct": "FYXCJRKABRRCWNIDURMORKEXOFNZMGWQYLDJSYUQLSEXLSDKJYVBRVNUITJPWGJMWQYKORODNEQYJONKEAWISKGQVYEFOLTHD",
+    "key_window": "RESBEGLUECKTMICHSODASSICHVORFREUDENICHTSSAGENKANNWIRDESDENNAUCHSEINWERDENSIEDENNAUCHKOMMENDAMITHA",
+    "recovered": true,
+    "score": -6.9206179782377975,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=giza ct=enigma key=pt",
+    "offset_heldout": 90222,
+    "ct": "KPGMYXQARVSQJQBCOHXIDUHCEVNTNLORKRRURMDBHFELFQSVGFXETGIHVDOYHXWJMVADBDEQOYWYKSZZFTXACKPFAOMPETKFC",
+    "key_window": "HBESONDERSENTGEGENKOMMENDELIEBENSWUERDIGKEITAUSGEZEICHNETERWISSEWASERANIHMHABEUNDSEISICHERIHREINV",
+    "recovered": true,
+    "score": -6.896341953911637,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=lodestone ct=sanborn key=pt",
+    "offset_heldout": 4501,
+    "ct": "AYFQUWQUUFPBOPLUSQGAKDGPHJATEMMHFFJRZNRPONCJQUPGLOEEVNITGUHRWJUVFOTSIUWOLVCHGDBXKKDYZDIJAKPHADCLU",
+    "key_window": "RSEHENNICHTWOHLANDERSSEINALLESISTSCHIEFUNDVERFAHRENVONANFANGANRINGRINGWENNICHNICHTIRREHATESDRUEBE",
+    "recovered": true,
+    "score": -7.051539342803944,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=iqlusion ct=mengenlehreuhr key=pt",
+    "offset_heldout": 115705,
+    "ct": "FZUKWEHHHEOETGEYSKZQJKCIZZAJCXVQZXNZLYPPPXOGRHBMBISEVPATFBKYZRSZRYQDIAYKNQDEIYYRMFLUBEWKRBHNLVZHI",
+    "key_window": "OTTVERSSCHRIMMISTSCHLIMMROGASENZUMRASENABERWEHDIRNACHSAMTERVERDAMMTERMITEBENSOVIELEMPHASEWIEVORLI",
+    "recovered": true,
+    "score": -8.07668181571085,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i beaufort pt=kryptos ct=standard key=pt",
+    "offset_heldout": 129989,
+    "ct": "XBKGMIURPFUTNPDVNGWMJQZYRAFKKBAUAHEDTNGSGGGEEVXAVQFILKGALRIWORFTZOSZDCKDMTOPSLBGXUNHKBMCZKMDPDRTX",
+    "key_window": "KEDERDOKTORWIRDINEINERSTUNDEHIERSEINTUNURALLESWASERSAGTUNDWENNERDICHVERBUNDENHATSOZERRENICHTUNDRU",
+    "recovered": true,
+    "score": -7.007228015245014,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=northeast ct=lodestone key=pt",
+    "offset_heldout": 131573,
+    "ct": "UKODMIPAPLVYUYEIFXBKSLNOEJWHYQLNDSDYQLVPOLZKPADVUIYXOGKMIRVQEFTXLLWIMZKQTUYUSRGZOIUXJEQBHNUCVIHLQ",
+    "key_window": "FGESTANDENUNDINDASNEBENANGELEGENEZIMMERDASSELBEWOMANMITSOVIELEIFERUNDDOCHVERGEBENSNACHDEMVERBANDS",
+    "recovered": true,
+    "score": -6.866908607628785,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=clock ct=lodestone key=pt",
+    "offset_heldout": 116501,
+    "ct": "DQYYAHWOQVDLXBKDWRIPQLGGHVMWLDLBZHTXNOHOLGAGDYJYTQPPZOGDYIHRGPCMZGOVAADNLISIIJYWVEFTHDZOACSUTYWVI",
+    "key_window": "WARERAUCHEINTENORINNSTETTENBESTAETIGTEDASEINEWIEDASANDEREUNDEFFISUCHTELACHENDDARAUFEINZUGEHENABER",
+    "recovered": true,
+    "score": -6.924109124565865,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=lucid ct=northeast key=pt",
+    "offset_heldout": 198819,
+    "ct": "SCDAYUHMCQBSJRSCQLUNSQUBQQJWIHZRNVYZYFQDKFNMTAPVSMJNSEOTBNTMMWHBNJTMAEHJEMKDPXWEZMFAAVNHNKBFSQBGK",
+    "key_window": "EMGEHOERTIHRHERRGEMAHLZUMEINENBESONDERENVEREHRERNUNDERWIRDMIREINEBITTEDIEICHANIHNRICHTENICHTWOHLA",
+    "recovered": true,
+    "score": -7.093217742944778,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinwall ct=mengenlehreuhr key=ct",
+    "offset_heldout": 142114,
+    "ct": "OXAHNEFSPVSHFRKEEPHGMUZQJJGPSKHTPDSDAQJMYEUSLTPLLPBWHZZQPEWCWAJEGZOBWTCTXRUGAXTHREXBMUALLJBHQMGPL",
+    "key_window": "NDENICHFINDEESFURCHTBARDASSSIERECHTHABENABERSIEHABENRECHTICHQUAELESIENICHTLAENGERMITMEINEMMUSSESS",
+    "recovered": true,
+    "score": -6.282879807178919,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=cairo ct=enigma key=pt",
+    "offset_heldout": 25057,
+    "ct": "DZYBVDGZJIHQVBQROINXKOUGMLMTESLKKYHCSQRYAEAUKYHPXLRZAYXFCUDFMWAYSORYKZTWTUKGKWZKHVWZUXZNPDRCKQUMV",
+    "key_window": "LBEDARINAENDERNDIEZEITENNICHTSUNDVIELLEICHTISTESAUCHRECHTGUTSODENNWORAUFESANKOMMTMEINELIEBEJUNGEF",
+    "recovered": true,
+    "score": -6.819632343173517,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=egypt ct=kryptos key=pt",
+    "offset_heldout": 40076,
+    "ct": "OYAZQZFGZUZMVCQTFTESWTOKTDUXTHESQQMWPHMABRCPTQWTOWFSHDCAVZVBYMYSNRCXAATAEGFDVRMEDGBKHIWWKFYSROITD",
+    "key_window": "EBENDURCHIHREGESCHICHTEBESTAETIGENALSIHRMANNEINTRATUNDSAGTEMUTTERDUKOENNTESTMIRDIEFLASCHEMITDEMLE",
+    "recovered": true,
+    "score": -7.284410231835925,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinwall ct=cairo key=ct",
+    "offset_heldout": 187081,
+    "ct": "WOOFUDXHZLDURTYOUACJGDFCTXHFKNMFZHQRDBRPQVLYHZPEQWVSJUQSGJJTDZIUMOTRHEZHITSJNCUMEHUBWBGOJNGNQJGZY",
+    "key_window": "FFREUEICHMICHSCHONORDENTLICHDANNSOLLENSIEMALSEHENDASVERSTEHEICHUNDWENNICHESNICHTVERSTUENDEDANNWOL",
+    "recovered": true,
+    "score": -6.249834423063556,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=undergruund key=ct",
+    "offset_heldout": 114338,
+    "ct": "HGLSCFHTDALLNCGCGHMMAXVYFZIMCAXTJFOKAWLZCTYYFURZUJMNFNTWWKYFODTILGRZUSTQLSYXAIINMQXWOUZKBLSFBWSEA",
+    "key_window": "ASBLIEBDANOCHMALMITVETTERBRIESTSPRECHENMALBEIHILLERESSENDASISTKEINRICHTIGESBERLINERLEBENABERNUNSO",
+    "recovered": true,
+    "score": -6.860791950861,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=kryptos ct=palimpsest key=ct",
+    "offset_heldout": 13792,
+    "ct": "YYWNJOXWJANNRXIZAWXSCSIMZHBPMQSEFCDLFEUJTSPRTHLQHHHYHUUYTZNWEPAXVQROFADJQNYSCMGLZLJCGKVSGONTQKIVC",
+    "key_window": "NNERSTDIEWAGENHERANSINDDIEHABENHOHERAEDERUNDUNSEREPFERDESINDAUSSERDEMDARANGEWOEHNTABERMITSOLCHEMS",
+    "recovered": true,
+    "score": -6.952049933630794,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=sanborn key=ct",
+    "offset_heldout": 19444,
+    "ct": "XAMKCGJHBWXDRFMYKNWQOJLEINKJDBXJUXEXHTJESRUQQESRCAUDSYUXWAXYDLQKZIBXENYJKSJTXNZPMXDMDNFICZVFOAHBN",
+    "key_window": "SCHNEEDAECHERNNEBENIHNENEFFIBLICKTESICHUMUNDIMNAECHSTENAUGENBLICKHIELTDERSCHLITTENVORDEMLANDRAETL",
+    "recovered": true,
+    "score": -7.589501807502745,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i vigenere pt=tutankhamun ct=standard key=pt",
+    "offset_heldout": 79262,
+    "ct": "CPNNIZDSPWYKPVJVZMHMQUPXKWKTKZGSNAZCJWSDONAKANXVZLALLPKEOEKDCKSWUGXSFPEANHFYXOUSGDAWMZLJVXOPQZJFG",
+    "key_window": "HNUNDALSEREFFISAHWARSEINERSTESWORTGANZDIEMAMADIESEWOLLTEDENVERGLEICHABLEHNENUNDMEINTEZWANZIGJAHRE",
+    "recovered": true,
+    "score": -6.738060689970413,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii vigenere pt=standard ct=pyramid key=pt",
+    "offset_heldout": 144135,
+    "ct": "AQYDJEOBIYHYDPXVPUGZOCJHDNLIBPCJUSFKOEBTNRTNVQEOYHUYTCVNVGOZBRFTCMDHMRHDMOHRTEBPZSDKAVCOEXXAOEMNB",
+    "key_window": "HAEUSERREIHEMITSCHIFFENUNDBOOTENDAVORUNDNUNWARENSIEHERANINNSTETTENVERABSCHIEDETESICHVONDEMKAPITAE",
+    "recovered": true,
+    "score": -7.28978548655161,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=lucid ct=howardcarter key=ct",
+    "offset_heldout": 76617,
+    "ct": "YAZYPVGNLARWWZSIWZGPVEDMFTUFEMUXQHWAXSYHFLOFLDOOBODRIOPIANNBRUNOZOQUQPPHGHTLIRADOLNXETZPGJVQHPPMW",
+    "key_window": "EDACHTDASSDASSOSCHMERZHAFTSEISIEHSTDUWASICHDIRGESAGTHABEMANSOLLDENTEUFELNICHTANDIEWANDMALENGESTER",
+    "recovered": true,
+    "score": -7.906398647411874,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii variant-beaufort pt=standard ct=invisible key=pt",
+    "offset_heldout": 212944,
+    "ct": "TQHTVOEPVMCCXALOZXCOQGXKVEFIIIBCKMHNKFRVINFIRWOQSGFUWVRRAYIEIECTBOALJASFPFBOHAJSIBDHUFTHOFUXNTPEX",
+    "key_window": "NICHTALLZUWEITDAVONISTDERHERTHASEEMITWEISSENUNDGELBENMUMMELNICHHABEDAVIELANIHREHERTHADENKENMUESSE",
+    "recovered": true,
+    "score": -7.289837204194003,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=pyramid ct=magnetic key=ct",
+    "offset_heldout": 86541,
+    "ct": "ULCSBVWTPMRICHHCCHGYDFRRFHXZHBNMOGBGCTDNQMRBBVXQTPCDSOLNKAZZBRXWMBXYTLJYEWBXQIXKYOQQJAVXRMYLWNOUF",
+    "key_window": "WERTEINBISSCHENSCHMERZHAFTUNDEINERECHTESTOERUNGWEILESEINENSTRICHDURCHUNSEREPLAENEMACHTEABERMEHRWA",
+    "recovered": true,
+    "score": -7.221480265804752,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=digetal ct=mengenlehreuhr key=pt",
+    "offset_heldout": 219021,
+    "ct": "TBPEUPYELEBEXQRONVYXCDFLZABKGWCMPMVPZZLBNPHJZVUIDRRMOVQWCTZMWKXGMLZMVLRVKDBBDERWMVYEJYPWLRZDYCWQU",
+    "key_window": "DEBEWEGTENDUGEHSTIMMERSOALLEINSAGTEFRAUVONBRIESTUNTERUNSERENLEUTENBISTDUSICHERABERESSCHLEICHTAUCH",
+    "recovered": true,
+    "score": -7.157571563017399,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=abscissa ct=enigma key=ct",
+    "offset_heldout": 202065,
+    "ct": "LEKOZECDFXLMHYGTMWVMZODIHQCJIXXTCUIZCITKAVYYKSUEYLLOEEXMFEQAFUJTYSMAQHWDZLEAIBITGLJMZETLSDNOERZBI",
+    "key_window": "AUCHEINENKANDIDATENUNDDERISTFORTANNIENICKTEWARUMISTERFORTICHWEISSESNICHTWIRHABENNUNWIEDERDENPREDI",
+    "recovered": true,
+    "score": -7.2621731370820894,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=cairo key=ct",
+    "offset_heldout": 39548,
+    "ct": "CPLGTPFCAEMVSZSAYTKNUHMGSLKYWMRPMOTWRWCFUVNQMRKEEWIFGRXHENWXTZHWEGFQZLTUPZZHSKNFFETWUTWOMVHNGEGYX",
+    "key_window": "TDEMCHINESENNOCHERZAEHLENGESTERNKAMDIEJOHANNADAZWISCHENDIETUTIMMERSOVORNEHMFUERDIEISTSOWASNICHTSI",
+    "recovered": true,
+    "score": -7.24762291868759,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=mengenlehreuhr ct=weltzeituhr key=pt",
+    "offset_heldout": 17430,
+    "ct": "VLZJYBWGOIWNELMBMEVZXDAYPBZSWKLGWPYYWBVIBFZIMCDWMSLVHZYEKQJIAFOTDOIUTKDVTNEOLBDGQLIZYSDMRIOVFOGGL",
+    "key_window": "VERSTAENDIGTWARENTRATDERMAJORDERUMSIDONIEZUHELFENGLEICHZEITIGMITDIESERAUSGESTIEGENWARWIEDERANEFFI",
+    "recovered": true,
+    "score": -6.883660381568609,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=howardcarter ct=alexanderplatz key=pt",
+    "offset_heldout": 217448,
+    "ct": "DPDFYDCCHLHWWKPMRVXEZQMHVHPLUQOIJLFAMFNOZNOHFBIWVJTTJREWPBHTZTCQHVEBKWDKWIEMKCSQMIIHGNXMMXTXSGEGN",
+    "key_window": "BINEGOISTISCHGENUGICHWUERDEDASOPFERAUCHANNEHMENWENNICHMIRETWASDAVONVERSPRAECHEMIRSTEHTESABERFESTD",
+    "recovered": true,
+    "score": -7.686770269361102,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=eastnortheast ct=langley key=ct",
+    "offset_heldout": 88732,
+    "ct": "LLDPYXMMXZHMCMJBSLJQMMAKEBZYZIEABAISOJCVLMJQQAAJGLLTXKKMXDOZQZZVRUPYLZMOMJAAXIMWHEJBMYBRHQXZFFQPH",
+    "key_window": "FTRENNTEMANSICHNACHDEMNOCHEINRENDEZVOUSFUERDENANDERENVORMITTAGVERABREDETWAREFFIWARZIEMLICHFRUEHAU",
+    "recovered": true,
+    "score": -7.165742198420569,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=undergruund key=ct",
+    "offset_heldout": 189974,
+    "ct": "YFXMZFOKVPVGDOATAKEEVBRWCIQXZLLFGZHHSUOKPSNTUCZKMLMOJRGJHACMNHPBEYUMDMBHHQAAKLXPODNYAFOTTPSRGLZAA",
+    "key_window": "UEBERHAUPTALLDASZUHOERENESISTNICHTDASRECHTESIEHICHMUESSTESOVIELZUTUNHABENDASSICHNICHTEINNOCHAUSWU",
+    "recovered": true,
+    "score": -6.734988714622313,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii beaufort pt=standard ct=lucid key=pt",
+    "offset_heldout": 3205,
+    "ct": "RBRFQNQWKSWMNUZIKQTCQGIUYUAFHXFIKTFHQYWRHDCXWHSBSYOIUCNDYZNFGHUTLLLWBXSZUXVLACGYNYGFXNHZRFDMDNKSO",
+    "key_window": "EIGENTLICHZUSTIMMTEFANDTROTZDEMDENTONINDEMDASALLESGESAGTWURDESOVERLETZENDHERBEDASSERSPOETTISCHBEM",
+    "recovered": true,
+    "score": -7.789530942180278,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=northeast ct=mengenlehreuhr key=pt",
+    "offset_heldout": 67852,
+    "ct": "SYKSRQJYASGKKNGSBUPKNMTNGRWTYNIOEMIIEEVZBEVADQHLLZJHWQTQYNZMHPELZNRABRDWRNPXJZBOKLWEYHVCNIZRVQAKU",
+    "key_window": "FIWAEHRENDSIEDEMSOFAGEGENUEBERPLATZNAHMABERNURUMSICHGLEICHDANACHANDEMTEETISCHZUSCHAFFENZUMACHENDA",
+    "recovered": true,
+    "score": -7.313128703682113,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=weltzeituhr ct=egypt key=pt",
+    "offset_heldout": 69508,
+    "ct": "CILDHBRIKRVKMISHMISREZWVIFZQXGIQVCWTRMSJLSSDRRVQGZCXZGNOHUJWHKDYKREVVNNHOMKPLGWUDMHPTEOIPCBLYLFWW",
+    "key_window": "RNESMUESSEMITDIAETGEZWUNGENWERDENBIERKAFFEETEEALLESGESTRICHENUNDGELEGENTLICHEINELOKALEBLUTENTZIEH",
+    "recovered": true,
+    "score": -6.708657536855358,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=clock ct=urania key=ct",
+    "offset_heldout": 138911,
+    "ct": "RQLGVYZUGBAGNIBNWSUUIZSAHKEFMDZMEPJIRCQGRBDVQERNTXPSWVBAYODYKTEXLXZNHSXQZNTXTIHQUGNNKOHUBSZSHAPZL",
+    "key_window": "INEINZELNERMENSCHMANGEHOERTEINEMGANZENANUNDAUFDASGANZEHABENWIRBESTAENDIGRUECKSICHTZUNEHMENWIRSIND",
+    "recovered": true,
+    "score": -7.193380188466539,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=layertwo ct=egypt key=pt",
+    "offset_heldout": 171799,
+    "ct": "QXWDYTMMSSGKXPATDOCNVDXDGOMSYFWXUEXTFOXZEJBIPUJWOGCXDCJXTUUCEGJXEKSKWLJXVTQTFWOFRYNCJKAIVBEOQDEVH",
+    "key_window": "GENEIGTNICHTWEILWIRZUSEHRANDERWELTHINGENUNDEINABSCHIEDNEHMENVONDEMWASSICHGESELLSCHAFTNENNTUNSALSE",
+    "recovered": true,
+    "score": -6.742499265218504,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=langley ct=digetal key=ct",
+    "offset_heldout": 161802,
+    "ct": "GVLKYXBINCDFTXZTFVNKNXUYEUUXEGFUYWJCFWEZNETRYHLRBROADIYSSHBMGRQGFHDNUXOCJUQBALYDVGAKWQZFCMNNXQJPM",
+    "key_window": "ISCHABZURAEUMENSIEHIESSAFRAAFRASAGTEEFFIESMUSSDOCHSCHONNEUNSEINWARDERPOSTBOTENOCHNICHTDANEINNOCHN",
+    "recovered": true,
+    "score": -8.846462995766277,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=cairo ct=enigma key=pt",
+    "offset_heldout": 30990,
+    "ct": "XKEGIYMRQIYUYCCXYMQDQNUPYJNFKAEYEPNEAAIPPTIHREIEDTEUUDZAGJQUQJTYPOJIACKXJBIWXHAAMFNUOGKEPAOCRYXEC",
+    "key_window": "ANWANDLUNGENGINGENWIEDERVORUEBERSOTRIEBSIEDENNWEITERHEUTEWEILSIESNICHTAENDERNKONNTEMORGENWEILSIES",
+    "recovered": true,
+    "score": -6.582582712932627,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=pyramid ct=enigma key=ct",
+    "offset_heldout": 48349,
+    "ct": "KBKENEVDBJOOQFWSBXGWBKZVUSNTVBHYCVEQASJOLGZCWMBBYTRVQXNYAECDBLYZIIBCDNEWQOSTNIBTLQGLCICCNDEMLNAZM",
+    "key_window": "NDNICHTSOSCHWERFAELLIGWIEIHRNUNVONWEMNUNNATUERLICHVONVETTERBRIESTERISTJADEREINZIGEDENICHINBERLINK",
+    "recovered": true,
+    "score": -7.435724472741332,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=layertwo ct=magnetic key=ct",
+    "offset_heldout": 126122,
+    "ct": "LMHZSAYXTCBPCMFRJLHIEVXRRMIMGLZZQDJJKBASUCTBQRUUEJHVCIQXIBNIYRPEXZQFOIQATLHYRJUNQDBKPSIWFMHPSFDRM",
+    "key_window": "VONFLURUNDBALKONUNDHABENKRAENZEGEWUNDENNUNLACHTPAPAVOLLFREUDIGKEITDENNDIEGATTINUNDMUTTERLOSEZEITI",
+    "recovered": true,
+    "score": -7.165252346862919,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=egypt ct=berlin key=ct",
+    "offset_heldout": 180259,
+    "ct": "ASWSFFOZMHYKXYQMTIUPNGWDRSGZHTABPXGVAQADKITJBJMIGAZARYIFKCQKDZXTEFIDJZIEUFSLEIIODDIHPGSHLPAIVZGRX",
+    "key_window": "UNDZWARSEHRLANGESCHONGERADESOLANGEWIEEFFISELBSTINDERKOENIGGRAETZERSTRASSEWOHNTESCHONDREITAGEVORDI",
+    "recovered": true,
+    "score": -7.1724067108377,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii vigenere pt=standard ct=berlinwall key=ct",
+    "offset_heldout": 104273,
+    "ct": "YOPPIRVGBJNFEKBJEDOUTORGEZUQJWNAUHLXHFQXKCNPMHCTBSXMOHAZUHDWWKAWXZXGPPBXWMLFIEDNHYPNIUYMQRIPTGSST",
+    "key_window": "ARMIRSSOALSOBSIEIHNMEHRSCHAETZEALSLIEBEUNDDASISTINMEINENAUGENEINSCHLIMMDINGLIEBEHAELTAUCHNICHTIMM",
+    "recovered": true,
+    "score": -7.654368001792555,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=egypt ct=undergruund key=pt",
+    "offset_heldout": 24433,
+    "ct": "TWTNHDOBBKTOZBHGYQEFWOGNINDEWFFOAXUQDZPKPXMRCRZLIZGRYAZKWITFSGNVUXPHSNJDDQLUQIZYNFGTYZXVSEDWTMIFI",
+    "key_window": "NUEBERJENENALTENPADDENHUMORVERFUEGTEDERVONLANGERZEITHERWIEEINSEGENAUFDERFAMILIERUHTEUNDJEDENDERMI",
+    "recovered": true,
+    "score": -7.63270054662037,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=berlin key=pt",
+    "offset_heldout": 3865,
+    "ct": "RUMTKDELILWRWSOMNMVVKLHRFLNTADDEDROUQELUFPUEXFLGNXSNJYZZOGZKKIIGKPVQQFNGBAERWPTRPROEYWJQQZAEASYXD",
+    "key_window": "LESSEHRRICHTIGDERGEISTDERZEITABERZUMAECHTIGSEIGEISTDERZEITSAGTESIDONIEKOMMENSIEMIRNICHTDAMITDASKA",
+    "recovered": true,
+    "score": -7.475458982589194,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iii vigenere pt=invisible ct=invisible key=pt",
+    "offset_heldout": 162218,
+    "ct": "TYDHZPYEYUFDLJYYIAJAZWFHJNPWKQKUXSGQTTXLBSPYXQATDEZBYSMLSMCLASZAWWWRCOPPMIGNJRVXHOQKIYSIDLGLVBZAY",
+    "key_window": "OCHANDEREDIEZWINGENSWOSDRINSTECKTDAGEHTESAUCHUNDWAEHRENDSIENOCHSOSPRACHNAHMSIEDASTABLETTGESCHICKT",
+    "recovered": true,
+    "score": -7.994793562662568,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=magnetic key=ct",
+    "offset_heldout": 237922,
+    "ct": "OZHVDNNPYHASZTPMKYUDPESXRCHDWJIEOBTFFHNKPUQDXTEPMNMUXRAAQGJIDREHIKARXYJDJRLUTZFDHHXVOUZQOHFMQCMEO",
+    "key_window": "RGLAUBENDAREDENWIRIMMERVONINSTINKTAMENDEISTESDOCHDASBESTESPRICHNICHTSOWENNDUSOPHILOSOPHIERSTNIMME",
+    "recovered": true,
+    "score": -6.9509085957008505,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=compass ct=worldclock key=ct",
+    "offset_heldout": 204998,
+    "ct": "RZPTABZTYDHZZTRCSSZVNQULDLGCWPZRQLTWZPOPWHBINSDWEEBTRLUQVOJSTBLZMHRVHAFMIEPWUTPNZULMEKNWOOXBNFVZQ",
+    "key_window": "TERMIRDASKINDWEILEREINERMINISTERINNICHTSABSCHLAGENKANNUNDEHEERDASKINDSCHICKTRICHTETERSABWIEEINENP",
+    "recovered": true,
+    "score": -7.044372859081835,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=giza ct=compass key=ct",
+    "offset_heldout": 213988,
+    "ct": "XAEVDKNSBWABSCQGYCKACCZKQWDHEZZHENBZBQPFRUQBDXSRMZTGKXKNDUXTKDPZKQUHMXGDDPIZVACHZZGVARCMVNAVOJZTQ",
+    "key_window": "EUNTERBRECHUNGWEILSIEDASPREDIGERHAUSSELBSTNICHTGERNBETRATFRAUPASTORNIEMEYERWARIMMEREINESEHRUNANGE",
+    "recovered": true,
+    "score": -7.635760669361768,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=northeast ct=urania key=pt",
+    "offset_heldout": 181474,
+    "ct": "MKZNKGELUCOFFKUEKKCLPWAUYUWMNZYRNRZIGOKJOFRBZECBPFAEWQFOTLFMWHTCBMHWTFCBMEAYDUEVFDHDNBQCLWRBKZMOZ",
+    "key_window": "NEINEADELIGEDAMEAUSSACHSENEINESEHRHUEBSCHEGALIZISCHEJUEDINVONDERNIEMANDWUSSTEWASSIEEIGENTLICHVORH",
+    "recovered": true,
+    "score": -6.832977615051007,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=lucid ct=digetal key=pt",
+    "offset_heldout": 228158,
+    "ct": "QBMTZJSEFSVNQAMYSWPXQTQKIUNTPENONVNDDMXDZVTSPWGMWJZVQMYXMMXEBSVLRYLWDWZXSAMLRWTBCWIAGRJNZGRQFQXDQ",
+    "key_window": "MIRHEUTEGANZERSTNOCHEINESTUNDESPAZIERGANGAMKANALHINBISANDIECHARLOTTENBURGERSCHLEUSEUNDDANNWIEDERZ",
+    "recovered": true,
+    "score": -7.392579629622981,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-i variant-beaufort pt=palimpsest ct=standard key=ct",
+    "offset_heldout": 215769,
+    "ct": "AOUIHOEZVARDJIAREQBIWYFFQNNGBNTCBUIVFEJKDRTKADIKSAYMPJXWRFYLCEDDNSYAWFLMWHNLDEOUQWZTCCSNRURYSQOYG",
+    "key_window": "REISSIGSTESKAPITELEFFIWARDENGANZENTAGDRAUSSENIMPARKWEILSIEDASLUFTBEDUERFNISHATTEDERALTEFRIESACKER",
+    "recovered": true,
+    "score": -7.755762125108641,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=urania ct=enigma key=pt",
+    "offset_heldout": 143553,
+    "ct": "NPNZRKPRVZPTJFMUYEZCQRGFACAKIKCHWXXHATMDYRQYMLOGTSVYICUZLKYJNEACSDPBGZCYFLLKGHRVQRYFPDJHIFCOVPMER",
+    "key_window": "TAGDAMALSABERERSELBERFROHIMHERZENNUNHATTESICHSVERKEHRTDASLICHTLAGDRAUSSENUNDDERNOVEMBERTAGWARINIH",
+    "recovered": true,
+    "score": -7.886479443996504,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=undergruund ct=howardcarter key=pt",
+    "offset_heldout": 182850,
+    "ct": "DDAGDOIDLQDXWOXQZXGRHDVXVRBUXGVNBUICCYUETWSQOQBYBRUEYEDAGSFREGSTCGNLTVWHQKGBJPSFJCJRGVIJLGTZOTLEB",
+    "key_window": "AUFENTHALTAUFDEMKORRIDORDESPENSIONATSDENHIERLAGERNDENDUNSTKREISUEBERALLHININIHRENFALTENMITSCHLEPP",
+    "recovered": true,
+    "score": -7.605001739893725,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=shadow ct=cairo key=ct",
+    "offset_heldout": 63851,
+    "ct": "WSPAOVAQRNYTPTPBAKKHUXRDABBFRFXDMFGGWNGFKGPNFBHIIFDICGQUKTOIZLAYFRVVXWVZMPNKQUAZHIEUEVUTJRANEZQFV",
+    "key_window": "ZEICHENDASSICHNOCHZUGNADENANGENOMMENWERDENKANNVERGESSENSIEDASGESCHEHENEVERGESSENSIEMICHIHREEFFISI",
+    "recovered": true,
+    "score": -6.900272370425171,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 3
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=egypt ct=pyramid key=pt",
+    "offset_heldout": 159762,
+    "ct": "HQHWOSKUROTTHQUBJBFWTFMMZNEQMTNIYGKYSSLDHLLKVGBAEKKPGBBXVKQZGGCDJPEVJXMHXEJFSZOBRCXKPDJGDYVIXTVCU",
+    "key_window": "ICHJOHANNADASSSIEINDENGNAEDGENHERRNVERLIEBTSINDJOHANNASCHLUGEINEKRAMPFHAFTELACHEAUFJALACHENSIENUR",
+    "recovered": true,
+    "score": -8.227968595560688,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=worldclock ct=lodestone key=ct",
+    "offset_heldout": 53135,
+    "ct": "JVFQCGRXXYCMSIUUXFAABDZCIMOZJQETNGOCJJQCFMZKFMGOTFINNUTRDKJWILYDXVYBIMLJZZDFUGLOOZPUBIYIQLGCOFGAN",
+    "key_window": "OWIRDESDENKEICHVONMIRABFALLENUNDICHWERDEWIEDERFREISEININNSTETTENHATTEKEINAUGEVONIHRGELASSENUNDWAR",
+    "recovered": true,
+    "score": -7.174444569535997,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=egypt ct=alexanderplatz key=ct",
+    "offset_heldout": 122588,
+    "ct": "ZPOUJLCQBKANZUJCZOTZUMVUTHBQDMEVUMBAPBGVKNEJJHRSFSKUPYMWRCAJQVXQNTYYWEEOTYMOWLKKGSYJFTPXRCXJTCLRR",
+    "key_window": "LWEILERSIENICHTVERSTIMMENWOLLTEMEHRNOCHWEILERSICHSAGTEDASSESDOCHNICHTSHELFENWUERDEDABEISAHERDERRU",
+    "recovered": true,
+    "score": -7.162252320911766,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=kryptos ct=undergruund key=pt",
+    "offset_heldout": 119358,
+    "ct": "JDFWCWTLKKLTKVWTEMUNZRALXUVOIVRJXOVFIKKXLIFQPOYJACHIWAKPBRMCHYPSNTEUUWDJWMLXQJLGLHETTNHWBAYAWIIVH",
+    "key_window": "IEBERINNSTETTENDAMITWARMANDENNAUCHEINVERSTANDENUNDZWARSOLLTEEFFIDAHINGINGEINWEITERERBESCHLUSSDIER",
+    "recovered": true,
+    "score": -6.907496521566631,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=palimpsest ct=pyramid key=ct",
+    "offset_heldout": 234289,
+    "ct": "KFBDWFGKKUHZVXIIUKRCFWLGJSDFHVZLMEYYMKCKIGCTQTZYUBLLBJDMXRLCPYCHARKANVBRPJBCDPXKUZWEEDVBKYVCSLFUD",
+    "key_window": "SSIEINNSTETTENSNAMENNANNTEWASEINENGROSSENEINDRUCKAUFDIEMAMAMACHTEUNDDIESERKLARZEIGTEDASSESZUENDES",
+    "recovered": true,
+    "score": -6.462020936047699,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=mengenlehreuhr ct=urania key=ct",
+    "offset_heldout": 221535,
+    "ct": "YNLRSHEQTVKFPNRYDMNBCMOJOIFCXYGFRTXELSRIEKVOMTKZPFPNKLVXETPKOKTPIKJXGMISPXEDDPVCYDDXNYHJSTYESEHUE",
+    "key_window": "NGFUERDENEMPFAENGERALLESWASUNSFREUDEMACHENSOLLISTANZEITUNDUMSTAENDEGEBUNDENUNDWASUNSHEUTENOCHBEGL",
+    "recovered": true,
+    "score": -7.3407009542040855,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=howardcarter ct=abscissa key=ct",
+    "offset_heldout": 129841,
+    "ct": "PEWATAILZHWRMUTVTBBWDSAKDYVPDYTFUDBWTCLGFKLRUBKFPOAZKPFEDISALVECIPHYELMZBUPBDRJYROZBXVQLBPQDXMHVX",
+    "key_window": "MMTNICHTSHERAUSODERHOECHSTENSSOWASUNDERWIESAUFDIEWUNDEUNDGABIHREINENKUSSDUHASTABERNICHTGEWEINTDAS",
+    "recovered": true,
+    "score": -7.049021544812064,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=palimpsest ct=invisible key=ct",
+    "offset_heldout": 163967,
+    "ct": "TKDGTYJGNEUCPDQLVFDAIUUNHRMCCCIVYZCHFGKJYPNBGQACRIPKWWMAHLRTSWXUOXPPHAZCJGPKJSVVOBJUVTWXDPANDLTLG",
+    "key_window": "NICHTREMEDURGESCHAFFENWERDENMUESSEREMEDURWARNAEMLICHEINLIEBLINGSWORTVONZWICKERWOMITERMICHOFTGELAN",
+    "recovered": true,
+    "score": -7.414986321760551,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=sanborn ct=undergruund key=ct",
+    "offset_heldout": 131025,
+    "ct": "GELDEVGXPLDQHMSYPFMXHXRLWWYCCWDBPDZKRKSPCYKGNIMHGLKODGJHUDQCWJRARGSLGKQMCZCJAAHHNWZUUUYGUIUSKIMLH",
+    "key_window": "SGETANUNDSICHZUEINEROMELETTEMITAPFELSCHNITTENAUFGESCHWUNGENANNIEWURDEBEIDIESEMANBLICKEDENNAUCHETW",
+    "recovered": true,
+    "score": -7.753812175357164,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=layertwo ct=berlinwall key=pt",
+    "offset_heldout": 122327,
+    "ct": "QKOFCPGSIACYXVAZNDPDHBVORBTLBCBPARAIQIMDQBTKYKVGZRJUWFUUKUJJPVPMQOCIVPKIPIPQISMDGJAJXIGBYWOCQEBZG",
+    "key_window": "ICHUNTERDERHITZEINNSTETTENHATTEDIESENLETZTENBRIEFMITGETEILTENEMPFINDUNGENGELESENETWASERHEITERTABE",
+    "recovered": true,
+    "score": -6.617342256319735,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=mengenlehreuhr ct=abscissa key=ct",
+    "offset_heldout": 210502,
+    "ct": "MITRVAMLGALNNVSDPBHOKDQEZSRGJDFADYCBABBXFTKBXCSRLUDWAZFMBJZAAHSXEEEMNWJREOGKSAKTMUNCWQMZVZOIDQHFY",
+    "key_window": "EMPLATZUNDSTREICHELTEIHMDASSPAERLICHEHAARAUSDERSTIRNABERSOSCHOENDASALLESWARAUFEFFISGESUNDHEITHINA",
+    "recovered": true,
+    "score": -7.302724235493045,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=compass ct=clock key=ct",
+    "offset_heldout": 53019,
+    "ct": "BCQIGEZUNABRMUPYKATUKKNMSHGTEZOCCNBHXEPCABSBWQNRERMWWUODIAKAXTCLGTZUVEKDMWMPTKMQYCDRSZDZGGYGEUPZG",
+    "key_window": "SSEINWIESWILLSOVIELWEISSICHICHHABEMICHEINGANZESJAHRLANGUNDLAENGERINDIESEMHAUSEGEFUERCHTETUNDWENNI",
+    "recovered": true,
+    "score": -6.426662754897782,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=shadow ct=digetal key=pt",
+    "offset_heldout": 39664,
+    "ct": "YPMUPMWRCJXYRLCSIRLCDSRCFIYWGPOEJHWHLAUKLMCPLNKYOPXADZTXZLYRHFZLYTVKHBWOXVQJYYAHDSJXBCTBBAJKKZFQN",
+    "key_window": "SESWASGEWESENISTICHMEINEMITDEMCHINESENUNDMITTHOMSENSNICHTEWENNESNICHTSEINEENKELINWARDIEKRUSENICKT",
+    "recovered": true,
+    "score": -6.630002173949445,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=berlinclock key=ct",
+    "offset_heldout": 140771,
+    "ct": "XCNHKLQPMQJSXQHJDRFYYNGYCYMHZYSRZDQTOEGQFVPVQOMMMXIJQXSTLWILEDDHGDHYTJEAEAJRQOKKMZNXBSYTKRNNDPRYB",
+    "key_window": "UNDWASSCHWERERWIEGTDERFLECKAUFMEINEREHREEINENHALBENMITWISSERUNDNACHDENERSTENWORTENDIEWIRHIERGEWEC",
+    "recovered": true,
+    "score": -7.27692654907951,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=digetal ct=cairo key=pt",
+    "offset_heldout": 30425,
+    "ct": "LFQQYOFBQGMWLKZIYJOHCQBLCQPJXMDYOGIZWCYCNDBWTWMMNJNMPRMNMCNAFZQHQXKEQAASCMLIYUXRUPQCAWPXGMHURFHCT",
+    "key_window": "USARENWIRKLICHGEERTNUNDUWEISSTESJASELBSTUNDNUNWILLDIESERMICHELSENALLESVERGITTERNHATERDENNTOECHTER",
+    "recovered": true,
+    "score": -7.316381314802188,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinwall ct=clock key=pt",
+    "offset_heldout": 191223,
+    "ct": "NPVHNBTLJUZRSJZCJLYZEIAQCALVRIZKNNWLCMMAOCTAJZKLAFBHQPNVGMUAWXTCCCCXXWGPOMQQGBTSWIJSABOFOJRLQEDBF",
+    "key_window": "ECKLICHESVORSCHWEBTEWOLLTEMALERINWERDENUNDWIEWOHLSIESELBERDARUEBERLACHTEWEILSIESICHBEWUSSTWARUEBE",
+    "recovered": true,
+    "score": -6.952674753956065,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=undergruund ct=sanborn key=ct",
+    "offset_heldout": 45139,
+    "ct": "DLYLEERNGBYOUCMXMDXUHNASTPENJFLRBYMJUZWKKYSTMBDYRXQHLJUKIEBYYPJEVNTDWKIFZEOAPPRGNWWRVOULUVZJGFQNH",
+    "key_window": "RSTDUUNDDANNNACHEINPAARTAGENDAKAMWERAUSERFURTDERFUHRBEIDEMSCHULZENVORUNDFRAGTEOBDANICHTEINEAMMESE",
+    "recovered": true,
+    "score": -7.609715662351076,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=clock ct=enigma key=pt",
+    "offset_heldout": 67565,
+    "ct": "TDSGVENQPDQXKNKJYUHKRTBIVAAEQXYLKCAAPWZYXCBOJWOWCFYDYQNQSZGTHOGIHPBBZMKICDEESINAIJMGXQYFUQWHITYNJ",
+    "key_window": "CHENMITGITTERGLUECKLICHUNTERGEBRACHTWARERSCHIENEFFIWIEDERIMZIMMERDERMAMAEINEMKLEINENSALONMITKAMIN",
+    "recovered": true,
+    "score": -7.2156384287181625,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=howardcarter ct=urania key=ct",
+    "offset_heldout": 199966,
+    "ct": "XESFPRWOMZEOBVBOBOUJNXAOLXRHTWDXFZMFTMZRWHGPMAEDXAPBEEFDUCQQHDLEJLIYDIJADLWYWHEFQVCKLGALOSZEJKALG",
+    "key_window": "NDEMEFEUDRUEBENANDERCHRISTUSKIRCHENAECHSTESJAHRWUERDENDIEFENSTERWOHLGANZZUGEWACHSENSEINVONDEMPORT",
+    "recovered": true,
+    "score": -8.43719307200213,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=worldclock ct=pyramid key=pt",
+    "offset_heldout": 222307,
+    "ct": "WDRKNWVJTHEWBJFKYFOOYWJXMIQHMIMUBBVZTABCYEGHEKBPQWJQCEMBZAZGOHVDPPJDMNJDLRLJMGBQGXVTHWPBDQXRZBKXQ",
+    "key_window": "EISCHMERZLICHENBETRACHTUNGENNACHHINGWARINNSTETTENAUCHHEUTEWIEDERERNAHMNUNDENZWEITENBRIEFALSERIHNG",
+    "recovered": true,
+    "score": -7.098828469871622,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv beaufort pt=cairo ct=mengenlehreuhr key=pt",
+    "offset_heldout": 135959,
+    "ct": "DPQHCWFYXFVFAJWXRJTFJRMMZQDLCAFSWJESEFMIPXPNEYQYFIMLBWGPRGFMQCZTKLKPQKHOJYISDLGSAYNSBFKRQIZBJAWUI",
+    "key_window": "NDASSICHSIEHABEBITTENLASSENERSTUMEINEFORDERUNGZUUEBERBRINGENUNDZWEITENSUMHINTERHERINDERSACHESELBS",
+    "recovered": true,
+    "score": -7.034242631954446,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=sanborn ct=howardcarter key=ct",
+    "offset_heldout": 120596,
+    "ct": "ZQWTOJUHLDFLERTSBFJCIMPNBDUZDNEXOXGMWLIRXKCVKJAGYFMDXLYPXILBCZKLKDHSIOXEIKVXLXNLMVJJZODXYIVDLFYMP",
+    "key_window": "ORECHTGNAEDIGSTEFRAUWENNMANSICHVORSEINEMVATERSOFUERCHTETWIEICHMICHGEFUERCHTETHABEDANNFUERCHTETMAN",
+    "recovered": true,
+    "score": -6.946676122747272,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=weltzeituhr ct=sanborn key=pt",
+    "offset_heldout": 5332,
+    "ct": "KMXUIURCNHCWIRILHHWFOSARLUITTUMSGHYDEXHNXWOLKCWNODJLTFMFACUSELHPZHLSHABELHLLMAUZBHLZQILHWACJQYMNH",
+    "key_window": "IGERTHABENWENNNICHTINEBENDIESEMAUGENBLICKDIEDAMPFENDEPUNSCHBOWLEWOMITDIEWEIHNACHTSREUNIONSBEIRING",
+    "recovered": true,
+    "score": -7.012879915100915,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=berlinclock key=pt",
+    "offset_heldout": 115764,
+    "ct": "JVMCPWHMLOPBTMWGSZLREWYQWWTKDZKWQBQPIJBOLUBGTTOTGEMPHCLHCJVPAEREVGSLIYVPDITPORJIVRFQFLMAIQRINXGIK",
+    "key_window": "VERDAMMTERMITEBENSOVIELEMPHASEWIEVORLIEBEZUZITIERENPFLEGTENIEMANDERHEITERTESICHDABEIMEHRALSEFFIWA",
+    "recovered": true,
+    "score": -7.303785820666077,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinclock ct=clock key=ct",
+    "offset_heldout": 162388,
+    "ct": "MYWKCNPYJMIEUGNBFGWALOPAJVUVBDQVIGHQORLTFAKXLNSELTHNXREQXZDLMOKJVHLNIVKAJUOOBXTVOTBNEWRDCFNMIBKGR",
+    "key_window": "AEHERENWEGINDIEKUECHEZUNEHMENEINEHUEBSCHEPERSONSAGTEDIEZWICKERUNDSOQUICKUNDKASCHUNDICHMOECHTEFAST",
+    "recovered": true,
+    "score": -8.061858976925395,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=magnetic ct=pyramid key=pt",
+    "offset_heldout": 208845,
+    "ct": "BXCKMIWLFTHHYPDTVVGNPVBXFECWEMBBPNNGXFFOZYEYODCDXSSXRBUYYPZDDDKKBSOLBZQCJTHWLMSPDTRANFXEACIASKCTG",
+    "key_window": "FMACHENEINLEICHTERSCHRITTISTESNICHTUNDUNSERLEBENWIRDVONSTUNDANEINANDERESICHKANNSAUSHALTENDERRAPSS",
+    "recovered": true,
+    "score": -6.557390291241442,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=enigma ct=digetal key=pt",
+    "offset_heldout": 30905,
+    "ct": "LAEMNQUOQXGCKHMTHLMXLWDZZIKQVXHBCFLXYHWJJHMUPKRCVHUYJFSGTWKGLQWTAWLDGAMNKCBMEHAFREVGIVMDAQRSSYZDT",
+    "key_window": "PFINDUNGENFAEHIGWARSOWARSIEDOCHKEINESTARKENATURIHRFEHLTEDIENACHHALTIGKEITUNDALLEGUTENANWANDLUNGEN",
+    "recovered": true,
+    "score": -7.4541781677972505,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iii variant-beaufort pt=carter ct=carter key=pt",
+    "offset_heldout": 27531,
+    "ct": "KCHHCCWDLUOHVXBEVYKFVYPNOZLHZUQJNMYPSFIYMBFEERJPMGMWMXHYTHPOLCTKACHVFDYGJRMSTDNHXPWUGZGLIUVWTMZPB",
+    "key_window": "LASSESIEBENMANNANBORDDIELOTSENKOENNTENBEIMAUSFAHRENTROTZALLERANSTRENGUNGNICHTUMDIEMOLEHERUMUNDVOM",
+    "recovered": true,
+    "score": -7.673600564888116,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=howardcarter ct=undergruund key=pt",
+    "offset_heldout": 131967,
+    "ct": "PQZMUYUFZEGEJQXWCRMTBJXNNTJIMGTILMAXHPZYFJRTOVJUYDHCHTZHBPBUBEOSJBUTJXTRXVXIPOLRFGQSPRDRPQIBZIUIP",
+    "key_window": "EGENJOHANNAGANZZUUNTERSTSAGTEDIESEHIERINDIESEMFACHUNDWAEHRENDSOFRAGEUNDANTWORTGINGBETRACHTETEINNS",
+    "recovered": true,
+    "score": -6.939509644091435,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=enigma ct=lucid key=ct",
+    "offset_heldout": 173500,
+    "ct": "HPPXROTFLPOYIQWPSMVUSRKVOPPULYUSWYLYVSORENASTGXMQNXUORVFJYCJFZSHDTTFPVUVZWWZGSYBEOUFEMLXQQUGKTVXB",
+    "key_window": "EMEWAHRSCHEINLICHAUFDREIWOCHENUNDAMSCHLUSSSEIENGROSSEMANOEVERUNDDIEBONNERHUSARENKAEMENAUCHDIEZWIC",
+    "recovered": true,
+    "score": -7.000068459359691,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=scheidt ct=shadow key=ct",
+    "offset_heldout": 28857,
+    "ct": "ADGIYCAUSUYIZHZNXHGQZWFGAOQHLBPLNXEWCVFCUDUWILKIHIKMZOTRHVFSOAERZUROHZCWMPJUGVMALIXMRNQFCSBWACUQM",
+    "key_window": "OLENUNDSOFORTALLEWURDENGERETTETUNDEFFIHAETTESICHALSSIENACHEINERHALBENSTUNDEMITIHREMMANNEWIEDERHEI",
+    "recovered": true,
+    "score": -6.518148248759279,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=carter ct=memory key=pt",
+    "offset_heldout": 208758,
+    "ct": "GWZXKFOUUXHPWXFNRPTREGRPILZGPGLMEYSICMMBZXUJPKGJMXMZLIIBWMDKEBUDFEPFKKWILDDYCFCBHFHKOLCGKVUQPITKZ",
+    "key_window": "ENSIESTANDAUFUNDGABIHMEINENKUSSAUFDIESTIRNNATUERLICHBINICHSDUSOLLTESTMIRNURKEINENVORWURFMACHENEIN",
+    "recovered": true,
+    "score": -7.152655900362009,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=abscissa ct=enigma key=ct",
+    "offset_heldout": 217259,
+    "ct": "MEAUHJDRDNSQILAVJOBOTACIIBPOTCASJZWTXRXJMLOHZVZLAZMRFTQSONTCNEPNPWCXMHKIFTMAPCJUTQHDPCMPSKDBHHSIG",
+    "key_window": "RENINLETZTERZEITWOHLUNTERDEMEINDRUCKZURUECKGEZOGENENLEBENSSTARKERWACHTELUSTAUCHMALDENSUEDENZUSEHE",
+    "recovered": true,
+    "score": -6.79782806207624,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=pyramid ct=berlin key=ct",
+    "offset_heldout": 50609,
+    "ct": "MGRJTPVVLBXCPVPDRWDUIYDDUBOEJKPJABVJESDBKLTUINWEOOSDSWTXQZIIIRXUTRNFIAVYHNWFZRHZGWTSXJYZFROHSHPJE",
+    "key_window": "ICHENTSCHLIESSENINSOLCHEMPALAZZOZUWOHNENICHMEINEINSOLCHEMMINISTERIUMUMGOTTESWILLENGEERTSIEHABENDI",
+    "recovered": true,
+    "score": -9.824123565136402,
+    "compatible": false,
+    "rank": 3,
+    "n_compatible_total": 0
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinwall ct=magnetic key=pt",
+    "offset_heldout": 164211,
+    "ct": "CQTFSLOCJAFKRMSGDKOKXBTRPIOXHSMNLIIGUABAOYUAGNEMFSSSGIZPFKWELBPZVVAHOYBOWHENPKAGCOEOLJZJGECVYCBOG",
+    "key_window": "WAERESOHAETTEDIESALLESREIZENDSEINKOENNENABERDASIENUNMALWARWIESIEWARSOFUEHLTESICHEFFIWENIGANGENEHM",
+    "recovered": true,
+    "score": -7.432176000435516,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=enigma ct=northeast key=ct",
+    "offset_heldout": 36048,
+    "ct": "WPNWTYGSTLYXQPVXEZSWEZXIQSJSXENEBPIGXOAGLXKJYLXUVWPRTWLRHZXTXPEQDFBQXRXFRMBFMLUCLRTHXRQJOJUPQFCQM",
+    "key_window": "MENDUWEISSTSCHONDASDAOBENUNDWENNDOCHDUHASTJAROLLOUNDROSWITHAEFFILAECHELTEVORSICHHINUNDESMISCHTESI",
+    "recovered": true,
+    "score": -7.0608715135721365,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=howardcarter ct=urania key=pt",
+    "offset_heldout": 143135,
+    "ct": "NLQGGIVZEKSKNEIGKPFGCNTJWKCWKCRVMZRSPSBDRLJEQWUDUDVXDBXGYLJZTQUTLNNWANTPYFBQQRYIXRILKGFCLBLKMUNCU",
+    "key_window": "ENERSCHRITTDARAUFZUUNDBEGRUESSTEDENKAPITAENDERETWASVERLEGENWARALSOIMLAUFEDESGESTRIGENTAGESVONDERG",
+    "recovered": true,
+    "score": -8.024447696416507,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=berlinwall ct=compass key=ct",
+    "offset_heldout": 30651,
+    "ct": "WKULYKVNDVXVVTDRHETZRBTOYUSGBMNTOZTMZJSMBULMOWBBKJNSBNOLRJMHOPMNEGEYVLLOCWNVEKZFAKRBQBUWGDHFJBVFK",
+    "key_window": "DALSINNSTETTENGINGUNDSIEALLEINLIESSSETZTESIESICHANDIEWIEGEDESKINDESUNDIHRETRAENENFIELENAUFDIEKISS",
+    "recovered": true,
+    "score": -6.688598214384273,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=eastnortheast ct=clock key=ct",
+    "offset_heldout": 235085,
+    "ct": "PUMCOIBRKXZGMAYVCEWWOTBGXDZNBCFEGIWBGFBZKWMFVLDVMABZCQFPSRYRNZUZRJZAKRUOBRVQURRFRWBINQEKSIZNBOYWD",
+    "key_window": "SSAGENLIEBEMAMADUREGSTDICHAUFEFFINEINNEINETWASVONDERSEELEHERUNTERSPRECHENDASREGTMICHNICHTAUFDASMA",
+    "recovered": true,
+    "score": -6.839656820050381,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=magnetic ct=abscissa key=ct",
+    "offset_heldout": 98854,
+    "ct": "VOFHKWILTIJUOHHIHIVJOCVQCXXRIZAVLZKVURUANICKTECESVMDVUILRSBFAVFBXNURYSGBFVOCOTVRDGXBDKXAIECXGXDRM",
+    "key_window": "WASBEZWECKENDIEDASSESBESSERABLIEFEGNAEDGEFRAULASSUNSGEHENSAGTEEFFIUNDDENARMIHRESMANNESNEHMENDGING",
+    "recovered": true,
+    "score": -7.249694391508044,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=worldclock ct=pyramid key=ct",
+    "offset_heldout": 31333,
+    "ct": "CXGCLLQLXGIVISVPLHWAQXYUWFTBAIEFRKZZYQNJAEDXLCRGLOVXEFKWWTYOVYBWHHVBGHHBFLMWEPUTAYQZIRVNGIMQBNKZQ",
+    "key_window": "SCHOENIGTENICHTSEINMALTRATSIESPAETABENDSVORDENSPIEGELINIHRERSCHLAFSTUBEDIELICHTERUNDSCHATTENFLOGE",
+    "recovered": true,
+    "score": -8.097146466064283,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=egypt ct=lodestone key=pt",
+    "offset_heldout": 1885,
+    "ct": "BXYEYHZHMBWODNJLEHIBCFLOMFEGOTKZNQYYBECRBIHKZRKRLZCLULVUJSFSRDCDLLTLLUNSBXHYMAQWYRLSSVARKCXHAEXQY",
+    "key_window": "NDANZIGERKORNHAENDLERHAUSESTAMMTEVONDAHERRUEHRTENAUCHDIEMEISTENDERRINGSUMHERHAENGENDENBILDERDERKO",
+    "recovered": true,
+    "score": -7.753845072187845,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=northeast ct=pyramid key=ct",
+    "offset_heldout": 156631,
+    "ct": "ZAUVPEZJKZLMKHQSFCQDLMZHNTIYNLRAQREQKXOFABNPJLRSCPANKSCTLMDIGCICMAPVRFQGCTPCVNYWCWQHOXSWCFEMOMTHS",
+    "key_window": "AJORVONCRAMPASFIELESHEISSTDASSBEZIEHUNGENZWISCHENIHMUNDDERRAETINEINERSCHOENENUNDNOCHSEHRJUNGENFRA",
+    "recovered": true,
+    "score": -6.812339932374506,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=shadow ct=memory key=ct",
+    "offset_heldout": 75320,
+    "ct": "NNFHIEGSZKPYFJGCYGKUOAJKYSZNSHVOMSLMAGAINIDMXWRQNSPDIJBLPVPBAEIRRRYBUXHZKBZCFZOPJNUBSNBKWZDHBCHMM",
+    "key_window": "DANNBISZUMUMZUGNACHBERLINWARENIMMERNOCHDREIWOCHENUNDINNSTETTENDRANGAUFRASCHERUECKKEHRESGABALSONUR",
+    "recovered": true,
+    "score": -7.252698586542256,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=sanborn ct=howardcarter key=pt",
+    "offset_heldout": 55860,
+    "ct": "XNQDPFBQWTOFNRTWMSVOHFXOOTIDHDBUCRWWMTNCCZGFIVXIKJKWWRLNQPCJPXJLKMVSRSXGPVKAWRQLSLFOVJOIAQUBRYOCK",
+    "key_window": "MUESSENMITAMSCHOENSTENWAERESDUAUCHABERICHSEHEEINDASGEHTNICHTUNDICHDENKEDIETRENNUNGSOLLNICHTLANGED",
+    "recovered": true,
+    "score": -7.110754241643646,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=mengenlehreuhr ct=egypt key=ct",
+    "offset_heldout": 68631,
+    "ct": "QURJCOLZVEXFPKQDCGBSKWKRGKAJKUGQVFEKKRQYDVZCZCIWFHITZDLFJYIRNGPXIAZWPYTWLMEWMOHTTBIVBLCOXEMCRAGRJ",
+    "key_window": "DASISTALLESUNDMITDEMSTUERMISCHENWIRDESWOHLAUCHNOCHNICHTVORBEISEINGANZDERVETTERVERSICHERTEDIEMAMAE",
+    "recovered": true,
+    "score": -7.040647431255239,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=tutankhamun ct=scheidt key=ct",
+    "offset_heldout": 53834,
+    "ct": "AELUZOKGOLAXRMEXARGDWXTVHZTVLRLTFEKZKQGIPIQWNOTXLKRUTHYWRNWPKXPNLRONGJYWKMABICHMZISYSFUGJSUFTSJYP",
+    "key_window": "RASCHTVONDEMALLENFREILICHWOHLMEINESCHULDICHBINIMMERZUSEHRMITMIRBESCHAEFTIGTGEWESENWIRMAENNERSINDA",
+    "recovered": true,
+    "score": -7.1649404407665545,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=giza key=ct",
+    "offset_heldout": 97002,
+    "ct": "FBVZBGVZRIPVSFRMKOVSMRSRKTJJXERFTYSXBOBKEUBCOHCXANXYIRUIJAATBQRFWBLSMPCDNHOHCFQOQVCMGHHJLUCLEIEBF",
+    "key_window": "NKENSEHENDAMOECHTESVIELLEICHTSEINUNDWIEHEISSTDASDORFCRAMPASEFFIGLAUBTENICHTRECHTGEHOERTZUHABENCRA",
+    "recovered": true,
+    "score": -6.553372715516334,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=palimpsest ct=clock key=pt",
+    "offset_heldout": 165735,
+    "ct": "DIILZYSARAOYDATQLWGDNNSEUCFMGPCELGXMCJBBQLZYRBOFITPMPAZZYUBOGACVDMNKCAZKWRSYNXLJUVSAUAWSSIMRARQML",
+    "key_window": "URHALBENODERAUCHWOHLZURGANZENLEBENSGEWOHNHEITWERDENUNDNUNGARIMEIGENENHAUSEDAVONWILLICHNICHTSPRECH",
+    "recovered": true,
+    "score": -7.023909779882101,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=sanborn ct=memory key=ct",
+    "offset_heldout": 24778,
+    "ct": "RDLNYKAKWTADGRRIQOKXMLNKQZNYCUCVGGHFJUEKYRJYKYDIGKVDVPVMHSCYKNTSSYRAPFRRVJKSITXLKGEQLXZPWUPCIIDIT",
+    "key_window": "ICHNETENMANNWIESTEHTESHIERKEINEANFECHTUNGENEFFIERSCHRAKUNDWARZUGLEICHWIEGERUEHRTESLAGETWASUNGEMEI",
+    "recovered": true,
+    "score": -6.945040944361816,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=egypt ct=berlinclock key=pt",
+    "offset_heldout": 109661,
+    "ct": "RAZXMQLSZVZHIVMXOFWLHMDMHYGTOHBTJFKWRZINWYIJGFVCXVMADPOHNRJAMCQEPEMIVPURERRHBDEXUNPXLOJCAASDYGHUR",
+    "key_window": "ICHLESENKONNTEDERSTURMAUFDUEPPELSCHANZEVUNDDANEBENKOENIGWILHELMUNDGRAFBISMARCKAUFDERHOEHEVONLIPAE",
+    "recovered": true,
+    "score": -8.740157721434953,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=eastnortheast ct=kryptos key=pt",
+    "offset_heldout": 91788,
+    "ct": "ZTSTFVIWXCPZYGKNSMYEZKPODKUARQBZTWCYHLYBNSVRLLQTRZXENHGQYXWWIKYRAHRBCLKUNGHTYRSAEEEQXVFWVIGXZFLMS",
+    "key_window": "ERGANGENENOCHINIHRLEBENHINEINABERESAENGSTIGTESIENICHTMEHRODERDOCHUMVIELESSELTENERUNDVORUEBERGEHEN",
+    "recovered": true,
+    "score": -6.875178882309918,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlin ct=shadow key=ct",
+    "offset_heldout": 42392,
+    "ct": "AROLVWJRUUNGSRYMFBXQXNNCQJCFROSQNGHSAUIXRJMYTAYDSFNRNMZPROHHEJPYIQDANEEVJWXVMODKCAZMEOGXFDOMGVTDP",
+    "key_window": "ESICHAUFDASKLEINESOFAINIHRERSCHLAFSTUBEDASFEUCHTEHAARSTRICHSIELANGSAMZURUECKLEGTEDIEFUESSEAUFEINE",
+    "recovered": true,
+    "score": -7.563374834359178,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=alexanderplatz ct=magnetic key=ct",
+    "offset_heldout": 4179,
+    "ct": "DJDLGRDGBKHTRCVPNXPDGPDDFANMFVGIBULAHIWOKTDFRBCNXSWBHDNIMXINTVWWQAFQOURLMTJIVLXITUQQTEMCLLFWPWFSB",
+    "key_window": "HMALVONUNSZURUECKGEFORDERTWIRDEINGREIFENLIEBERPASTORZUCHTDASFLEISCHISTSCHWACHGEWISSABERINDIESEMAU",
+    "recovered": true,
+    "score": -6.619886236589357,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=alexanderplatz ct=compass key=pt",
+    "offset_heldout": 25683,
+    "ct": "WLPWJLOQQPKXIPTHDXGFQTEOEIHBYDEHOEPHNKDKHVSPOFOJIFLTTUYHPFZVOTBZNIPDKJJELWNUZUHGJSXUWSCKKAJEQKOHF",
+    "key_window": "CKENINDIESEMAUGENBLICKTRATMAJORCRAMPASANEFFIHERANUNDBATSICHNACHIHREMBEFINDENERKUNDIGENZUDUERFENEF",
+    "recovered": true,
+    "score": -8.380858676298178,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=shadow ct=weltzeituhr key=pt",
+    "offset_heldout": 215374,
+    "ct": "ZWZFWYMLGXPUKQHRJWBMJQUOSQZSGVWMWRWMEDNSPRYQUEHDDXGFNRUMZQLMVNJJEWHVCEIEQUYONPWGKBPGLGMZKDQNXGNKG",
+    "key_window": "SPRANGHERABUNDNAHMWIEDERNIEMEYERSARMEFFIDUBISTDOCHNOCHIMMERWIEDUFRUEHERWARSTNEINICHWOLLTEESWAERES",
+    "recovered": true,
+    "score": -7.26360669058743,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=howardcarter ct=worldclock key=ct",
+    "offset_heldout": 33091,
+    "ct": "HIGALDGHTPSCOBRFMPTBYOISHLBMKMAKBWGDNJSOYZMUXSVJVIVROKMPEEQLSWLSGNQDILOTFNNMJCEFNCHQJMCLWLTVJKZOT",
+    "key_window": "IEDERZURUECKINDENDUENENISTESIMMERAMSCHOENSTENINNSTETTENWAREINVERSTANDENUNDALSDREITAGESPAETERDERWA",
+    "recovered": true,
+    "score": -6.248748362925632,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=digetal ct=lodestone key=ct",
+    "offset_heldout": 185025,
+    "ct": "VDSPCQKOJNVMQLLAJTFJSAYMGGRGLBWOKEQAGJQLZGOVJRMXNZTATAOAAANLUPJJOGLVYJEITPMASTFAQLRPHCABSHNQIHYEM",
+    "key_window": "NUNDDERSPIEGELDAJADASWAEREWASDASSOLLTEMIRSCHONGEFALLENUNDWENNWIRDANNMUEDEVONALLDERPLACKEREIWAEREN",
+    "recovered": true,
+    "score": -7.42251367910454,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinwall ct=memory key=ct",
+    "offset_heldout": 177091,
+    "ct": "BTTYJGXEBJYBCTCYMJMOAHPXYAHJDSCCQDBKFBTDLZXCXHRMGSVDRGJYGDIYDKOWDWVSYLOEOUGRQFUEOUUOPRFFCLDUOFELA",
+    "key_window": "NINUNDFINDEEITELWIEMANNUNMALISTMEINENEINZIGENTROSTDARINMICHINDERSACHESELBSTNICHTGETAEUSCHTZUHABEN",
+    "recovered": true,
+    "score": -7.474487727651282,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=memory ct=weltzeituhr key=ct",
+    "offset_heldout": 51111,
+    "ct": "CCTLFPARWHARAAVGUGRKSHZBLOJWPKUSFXAMUZENEVZKBBPPWGAONWGDGUTJMJXDIJVIJSKIBPXDCIWEQBMUOTYQEWNOXJVYX",
+    "key_window": "IEICHJETZTINUNSERLANDRATSAMTGEHEUNDWERDEDEMMINISTERVORTRAGHALTENUNDMITIHMREISENWENNERDIEPROVINZIA",
+    "recovered": true,
+    "score": -8.012007570202217,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=kryptos ct=carter key=pt",
+    "offset_heldout": 102664,
+    "ct": "GCEYLPCPBKZIRAPMBEXUXEJDKKWHIAGCNGWPQSIUSEFCBSFEIJLITTSYUTGFWKMZRIPWWAUWUJULTIRSUZKCKDHIQZZOHQWJE",
+    "key_window": "JUETLANDFUHRENSIEDENLIMFJORDHINAUFBISSCHLOSSAGGERHUUSWOSIEDREITAGEBEIDERPENZSCHENFAMILIEVERBLIEBE",
+    "recovered": true,
+    "score": -8.169297809703785,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=eastnortheast key=ct",
+    "offset_heldout": 237751,
+    "ct": "HBHCEGXILKMANULYHABVJLXWCCPALMHURJYBESNUSAECCIQSPSYELDZDVZEZWDWFYASKZVMMDNHWDUZKRKOKNEXGRFGERSGMC",
+    "key_window": "BLUMENBEETSIEHBRIESTROLLOLIEGTWIEDERVORDEMSTEINESISTIHMDOCHNOCHTIEFERGEGANGENALSUNSERFRISSTAUCHNI",
+    "recovered": true,
+    "score": -7.790437770031295,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iii variant-beaufort pt=howardcarter ct=howardcarter key=pt",
+    "offset_heldout": 84330,
+    "ct": "LTXJWRNTEPDKBHUAILJROWALUBYJHYTZJYYKJRQSNRPRCESIRWBQQZUXIWSQSJYWHJQGJMASZGHLWYASYCKONJUJLYBLBQMGE",
+    "key_window": "FZURPOSTALSOBSIEDADURCHDIEANTWORTBESCHLEUNIGENKOENNEUNDAMNAECHSTENVORMITTAGTRAFDENNAUCHDASERBETEN",
+    "recovered": true,
+    "score": -7.529229959528047,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=urania ct=mengenlehreuhr key=pt",
+    "offset_heldout": 35976,
+    "ct": "SUVQNRIVATZBNTTCNMDAJHQDSGITQGHQMMNPDVXKXDMQAGORXDYMXZHDPSXWMYQBLSUWNSYEPHPKOBMUSNDEXSWTLLIFTCRWN",
+    "key_window": "LEICHTNOCHEINENTAGLAENGERUNDAENGSTIGEDICHNICHTESWIRDJAWOHLNICHTWIEDERKOMMENDUWEISSTSCHONDASDAOBEN",
+    "recovered": true,
+    "score": -6.730582998853407,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=worldclock ct=weltzeituhr key=ct",
+    "offset_heldout": 138151,
+    "ct": "XIDISRGZSMEVZAZCIBHUPULVMJIGODZCVHSXKTHQQDMGGYHVEPPNOBNMSZMLZYBELOLBFZCSZNUHOGMZISTBTNRKMNYCEVGGQ",
+    "key_window": "UEHNBARERSCHULDVORGOTTISTESGEWISSFALSCHABERVORDENMENSCHENAUCHICHHAETTENIEGEGLAUBTDASSDIEZEITREINA",
+    "recovered": true,
+    "score": -7.008372262463142,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=clock ct=enigma key=ct",
+    "offset_heldout": 7031,
+    "ct": "XOVNFOZRWQFVLVMWJRWRRJMIHXWRHHFASUYHEPQHLBZFTURXLZTKGNQJVJAZYAPBYTIOQSUYIGRBREJQASWTJHKOMVPBCRSSU",
+    "key_window": "MEINELIEBENICHBINVIELMEHRFUEREINENRINGFUEREINENRINGDERSORECHTEINRINGISTWIEERSEINSOLLEINRINGDERALL",
+    "recovered": true,
+    "score": -6.999695346140416,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=langley ct=howardcarter key=pt",
+    "offset_heldout": 160379,
+    "ct": "PFHDCEGKFMSRACBAHXNAILAZKOLOJHGPHFOZFODVYYJBVOJQTTTPSNLXDGVNTBXIHVZIBITUXLKSKRROSITTMWIQVPOIRIOKF",
+    "key_window": "NDBEWOHNTENDASELBSTDASERDGESCHOSSEINERREIZENDENKLEINENVILLAINIHREMZWISCHENIHRENZWEIWOHNZIMMERNGEL",
+    "recovered": true,
+    "score": -7.353791112696307,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=magnetic ct=carter key=pt",
+    "offset_heldout": 30032,
+    "ct": "FEHXQZGPNLHEYNUCONBWIBGEZFXWXUIBXODDJSUYIURBNKOYHRZLKFCWCDFRYEUXJTIIDLOGKPGOOWKMFDQZWVZFZLEGSBRUQ",
+    "key_window": "ENESGARNICHTSTATTEINFACHUEBERDIEEHREUNDWENNNICHTUEBERDIEEHRESODOCHWENIGSTENSUEBERDENVORTEILEINIGU",
+    "recovered": true,
+    "score": -6.752487966594904,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=enigma ct=kryptos key=ct",
+    "offset_heldout": 151064,
+    "ct": "YAESGDVEGCMDUVMXROPBPIJUTJBPFYIOGRNLXUSJDCPVXRYZTOUFMQFOHPVERXZLLLJWLMYBULSVTXTBWUZSLKYNRIAHXKYFF",
+    "key_window": "ESICHSDASSESGEKOMMENSEIWIESHABEKOMMENMUESSENABERIMSELBENAUGENBLICKWODIESFUERIHNFESTSTANDWARFERSAU",
+    "recovered": true,
+    "score": -7.914572960288441,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii variant-beaufort pt=standard ct=layertwo key=ct",
+    "offset_heldout": 135762,
+    "ct": "WUSEACRGHIODWQVWPCTQBBBIVLFTKEGGLFSBTPYSKTCQQJPEWMIXWHXMWEKWFPLWGEYSBKBAZJGNHHSYATDDQLTKDAHGWQMBW",
+    "key_window": "BEIDERIHNVERZEHRENDENUNRUHEGERNINBEWEGUNGGEBLIEBENSAHABERDASSDASNICHTGEHESONAHMERDENNAUCHSEINERSE",
+    "recovered": true,
+    "score": -7.363571217582821,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=layertwo ct=shadow key=ct",
+    "offset_heldout": 206218,
+    "ct": "PNQTWNNCRQXGFYLPLDLSSWFKSNJZDDSGKUUYYRQNTBIXTPOPWYQJMBURYFRPKDDDOXTPNATHGUPEWUSOWKYVEXGGVBUPYCXGM",
+    "key_window": "CHZUIHRERFRAUTOCHTERHEGEWERDENDIESEZEILENRECHTFERTIGENESGEHTSONICHTWEITERIHREFRAUTOCHTERWENNNICHT",
+    "recovered": true,
+    "score": -6.192364113634213,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=lucid ct=alexanderplatz key=pt",
+    "offset_heldout": 126010,
+    "ct": "LJLCGNGHLPAJCLIDFADVQFAGIOQIFVPKUWXQERQYVHIEWHAWFWRBRYRPHRFRUBYNTUNWNABPGJWXVDICNLLBXBYWCLTPSLWRA",
+    "key_window": "NDZWARFOLGENDENINHALTSABGEGEBENWORDENMAMAWIRERWARTENDICHLANGESCHONDURCHWOCHENUNDTAGEUNDSTUNDENNUN",
+    "recovered": true,
+    "score": -7.55244351816461,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinwall ct=giza key=ct",
+    "offset_heldout": 191550,
+    "ct": "ALMSTJYUQKYODNCVCRNYABZNTXZYYFNBYHCGWRYBINUATQEFEMWPAHKRNJQYKLPFQMJHRUOPUCOTNFWQWTGRVNKQBWDFGBVPT",
+    "key_window": "FESSORDERINDERMAERKISCHENARISTOKRATIESEHRBEWANDERTUNDZUGLEICHSOFROMMWARDASSIHMEFFIVONANFANGANANSH",
+    "recovered": true,
+    "score": -8.157243240470063,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=egypt ct=digetal key=pt",
+    "offset_heldout": 213709,
+    "ct": "GUFGSSFIXMHKXUOBJYYRJYCOJPYJMEPOZJCRMOMBOXVAQTVIUPIKEGNHUKSGDOSPOKTBJKUJSMMJFJRONJMPMXJYAKVDKCDVE",
+    "key_window": "EESKANDINAVIENUNDWISBYWARERDOCHNUREINEINFACHERMANNUNDSOKONNTEESNICHTAUSBLEIBENDASSDERVEREINSAMTEN",
+    "recovered": true,
+    "score": -7.259577086487184,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=magnetic ct=pyramid key=pt",
+    "offset_heldout": 2384,
+    "ct": "THCSHKTRPMIFUBKKTUOIIFNVKMCPGZJFWXHFDAFVMCIZSSABRCXUGDWFQKKTKNTOCFBHFQCSLOMXZSSHFNDHGEFKLZVYELKXK",
+    "key_window": "ICHSTATTFINDENDENAUKTIONDASBILDDESALTENHABENWOLLENBISINNSTETTENDERSICHUEBERDIESEMISSACHTUNGAERGER",
+    "recovered": true,
+    "score": -7.120426175136598,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=shadow ct=cairo key=pt",
+    "offset_heldout": 184010,
+    "ct": "JCIHHUHTCXVNCRXVSFZBWXKCPIXSKKZCKDDHVQEDGGYRYMEBGUTVHFOLGJDDNHVRCCOVMZJTXBXRKVFVQAZXPFXRVVNWWKUWE",
+    "key_window": "HABEGESAGTSECHSWOCHENINSOLCHEMFALLESEIGERADEGENUGUNDAUFDENTAGWODERGNAEDIGEHERRWIEDERDASEINWUERDED",
+    "recovered": true,
+    "score": -7.469462248301039,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=magnetic ct=berlinwall key=pt",
+    "offset_heldout": 154360,
+    "ct": "CZYYKPKGIUKWAQUHSINGEALXSCSVXXSHTCYMDRYLUBAEPHWTTDNLPHGJLANDFWFGNLKMDGVAJPYADNNMGSIRQEDEGTDGZWNJZ",
+    "key_window": "LSERDAMITZUENDEWARKLINGELTEERJOHANNADIEBRIEFEINDENKASTENJOHANNANAHMDIEBRIEFEUNDWOLLTEGEHENUNDDANN",
+    "recovered": true,
+    "score": -7.660918038431063,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=northeast ct=carter key=pt",
+    "offset_heldout": 26691,
+    "ct": "OGOFBTPYROVAGEOPQPWYZISILBTKHVIDLXXIBPHQJQKVKVVPZUQEVRTCUFIKZTCGGNOXDOPBHUWOHBJYXBNIDOGJFXJKTDSWF",
+    "key_window": "DLENKTEDIEAUFMERKSAMKEITDERDAMENAUFEINSCHOENESFRAEULEINVONSTOJENTINDASOHNEZWEIFELDIEBALLKOENIGINS",
+    "recovered": true,
+    "score": -7.0221536817506705,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=carter ct=abscissa key=ct",
+    "offset_heldout": 225913,
+    "ct": "ENNSLUTCTNZPGMKOICVKCRZHXYPLSXIDPCAGZJQXIVCJWWEAZJGNZJENPUBPXVVNWJODLLSLSUAVUTNVXQWRSWTKEMSYMQMUH",
+    "key_window": "ALLEMSCHULDAUSPASSIONWASAMENDEGEHENMOECHTETUTMANDERGLEICHENNICHTALSOBLOSSENVORSTELLUNGENZULIEBEVO",
+    "recovered": true,
+    "score": -7.255642097635578,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=enigma ct=sanborn key=ct",
+    "offset_heldout": 50792,
+    "ct": "BYKHYQVODGOEYPERLDYZCXTMHWKYQOLITHVSRXRNEVMIKVRTJVVGZILTRLKTETMVDAASLDUCNIGARNEOFIEBHDNATWARQDKWJ",
+    "key_window": "NDEDURCHGESETZTUNDICHBINERSTACHTZEHNINNSTETTENLACHTENEINEFFINICHTMINISTERSOWEITSINDWIRNOCHNICHTAB",
+    "recovered": true,
+    "score": -6.8726180204336655,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=lodestone ct=urania key=pt",
+    "offset_heldout": 12779,
+    "ct": "GLSCLWTCXSEHUNCBOMSOXURWAPRJTZTVXXJRQSMEKCRGROPKYWKSHJEZYSCPJTKWKJUKNBHRAWKBSTWGVVFNTMYRZMQLTLRIR",
+    "key_window": "SEINEKINDERSOERZIEHTDENBEKLAGICHABERDASEINEGUTEHATESESLIEGTBEIIHMALLESKLARDAUNDWIEBEIIHMSELBSTSOB",
+    "recovered": true,
+    "score": -7.817690953886211,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=enigma ct=urania key=ct",
+    "offset_heldout": 121027,
+    "ct": "HNIQAISYEBZNMXVUHALJKFWGDCLANQRNRFJUQAFSOACCJJVCRLENLELZSGUHANDYEHOBDTVMSPNXZNIOPTQDYLATHWEQABJFA",
+    "key_window": "UNGERTISTJAGNAEDIGSTEFRAUDASWARESABERICHWARESJANICHTDASWARENJADIEANDERENUNDDANNISTESAUCHSCHONSOSE",
+    "recovered": true,
+    "score": -6.640951112271909,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=weltzeituhr ct=digetal key=ct",
+    "offset_heldout": 184939,
+    "ct": "SYUATETNRGCPHAVXLUIVNQWRFMHADMMQEQATWOGBXMBIEOKKXSWYMEZGDCAYZRTTDDCZCRPDXUROQHBZHKSTQTBPKKVCJIEWY",
+    "key_window": "EHENUNDWENNICHDAMITDIRANKAEMEUNDZUDIRSAGENKOENNTENEINROSWITHADANICHTDERSCHRANKMUSSDAHINUNDDERSPIE",
+    "recovered": true,
+    "score": -7.010866377650265,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=tutankhamun ct=magnetic key=pt",
+    "offset_heldout": 157471,
+    "ct": "HYSJGHMPZLHJEBEQCGWXDUVLMKVNNIKHAFLMYBLXQJJKQGQXPGNXDUQSFODSCVNPUWWIPRMMHBFRNQUEFDFHWXLSHLWETKVBU",
+    "key_window": "WITHASIEREDENWIESIESVERSTEHENUNDBEILICHTBESEHENSINDSIESCHULDVONDENBRIEFENKOMMTESHERWARUMKAMENSIEM",
+    "recovered": true,
+    "score": -6.70865491263762,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=carter ct=eastnortheast key=ct",
+    "offset_heldout": 36226,
+    "ct": "QZYTLGHSNVNSYDCIBSDHSXVQXNWWUSAARZOXSRUDCIAXMMCMVHCZZJYCQCXNUMUYNWGSKURKXCWMTOHSJYZMNGLACPGPRRDDM",
+    "key_window": "EDASSERMITDEMSPUKUNDIHRERFURCHTEINEKOMOEDIESPIELEDERGROSSEERZIEHERABERHATTEERNICHTRECHTWARDIEKOMO",
+    "recovered": true,
+    "score": -6.764268693475644,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=kryptos ct=lodestone key=ct",
+    "offset_heldout": 229310,
+    "ct": "IKRXGWGJBJTZGIIBLBKDUVWJDBJODNVSODGPKIOQEHBCWJQJIVLATJRRBJCOHUFWQHGQGVHJYLFXUKOLNVPRWGBBWUVPPLIDC",
+    "key_window": "EODERDIETRENNUNGALSEINEUNORDNUNGANSAHDIENUNEINFACHWIEDERBEHOBENSEIDASSERALTGEWORDENWIRKTEWOHLAUCH",
+    "recovered": true,
+    "score": -7.218705584326459,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=sanborn ct=worldclock key=pt",
+    "offset_heldout": 199438,
+    "ct": "QTNOSHQCMSQAKOQXZMFZIAWFMWUMUSWORMWWQNCBNEKZSCPVHDRERDQPIRPAEJVZWXIWDCDPRPAOBNVCDCSRNRRKUROLEVABJ",
+    "key_window": "ORGETRAGENEBITTEABSCHLAGENZUKOENNENZUGLEICHABERAUCHDASDARFICHIHNENNICHTVERSCHWEIGENICHSAHDEUTLICH",
+    "recovered": true,
+    "score": -6.824162982588776,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=scheidt ct=layertwo key=ct",
+    "offset_heldout": 56046,
+    "ct": "ZETVPAEAWVTNCALQPUBSSOBSJYPFQQHSEATVMWOKJPXPSZDCORKPUKTLCXSLCWNZHOKVUUNFYSKHSOZVLJOYVUMKDIGJAXFKC",
+    "key_window": "TWILLICHDICHDANNUEBERRASCHENINDIESEMAUGENBLICKTRATFRIEDRICHEINUMDIEPOSTSACHENABZUGEBENDASMEISTEWA",
+    "recovered": true,
+    "score": -7.345835510900938,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=iqlusion ct=lucid key=pt",
+    "offset_heldout": 55271,
+    "ct": "TQPVSPCATHCCRVPOVWZKGHHNUKVSICVRHHZNTYFNPJHADTHCCUEAXXHKQCPXYPZNOMKIXGWZTELBWFYLFJRZPVEFEJRNPOBCZ",
+    "key_window": "ENDASMACHTEINEMKEINERZUDANKICHDENKEDAMUSSTDUSELBERHINUNDWANNMEINSTDUMITTEMAERZOHDASISTVIELZUSPAET",
+    "recovered": true,
+    "score": -7.234978297732914,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=abscissa ct=memory key=pt",
+    "offset_heldout": 100961,
+    "ct": "PNMTVHWBARSXPQOTWDJXXMBUAKUBXJDRHZPIZJZXKOWROAKWMWCDNQHMHBCIEQQCXHUSBRCYPEQMLCSJNQCVCNVWOJPOCJTHB",
+    "key_window": "NGEGENUEBERSITZENDENJUETLAENDISCHENFAMILIEDERENBILDSCHOENETOCHTERTHORAVONPENZEBENSOINNSTETTENSWIE",
+    "recovered": true,
+    "score": -7.786868150241294,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=worldclock key=pt",
+    "offset_heldout": 237050,
+    "ct": "ENTXDEBXJUSNJYNYTPRSLNRWFUACPBKMWPFIQCIQQWMKEWHQLWNWPTLNJJDSJLCEACVZIJOZSBOHCXQGLYVAVDOGKEKYCFOPG",
+    "key_window": "RSTELLEWOSIEGESTANDENHATTELAGSEITGESTERNEINEWEISSEMARMORPLATTEDARAUFSTANDNICHTSALSEFFIBRIESTUNDDA",
+    "recovered": true,
+    "score": -7.318954516173028,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=undergruund ct=clock key=ct",
+    "offset_heldout": 175368,
+    "ct": "CEUTADVCGOTNUFWKFGVQGFFVMMNQYZAMICCLRBJTSTCFYEHXTDREEAFJQDUTWYVMBOTOYNTVIUZLXJCNXVNCBAYZJSGLGCPJE",
+    "key_window": "ZWISCHENDENZWEIFREUNDINNENAUSGETAUSCHTWURDENDIEZWICKERWARSCHONAUFDEMZWEITENBOGENUNDFUHRINIHREMMEH",
+    "recovered": true,
+    "score": -7.317954110260965,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=tutankhamun key=ct",
+    "offset_heldout": 60501,
+    "ct": "FWZXRGVEAJDNOBGVFMWSNWFYPSJJYXOKHCJEWLPSPXDPMZYHEHLUYOULOPMYZMLDFDSKPEMDGXUBUBNBYIOIIPKYFLNUTVJRZ",
+    "key_window": "NMICHWARSIEMITUNTERSTRENGABEREINENKELKINDUNDDANNISTANNIECHENJAAUCHSOZUMANBEISSENDAMUSSJAJEDERZAER",
+    "recovered": true,
+    "score": -7.024321335290068,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=worldclock ct=magnetic key=ct",
+    "offset_heldout": 232381,
+    "ct": "OKUIGKKEHCMESYXRTKKZUFHMTVTPVLKFJACHNXIYFJCSXERUUJRKTMEQTVEHAFSJGIVPQDFJFFALFSDGXMAHTKOWHVEMYDZGW",
+    "key_window": "UNDDIESTERNSCHNUPPENNAECHTELAGENSCHONZURUECKEFFIHATTEWAEHRENDDIESERNAECHTEBISUEBERMITTERNACHTHINA",
+    "recovered": true,
+    "score": -6.6677663363318755,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=sanborn ct=langley key=ct",
+    "offset_heldout": 198694,
+    "ct": "LRKLBPDYKLBYZDMIVNSCAJTTIQXEAOVFEUAKJIYMVDOOTNXSZOAOXHUZKTMBNRICHLQTHHQHUQMVNYJXUOCIVHSDIXMRIHXOE",
+    "key_window": "BERICHDENKEWIRZWINGENESTROTZDEMDENNWIRFRAUENWENNWIRSKLUGEINLEITENUNDDENBOGENNICHTUEBERSPANNENWISS",
+    "recovered": true,
+    "score": -7.5546309459749095,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "standard variant-beaufort pt=standard ct=standard key=pt",
+    "offset_heldout": 202175,
+    "ct": "GLAXHPQBGQPXAKDXTFSKTAJAAJBHIHMIOXLDXASMLGKVPVJQCWPKNTJPGWEZFEGIAKHFNKDWJSGRDEMFOTCJUQDLESXLSNNOQ",
+    "key_window": "SEHRLIEBTJAZWEIAUSDERERSTENKLASSEWOLLENAUCHUEBERTRETENAHICHVERSTEHEDASISTSCHOENUNDWASMACHTJOHANNA",
+    "recovered": true,
+    "score": -6.867919470315584,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=lodestone ct=kryptos key=pt",
+    "offset_heldout": 109799,
+    "ct": "YYEQGFPZXMLMATVYSLLMLDKXPPBJWZPORFLXTXCQKOTDGNXSVGEDLFXJYJYKOJCUQAUGPVXXPUQJVNVWYDBIMOQNMXWKQLXNK",
+    "key_window": "IEDERHIERBINBITTICHMIRANDEREBILDERAUSICHKANNSOWASKRIEGERISCHESNICHTLEIDENUNDNUNSCHLOSSSIEDASEINEF",
+    "recovered": true,
+    "score": -6.809183151799779,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=magnetic ct=sanborn key=pt",
+    "offset_heldout": 117213,
+    "ct": "RCTKDPIHACVSTZLDJURHQZXSTNOSZEHJQNVTXMVHTMJKZEMGSRVYEVZJXUPWLXECSOGOZOBHAESMLMXTYQKPQLIPGBOSPESFI",
+    "key_window": "SMINDERNUNDALSEINZWEITESJAHRINSLANDGEGANGENWARUNDDIEKAISERINBEIGELEGENHEITEINERNEUENSTIFTUNGDIEFR",
+    "recovered": true,
+    "score": -7.472121409805871,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinwall ct=howardcarter key=pt",
+    "offset_heldout": 51173,
+    "ct": "TFAYKWSPDXUIQNPEXSWUJHUMFVOHVFAYCFHIRTOEJLOUYDRKUFBVSFDZUAEQSXQQQZOOVTOLVDVIWKPZKNPUXMHRVIXCALLAV",
+    "key_window": "ENUNDMITIHMREISENWENNERDIEPROVINZIALBEHOERDENINSPIZIERTUNDDUWIRSTEINEMINISTERIALRAETINSEINUNDINBE",
+    "recovered": true,
+    "score": -7.65312323307637,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv vigenere pt=weltzeituhr ct=kryptos key=ct",
+    "offset_heldout": 122039,
+    "ct": "VOZHWNREFLDUGAFEUDOXSBTOLXXHFUMHYCVJRSKDBEGEZZWGSDARGIPGQNSUOEJPCNYFETSEMZGADIYBUEXBJVCUTUZVOYZVB",
+    "key_window": "ZANDERESSIESCHIENMICHAUCHSOSCHLOSSEFFIIHRENBRIEFMITDIESEMANDERENBEKANNTMACHENZUWOLLENICHHABEESABE",
+    "recovered": true,
+    "score": -7.620886136125317,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=tutankhamun ct=cairo key=ct",
+    "offset_heldout": 208455,
+    "ct": "MVGRBXMOBSHVTYLDNDIULSVELJPGZXQVIYSBRZRZFUNSAXYVEGBLVZXWRHRTXUQDICPTYABGVWNZVKVGRLQDASFXDPKVCKXRW",
+    "key_window": "BERKOMMEMIRNICHTMITGESELLSCHAFTESISTSEHRSCHWERSICHOHNEGESELLSCHAFTZUBEHELFENOHNEKINDAUCHUNDDANNGL",
+    "recovered": true,
+    "score": -7.766355578445259,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=magnetic ct=carter key=ct",
+    "offset_heldout": 138233,
+    "ct": "ATXGJKSJCCHWYLDONSHRPNNTBZXKIAKTWIADOWODIDBWBZHGUSSITLRVKIFUXZRFCNMVPELEXCFDFLLYECEMQYJPETQEMHSHK",
+    "key_window": "ASSDIEZEITREINALSZEITSOWIRKENKOENNEUNDDANNALSZWEITESICHLIEBEMEINEFRAUJASELTSAMZUSAGENICHLIEBESIEN",
+    "recovered": true,
+    "score": -7.815903485166959,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=lodestone ct=berlinwall key=pt",
+    "offset_heldout": 15307,
+    "ct": "GXBHWCTRUQVLGFFFSBRAUNTAABTRPVFSXFGGELIIDJMHANNYGSDAGYSGHXMYERGEAYLZDMJFUTYQVVGRDLTNMJHCXQLTRBRVF",
+    "key_window": "IKNUTSOMELDETEERWOLLEDIEDURCHFAHRTRISKIERENABERKNUTSEIDUMMUNDVERSTEHENICHTSVONDERSACHENURSOLCHEDI",
+    "recovered": true,
+    "score": -6.9204055559688555,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=northeast ct=berlin key=ct",
+    "offset_heldout": 101184,
+    "ct": "EXNVWBALPWWGIRPENTKGWEZEYRSFLZVJJQKZCTTQJROJLALMHSRTLARQGYFTGLLBWBBMNPRARJGEYTOMADDONZCMYEFZFECAE",
+    "key_window": "HAARUNDALSMANSICHNACHANDERTHALBSTUNDENVONTISCHERHOBWURDESEITENSDERPENZSCHENFAMILIEDIELEIDERDENSEL",
+    "recovered": true,
+    "score": -7.4402653641219585,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=worldclock ct=abscissa key=ct",
+    "offset_heldout": 97431,
+    "ct": "KGRVMCICOIJOMBSRKJWNDFKFLMGYRAXXVNSVPYKODSLNMSTRBJNDPBETEFMZSAVEQBEQTMCLGUJQPAHUDOKSIGWKSTQYVEELC",
+    "key_window": "EBENEFFIWARFROHDASGESPRAECHALLEINGEFUEHRTZUHABENUNDALSSIEBALDDANACHIHREMMANNEBERICHTERSTATTETUNDN",
+    "recovered": true,
+    "score": -6.89477549440331,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=digetal ct=tutankhamun key=ct",
+    "offset_heldout": 190519,
+    "ct": "UMRGLGXLLEOOFQOQKAAQZIQWPWSWMIMCMGGSMTSQPIGVBNVSAFFOLFQMWPLIIBKPXQBKXQQZLWIHKHOXZWVLPSNSEYDHBNLBK",
+    "key_window": "ETBEIGUTEMMITDABEIZUSEINICHKANNNICHTMALARMENKINDERNEINENACHHILFESTUNDEGEBENDASWAEREAUCHNICHTSFUER",
+    "recovered": true,
+    "score": -6.547797332566153,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=howardcarter ct=mengenlehreuhr key=pt",
+    "offset_heldout": 56126,
+    "ct": "KJZMIGPPKDSZGHEIUVGQABPIAVHWETIJDQUXJFAGLNZKOQECYAOLQNMUEOYXIINZWEXTBJJCETMDKOQVRYXHVNAJGUEAPIOUA",
+    "key_window": "UGEBENDASMEISTEWARDIENSTLICHESUNDZEITUNGENAHDAISTAUCHEINBRIEFFUERDICHSAGTEINNSTETTENUNDWENNICHNIC",
+    "recovered": true,
+    "score": -6.683810392720451,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=pyramid ct=iqlusion key=ct",
+    "offset_heldout": 133307,
+    "ct": "SWGKVETVNNQRYMFYKNITPYXBNZNWCNZQREIOERILQNDADTFHXPDHXCYMRGKHIXQZYWKOZMSYOBTQJZXNFWVFPRCRHWNGEQTQJ",
+    "key_window": "NNEBENANWOLLTEKEINENDENEHMENENDLICHERSCHIENINNSTETTENWIEDERIMNEBENZIMMERUNDSAGTEJOHANNAACHTENSIEA",
+    "recovered": true,
+    "score": -6.908451553709209,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=northeast ct=undergruund key=pt",
+    "offset_heldout": 25687,
+    "ct": "SGIZDOZFMONVIXHKPBAEVYIZINNBZDJJZROXNZDBVLQYEPRAXFIKUOKVZRICWXCFEEVUUNMZWKEYHHCGUZGRYDWAKLXKZXWZZ",
+    "key_window": "INDIESEMAUGENBLICKTRATMAJORCRAMPASANEFFIHERANUNDBATSICHNACHIHREMBEFINDENERKUNDIGENZUDUERFENEFFIWA",
+    "recovered": true,
+    "score": -7.873549669061096,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=tutankhamun ct=egypt key=pt",
+    "offset_heldout": 616,
+    "ct": "GZFCEXECWGZFXOFKQSRQTUKRWOBNKIHQENGBPVMHLDMMHLMPOEMTRAFZDANKIGCYHJEWFLJLEZAJKKDGBEFKCSYSEWRANHWVK",
+    "key_window": "EZULACHENMITDENVORSTELLUNGENISTESEINEIGENDINGMANMACHTSIESICHNICHTBLOSSNACHDEMWASMANPERSOENLICHERF",
+    "recovered": true,
+    "score": -7.085186909813302,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=invisible ct=undergruund key=ct",
+    "offset_heldout": 192766,
+    "ct": "URKZTQYAOXCSFZTXPMJQRBHRMPTEUMBJAWEAEZGLFMYBDBPHETJWKNBNADOAVPXFORAUDHMSJVKRRVRAMSXKOZXJGHBALPDWW",
+    "key_window": "ISSUNDDIEHERABGELASSENENVORHAENGEDIEBEIDEMSTARKENLUFTZUGEDERGINGHINUNDHERBAUSCHTENTATENIHRWOHLSIE",
+    "recovered": true,
+    "score": -7.081686718735841,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=alexanderplatz ct=berlinwall key=pt",
+    "offset_heldout": 16872,
+    "ct": "INFWPTTLLVVYFYWHOZVEPWBNQZYHIOHRZWORCHKEIZKVUCHQPBDASPTRYURMQIIHKQOFIZOAMSWJAHTLAHCFGPYJHJWDOMZCI",
+    "key_window": "BTENAUCHSCHONDIEGRASENABBSDRUEBENWEITERDIEANDERNKUTSCHENFOLGTENEFFISAHIHNENNICHTOHNENEIDNACHINDES",
+    "recovered": true,
+    "score": -7.881916372466597,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=carter ct=digetal key=pt",
+    "offset_heldout": 31058,
+    "ct": "XJVGPAURNASTZFAJQHOOODAEPCDLWYNIGLEDVUXXPYSLWPEHPHVZZTXKCTAYXBQFMLXYTHLJPZBLOIOWBBEUVEFOBDBCWNNQZ",
+    "key_window": "HTAENDERNKONNTEMORGENWEILSIESNICHTAENDERNWOLLTEDASVERBOTENEDASGEHEIMNISVOLLEHATTESEINEMACHTUEBERS",
+    "recovered": true,
+    "score": -7.477354978040229,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=weltzeituhr ct=sanborn key=ct",
+    "offset_heldout": 186414,
+    "ct": "JFLXWANLUZNHIVGWAHBJYZXMQZPOVKLZWIQADYGJTTMDLMBCQIWVBBLMOYXLVBSFWEALQBMPOETSABVVAPUYDBPKRAJUYMBUN",
+    "key_window": "IEDARAUFANWIRHATTENESNICHTNOETIGSPARSAMZUSEINABERJETZTMUSSICHSPARSAMSEINDENNICHBINARMUNDHABENURWA",
+    "recovered": true,
+    "score": -7.481089847075397,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=clock ct=enigma key=ct",
+    "offset_heldout": 181571,
+    "ct": "KTSGNSJXZVTPFDJMIVPPIRXSHTWFDYUGUUSVNYOYMOAINPURDHIDAUNTAZQRZCMYCZBGHASIIMSZBFOQXAENFJQYTDMQVNNXK",
+    "key_window": "ATTEUNDEINEKANTORSTOCHTERAUSPOLZININPOMMERNDIEMALERINWERDENWOLLTEDASWAREINESCHLIMMEZUSAMMENSETZUN",
+    "recovered": true,
+    "score": -7.342168807436556,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=compass ct=weltzeituhr key=ct",
+    "offset_heldout": 6240,
+    "ct": "FOMUSKJCBIXQVSOJWVOFDHDZVLNMABCYZMNIUEXYPWMDTVDZUYCQOEQVIRLDXYYNHZUZZQVWRUBAIVCBUJVXQVBILSFCEOJOE",
+    "key_window": "BERFOERSTERAUSZUBRINGENESGAEBEVIELERINGESOETWABEGANNERJAHRESRINGEGARDINENRINGETRAURINGEUNDWASNUNG",
+    "recovered": true,
+    "score": -7.5237705755313655,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=clock ct=worldclock key=ct",
+    "offset_heldout": 21610,
+    "ct": "KNXVRGYSJJJKYNEWJPOSRIESIUGLTEIHUHUEQELMCFMACCDMUDHUOTCPXMXNJBFLHVDOAMYSGKWJZZRJXTNZTRXBLROGIKAGM",
+    "key_window": "ENDEKLEINEFRAUABERFESTIGKEITISTNICHTEBENDEINESPEZIALITAETERERHOBSICHUMZUGEHENALSERBISANDIETUERGEG",
+    "recovered": true,
+    "score": -7.647353107884965,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=abscissa ct=undergruund key=ct",
+    "offset_heldout": 63873,
+    "ct": "KZLAIXDDWTHLBJTXMPWFTJNELPSXWDZEEJQRNLKZAWLREFLIGIBUAIULDZEFHRIFOEWCPAVYLRDKVPISZXYHUPGMTMEHIYRNC",
+    "key_window": "ADENANGENOMMENWERDENKANNVERGESSENSIEDASGESCHEHENEVERGESSENSIEMICHIHREEFFISIEUEBERFLOGDIEZEILENNOC",
+    "recovered": true,
+    "score": -7.046358843139406,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii variant-beaufort pt=standard ct=pyramid key=pt",
+    "offset_heldout": 130576,
+    "ct": "XPLNVSROTCHZSGIIFHIIBHCKDUDLHAVJKWVLYJHAKGDUPQZOEFZTNARBURXHRTXSWICPEFQDOZSOHJDMODLDJPKTEJMVNVYXS",
+    "key_window": "LINNSTETTENUNDANNIESASSENSICHEINEWEILESTUMMGEGENUEBERENDLICHALSIHMDIESTILLEPEINLICHWURDETATEREINP",
+    "recovered": true,
+    "score": -6.571129871713462,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=memory ct=kryptos key=pt",
+    "offset_heldout": 165241,
+    "ct": "TFHXSACLLQGDWKGAVPLBUBJNUYMTCWYEQTJLZHNDTSQNUUGIRGVXASNCEDBRJXFMQWJXSSDFDJTRHPGBJERWAEXWFULPBOBAP",
+    "key_window": "ICHESSAGTEDIEZWICKERACHMEINELIEBEGNAEDIGSTEFRAUSCHMERZLICHESDASISTEINZUGROSSESWORTAUCHDANNNOCHWEN",
+    "recovered": true,
+    "score": -6.924313375332664,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=berlinclock ct=palimpsest key=pt",
+    "offset_heldout": 79064,
+    "ct": "JNRCSUHHBLMVYAHKBDKCJLJPLDGIMYSRGFJFHCSEYACJTGHGYMAYBVUPKCKGKKTLPIBGJFBZZQYMMETWDJVMUYTECEOXZRIDR",
+    "key_window": "NDENDERSICHNICHTRUEHRENKANNEFFIDUSPRICHSTSOSONDERBARGROSSESCHMERZENKANNSTDUNICHTHABENNEININDIESEM",
+    "recovered": true,
+    "score": -7.302492213987186,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=urania ct=pyramid key=pt",
+    "offset_heldout": 4765,
+    "ct": "EDRYUFTAICGSWOUSCGUFELEJELHHIALSLOXUBFXQYFRKPSOZIRBSYNJFDZKWJPKGCXBQUZDJWGNXQGVNLWUMGCYSILRMNJFTQ",
+    "key_window": "SLINICHKANNDARINNICHTSSCHLIMMESFINDENSCHLIMMESFINDENICHAUCHNICHTUNDJEDENFALLSGIBTESSCHLIMMERESABE",
+    "recovered": true,
+    "score": -7.553254178472095,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=weltzeituhr ct=scheidt key=pt",
+    "offset_heldout": 128713,
+    "ct": "ETFBEGRKEZYWWSOSNOLZWFJCMZYZUBFFXBKHZJIRHTVAAFFOSFIVBFLABDTXGJOMANJTGXEJCZVBDKOOISJOFVUFAOLIVAEFK",
+    "key_window": "DWAEHRENDSIEHALBAERGERLICHIMMERWEITERSUCHTEFLOGALLESWASIHRDABEIZUHAENDENKAMAUFDASBREITEFENSTERBRE",
+    "recovered": true,
+    "score": -6.662591268052443,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=urania ct=tutankhamun key=pt",
+    "offset_heldout": 48682,
+    "ct": "MXIPVAWFGBAEKPVTHFBSQGHMYMXKSJLMUOUVKBPWJILVFNLEZZHMAALLNBXKCANIUPECFIQYQVUESMKSRABQHHTOGIYCZSJUF",
+    "key_window": "EFFIDIENOCHAUSSAHWIEEINKINDNUNDIEWARAUCHNACHMEINEMGESCHMACKGRADESOWIEDIEJETZIGEGNAEDGEFRAUMEINSTD",
+    "recovered": true,
+    "score": -7.129230646299144,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=langley ct=tutankhamun key=pt",
+    "offset_heldout": 172879,
+    "ct": "WTDRZMLRORVLGJYZIFPNJHKIYMYUHWCDXWUFGCNNRFIRWMTCUFUYLLUPOUUZWWYZHMJLKTKTDPWWSQWRKMWXRVKXSZPCPCVAG",
+    "key_window": "TEFRAUMEHRALSTRAURIGSAGTEEFFIJEDENFALLSTRAURIGGENUGUMUNSEREMBEISAMMENSEINEINRASCHESENDEZUMACHENIC",
+    "recovered": true,
+    "score": -7.086696888798923,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=layertwo ct=worldclock key=pt",
+    "offset_heldout": 9144,
+    "ct": "DIQVOMDSFQQWPSKAVLQMWKCLSFPDSVNVWBCCBPJTJXLDZUFUBRTOPODYAKLDFSBGPIIIJDLUOGKBQVTRWJDAEHYREJJYTACMB",
+    "key_window": "RTENSCHERZENGEGENDENVERBINDLICHSTENALLERLANDRAETEDERSICHUMHILFREICHZUSEINSOGARVONSEINERJUNGENFRAU",
+    "recovered": true,
+    "score": -6.715027479791493,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=layertwo ct=memory key=ct",
+    "offset_heldout": 157812,
+    "ct": "UQAPMBIFWXVPFSNZTXTYBGVHHPPVYGJVTTHEHSOXEBBSOOYYFSREHRAGNZOZBOQHXRWJGWZEYMOMZPAKWLIVHAOXGUBDRBSVR",
+    "key_window": "KUECHESTUERZTENUNDMIRSAGTENDERNAEHTISCHMUESSEAUFGEMACHTWERDENDAWAEREDIEBANDAGEDRINUNDDABINICHMITD",
+    "recovered": true,
+    "score": -6.783185859533598,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=abscissa ct=cairo key=pt",
+    "offset_heldout": 145018,
+    "ct": "UINOQDMNMYRHUULEEIWGNAUHMZKGSRIKIHGPTFATYPPOWHMLCEWMGJBXLTMAXBHFCDJYKHDRQSJZDSZOFLHFPKUTDBHJZHYUX",
+    "key_window": "OCHANDERTHALBSTUNDENODERDOCHBEINAHICHHABEDENWAGENAUFACHTEINVIERTELBESTELLTWIRFAHRENNICHTLAENGERAL",
+    "recovered": true,
+    "score": -6.810578483912313,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=compass ct=tutankhamun key=ct",
+    "offset_heldout": 102212,
+    "ct": "FKRKDTNRJLWRMTTQGQWLXADYDLUDLSHKTOZVGDADGFIINKDDATUCLKIBWZWLPDSZHQKUIKUOELVTBVUOCPVIVAWCYZSKAVBQH",
+    "key_window": "DAAUFDIENERVENRUEGENBEINAHAUCHICHDENKEWIRBLEIBENNOCHEINPAARTAGEHIERINKOPENHAGENNATUERLICHMITAUSFL",
+    "recovered": true,
+    "score": -7.15277450899776,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=digetal ct=northeast key=pt",
+    "offset_heldout": 220146,
+    "ct": "PKXNXRJMLTNOVOOCPSRJINYLLJGNPPNFUEEFZTITTGDJRIOZQDJXZRHUEUVDKVZHLKEIFUOVNRDWOJGXTBFQJHVRLZMZETZBB",
+    "key_window": "STUECKSTABLETTAUFDEMNEBENDERKREUZZEITUNGUNDDERNORDDEUTSCHENALLGEMEINENAUCHNOCHZWEIBRIEFELAGENERUE",
+    "recovered": true,
+    "score": -6.975715586892884,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv vigenere pt=palimpsest ct=pyramid key=ct",
+    "offset_heldout": 87866,
+    "ct": "VHWFBTXNJZCJFLTBYVBWGZTXHXALXAHFEQMORWPKDIZQSQVRQZHEYLBMSDKTHCZXVVEHQQBGQOIVPGGRNLNQPGDSQMMFOZUEI",
+    "key_window": "INNSTETTENMITTEILTEDASSSICHVONDEMGANZENKESSINERHAUSSTANDNURJOHANNABEREITERKLAERTHABEDIEUEBERSIEDL",
+    "recovered": true,
+    "score": -6.454614581606192,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=tutankhamun ct=berlinclock key=ct",
+    "offset_heldout": 15730,
+    "ct": "HHUEPQMEJZJKAMVJMXMAUQLMNBTEFBQFVEWJVYEMIBIRBNKPYZUYJZUGYWOSDBXUVKMSMFGJIXAOKXTTUJJGXNSYLWTNAZWOP",
+    "key_window": "USESOLLENOCHEINMALEINENANLAUFNEHMENUNDCRAMPASDERWEILENBEIDENDAMENEINSTEIGENEINKLEINERRUECKSITZSEI",
+    "recovered": true,
+    "score": -7.221700007653761,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=giza ct=pyramid key=ct",
+    "offset_heldout": 82811,
+    "ct": "QAXVOWPDQWUNVQNFEQQAGWHUOSXXAGSTCKHGZKPRDZVPHAHISGCVNXNFDAVDECQDNJRBAFTYFYAKTGHFCYTSZEEVPAAXYIQAL",
+    "key_window": "ERNUNDEINENEUEZUMACHENERWIEDERHOLTESEINEVERBEUGUNGSAHNOCHANNIEFREUNDLICHINDIEAUGENUNDVERABSCHIEDE",
+    "recovered": true,
+    "score": -6.753957882709952,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=giza ct=berlinwall key=pt",
+    "offset_heldout": 201794,
+    "ct": "YULNPAFDRTFOULTFMAJRCBGUDZMMZGBGCGTUCMWEDFXWLKPORMQCMQUOJQZTMNMSTEAWBEPIQVOIXAUHNBPMKXYAYNRRSHTLM",
+    "key_window": "EINBESTESWORINBISTDUDENNAMBESTENICHWEISSESNICHTOHDUWIRSTESSCHONWISSENDASWEISSMANWORINHASTDUDENNDI",
+    "recovered": true,
+    "score": -6.667523683734335,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=palimpsest ct=magnetic key=ct",
+    "offset_heldout": 187416,
+    "ct": "AHZYEQDHNETOALGPZAIDCICFPUDVVCFJDFPFLQEFDHOOCHQEPKUKVNWBESIMYMLAZMKRSAQFTVPHZCTTPOKLRZCRTZLEQLSWJ",
+    "key_window": "ABTALSMEINVATERDAMALSMITDERGLUEHENDENSTANGEAUFMICHLOSKAMICHWEISSSCHONROSWITHAJADASWARSCHLIMMGENUG",
+    "recovered": true,
+    "score": -7.370549112995343,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=berlin ct=giza key=ct",
+    "offset_heldout": 59530,
+    "ct": "KTLGTAERXIIROAUUGSPQTSOEWXPEZLOTKMADHLUVCACEAEXSCBHOZSBHEMQAXNWUFDJVEZAVPTHNWQXZAFVEYEZFWFWDXWOFQ",
+    "key_window": "ISKRETIONGUTUNDDAMITERHOBSICHINNSTETTENUMNACHDEMLANDRATSAMTEHINUEBERZUGEHENDIETAGEBISZURABREISEVE",
+    "recovered": true,
+    "score": -7.017544430599884,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=palimpsest ct=carter key=pt",
+    "offset_heldout": 12608,
+    "ct": "IQUIVOSHPOREYJRZZGMLQBNRYTMMCFANEPFVGNYFPNFZIAVWYVDLVWRDDXHALRKVLLKEUTSRTWOYFVXFWVPDMGYTLMLIPDRBO",
+    "key_window": "IGZURSEITEBEIMANCHEMSAGICHISTESGANZLEICHTWIEDERHOLTESIDONIEDIEIHRENZWECKERREICHTHATTEUNDDESHALBRU",
+    "recovered": true,
+    "score": -7.428253837195693,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=urania ct=invisible key=pt",
+    "offset_heldout": 101090,
+    "ct": "LYYLHNOVCUIPJMDEIPZXUTDWKERSRLUNNKJFPLVHNDLBRSYZNVOLCLBYBBQQRTEYXJKWLXKFBUKQKTXWXMLCVYYDKZUTDNXZC",
+    "key_window": "KEITSOFORTINANSPRUCHNAHMEFFIKONNTESICHNICHTSATTSEHENANDENGROSSENBLAUENAUGENUNDDEMFLACHSBLONDENHAA",
+    "recovered": true,
+    "score": -7.855131236940389,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=memory ct=alexanderplatz key=pt",
+    "offset_heldout": 212313,
+    "ct": "SIYBYIPFIXIFBANGZJJXVNSFURBNVLRAADEHPHRATARSDEBNTLHFGECCPZWNKRVMQBAGZXKDUORXJZIXTKSFVKIENGLDJPNOK",
+    "key_window": "SSGANZSCHWEDISCHPOMMERNSONDERNAUCHDIEKESSINERGEGENDALSSKANDINAVISCHESVORLANDANSAHUNDBESTAENDIGDAR",
+    "recovered": true,
+    "score": -6.980173413083217,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=compass ct=alexanderplatz key=pt",
+    "offset_heldout": 65379,
+    "ct": "IDUHWYPPLEWNKOXYLAXJUFUBDJFCTVTICLAVCCYDOJDBUUBYWQPSRDISPNUODIRHHAPQEJYOQOAQRTTPBJRMMEEKLAOPPVKVT",
+    "key_window": "ZENHALTUNGVERAENDERTWARSICHTLICHBEWEGTUNDGRUESSTEERNSTZUIHRHINUEBEREINGRUSSDENSIEEBENSOABERDOCHZU",
+    "recovered": true,
+    "score": -6.581236052158535,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=giza ct=lucid key=ct",
+    "offset_heldout": 70529,
+    "ct": "DMQRNWRYHDSYUGSBNUYVXLOHZBZXFULINTVIROIAPKTUKCDWWXGPOPWHPTSVEVTJVRESDWRRVJGLQDAYKRIGQCIPSWDSZHFZP",
+    "key_window": "RNICHTMEHRSOGUTSEINOHERISTNOCHEBENSOGUTWIEFRUEHERSIEHABENIMMERNOCHSTRUDELWITZUNDPRUDELWITZUNDDAMA",
+    "recovered": true,
+    "score": -7.480498414175019,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=pyramid ct=sanborn key=pt",
+    "offset_heldout": 168686,
+    "ct": "IXLNWVFWICMIAYEKYLRGJOJGVDIJHTOUBPRUYAKZGDBEUPIKSHZUPPFVVTKNIOWRYSGVCJZHLCMANRKJAZVNNMIQYIFVRWZKN",
+    "key_window": "NESWARDERFUENFTETAGKEINEZEILESIENAHMEINESTICKSCHEREMITPERLMUTTERGRIFFUNDSCHNITTDIELAENGSSEITEDESB",
+    "recovered": true,
+    "score": -7.667987396450331,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=compass key=pt",
+    "offset_heldout": 192766,
+    "ct": "QUGQFEZXIVSQYNDVKTRWVWOYEZZZMDWLMTCMRRXPBXOZFGFBOZZZDVIRCNXMBZXWTTITCZFSPDQCDFRGOCLSQMEZURWDNBMIV",
+    "key_window": "ISSUNDDIEHERABGELASSENENVORHAENGEDIEBEIDEMSTARKENLUFTZUGEDERGINGHINUNDHERBAUSCHTENTATENIHRWOHLSIE",
+    "recovered": true,
+    "score": -7.081686718735841,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlin ct=pyramid key=ct",
+    "offset_heldout": 52787,
+    "ct": "EKKYBPOGYAMVDAALXBEUMCVGWNYMEDQOJYDLNWUTYPEIDPTDCSBOZUJTEAPOWLLTTKALMJVIRDRICEBFVYMXUUJUMVWHPFBWL",
+    "key_window": "DERUNDROLLOSCHLUGWIEDERANUNDROSWITHADIESAUCHGEHOERTKAMANMEINBETTUNDSETZTESICHZUMIRUNDERSTALSESSCH",
+    "recovered": true,
+    "score": -7.289436153482053,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=scheidt ct=weltzeituhr key=ct",
+    "offset_heldout": 189899,
+    "ct": "GXLSUBNMSOMYQQSARPGHNDATHHOPLIDXEXUKHQGRGFGPFTHLEHUQDDHYVNJOCCPMASZAWRIQDOXRRQOLXXMEELXGQFEQHYTHB",
+    "key_window": "SPRICHTIMMERSOVIELVOMALTENTESTAMENTUNDWENNESAUCHGANZGUTISTESERBAUTMICHNICHTUEBERHAUPTALLDASZUHOER",
+    "recovered": true,
+    "score": -6.782711783839157,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=clock ct=mengenlehreuhr key=pt",
+    "offset_heldout": 111855,
+    "ct": "ZJEPEMMODXQMPUTMEPQJWVQZINAVICPQGSQTFZALDKVKOQKPBONTITXRTNSCTXHFTYFZAJUOTPQJUXHACHSWLFNKCADZGTTOA",
+    "key_window": "DASSICHNICHTLUEGENKOENNEUNDAUCHNICHTZULUEGENBRAUCHELUEGENISTSOGEMEINUNDNUNHABEICHDOCHIMMERLUEGENM",
+    "recovered": true,
+    "score": -6.480707899651773,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=worldclock ct=enigma key=ct",
+    "offset_heldout": 189849,
+    "ct": "QUSQLJDRCKNMRLWUAIILBUKPJICGYNTTHZLJVDULRDKFDCPCPBMAACZHLVRFCNVBKEXEAFNMDLCLMVPRJQMQAHVQAJKXAGEAG",
+    "key_window": "OHLSOSEINABERANWEMLIEGTDASDASLIEGTDOCHNICHTANMIRERSPRICHTIMMERSOVIELVOMALTENTESTAMENTUNDWENNESAUC",
+    "recovered": true,
+    "score": -7.797394385768074,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=enigma ct=memory key=ct",
+    "offset_heldout": 4604,
+    "ct": "SEYBBBEZUUFEEXKVZIVADNVXMYVGWYOVXSFYLUMNBJWRUQNJWLHNRLTRSVOQMJZBELKKHSJBTPKAJVZDTIAYJJZRZSSQOJUAX",
+    "key_window": "WEDENODERDAHERUMMALEINENSAGENKOENIGDIESESNAMENSGEGEBENNUNSEHENSIEBENIMMTERSICHNICHTALSOBERVONDEMA",
+    "recovered": true,
+    "score": -6.771148922659887,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=langley ct=weltzeituhr key=pt",
+    "offset_heldout": 212039,
+    "ct": "SOZOCGQMFCUGSIYSCXMITRPZEDRSPKVQSXTLQDHPTYGRGHYKERVAVVBDNNAXDVNRTOQZZNHYEGTXCQWTPSPHSSHMJZSDIFKJW",
+    "key_window": "RRICHTIGERWOHLUMWASSIESICHSELBSTGEBRACHTHATTEBESUCHBLIEBNICHTGANZAUSNICHTALLESTELLTENSICHGEGENSIE",
+    "recovered": true,
+    "score": -7.179792358147272,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=tutankhamun key=ct",
+    "offset_heldout": 215559,
+    "ct": "UFVUMQVEFBOCICKQYHKLETUPRDLIPWOSDIVDJCBRCXSDUGACPUAAKLTCGFHDXQGEXFSDMRXQASMLMGDLIIWGJDPZATVRWJMYC",
+    "key_window": "DIELUFTWOHLTATMIRWARALSFLOEGICHINDENHIMMELOBICHWOHLHINEINKOMMESAGENSIEMIRSFREUNDSIEMUESSENESWISSE",
+    "recovered": true,
+    "score": -7.470092588772931,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=alexanderplatz ct=carter key=pt",
+    "offset_heldout": 140945,
+    "ct": "ZRXIHPVMXGQEEKASZEAOBCYAUXGWYFTSJEFORPFUAGRMWYFHDZKQTJWCHPQCYGGQSRZNAPTHSOHYPUKYWXPVMGTHLTIOHFPXQ",
+    "key_window": "SSDOCHNICHTWIEDERHOLTEWUELLERSDORFICHMAGNICHTGERNEZUDERALTENABGESTANDENENPHRASEGREIFENABERDOCHLAE",
+    "recovered": true,
+    "score": -7.313841957158623,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=magnetic ct=enigma key=ct",
+    "offset_heldout": 194442,
+    "ct": "SCSSYJYOEZPQBJSQRBCTVAEWZWJUAGMGWAFJKXGOBIVZTNWYQUBCQODEGJOXIJUDHHCBMRTVCOTZSNFFYKLKFFYUKQYLFTGAZ",
+    "key_window": "AEDIGEFRAUWEISSAUCHGANZGUTWIESEIGENTLICHISTUNDWASDIEMAENNERAMLIEBSTENHABENACHSPRICHNICHTDAVONROSW",
+    "recovered": true,
+    "score": -7.104579851081505,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=carter ct=giza key=pt",
+    "offset_heldout": 28849,
+    "ct": "NPAGPNBLJCDXSIRQCOXSGCNDEKJBHMSHWCMCWMATADOVGIFSOBPFHZIPITSDIOADBKQTBBOYIYQFRRIDTSOSRSIPAEOKJUJGP",
+    "key_window": "HERANZUHOLENUNDSOFORTALLEWURDENGERETTETUNDEFFIHAETTESICHALSSIENACHEINERHALBENSTUNDEMITIHREMMANNEW",
+    "recovered": true,
+    "score": -6.570015390676332,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=giza ct=mengenlehreuhr key=ct",
+    "offset_heldout": 92700,
+    "ct": "DTDWWRRRKOZKZCUWDOYNMRZZSTUOQAHVQGRNIZCEMMJHVQBEPSVHCSKKFBZADYCMROOSALCAGMRGHWRSRHLSYJZKBXORUAFDL",
+    "key_window": "SCHENNEROUNDTITUSSAMMELTETANNENAEPFELDIEVONDENTRAUERTANNENGEFALLENWARENUNDGINGDANNARMINARMMITIHRE",
+    "recovered": true,
+    "score": -6.749353938597272,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=pyramid ct=abscissa key=ct",
+    "offset_heldout": 120381,
+    "ct": "HMCRQXKWNMCDAHLAKTDOJDJFUPSUEPQQNKRZFYNMHLCCVFZHNYXEOOHYUSQDZTUFZLKBOWTKKRCDDCWXQXVAZSLWWXXIPHNIP",
+    "key_window": "DASSESEINGLUECKISTWENNMANETWASAUFDERSEELEHATDASSESRUNTERKANNNEINGNAEDIGSTEFRAUANGSTHABEICHWOHLGEH",
+    "recovered": true,
+    "score": -7.3700453180922665,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=worldclock ct=cairo key=pt",
+    "offset_heldout": 192339,
+    "ct": "WQEKYQOYAHJAPBPGCPRZFZJTRDQVEVLPFHYMFBLYRLGXHQSJNRZADGPLLGTSCHLIJNUOZFDMMFOKNHQZVLWKNZIROJMUUNPRW",
+    "key_window": "EHENESWARDOCHIHRKINDUNDWENNSIEDEMNACHHINGUNDSICHGLEICHZEITIGDERTRIPPELLIERINNERTEDIEMALGESAGTHATT",
+    "recovered": true,
+    "score": -7.160653680557827,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=northeast ct=digetal key=ct",
+    "offset_heldout": 199030,
+    "ct": "WYSUWXXSVUESYCNTBNDMTAXUPSEDEPYGAEXGYKXJGQZBAIAJIKAYNBFOWIJUHITTYUJASRMIUZVKLDEUTXREOMEEPLJEHIPYI",
+    "key_window": "ENWERDENOBICHSKLUGDASHEISSTGLUECKLICHEINGELEITETODERNICHTICHDENKEWIRSIEGENINDERSACHEUNDSIEWERDENI",
+    "recovered": true,
+    "score": -7.335690937283478,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=invisible ct=weltzeituhr key=ct",
+    "offset_heldout": 153653,
+    "ct": "TIOBHKXRICIIDOFUEHKQCVJMCYGNXDVCJOOOTOGYGVWMLPLPXGEPGJMMIQHBWPETBVWRADLJICAVZVYMIEJHBCTPQZZYXNBQI",
+    "key_window": "MTSIEHATSGETROFFENERFANDALLESWASGESCHEHENINDERORDNUNGUNDUEBERLIESSINNSTETTENDASWEITEREERSTSPAETNA",
+    "recovered": true,
+    "score": -6.677675569230184,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=sanborn key=ct",
+    "offset_heldout": 102081,
+    "ct": "ERVXRUOHZUUOEOOAHDBFBWWCNLYCVRWQTVFJQMZCEPXHZCYRJUQRAOOXXWPMAUWWYODTWOFXORWCBPZXBLGDNHOWBXCREJDXU",
+    "key_window": "OCHNOCHLIEBERWARALSTHORWALDSENOFFENGESTANDENJAICHHABENUNMALDENSINNFUERDERGLEICHENUNSERGUTESKESSIN",
+    "recovered": true,
+    "score": -7.858940134110123,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=alexanderplatz ct=magnetic key=ct",
+    "offset_heldout": 62936,
+    "ct": "OUHCGWUDGOQLXFRHISSERYRQTOSIEHDHGETTMQBLHQCFFHVHWHTKSUPLMDZYIHLMXGTLHRVODKHYAANNFVYVCKZCBOJJGRFEO",
+    "key_window": "DENPLATZHINAUSERWARWIEBENOMMENSOSEHRDASSERUEBERMANCHESRAETSELHAFTEWASSIEGESPROCHENGANZHINWEGSAHEF",
+    "recovered": true,
+    "score": -6.9080247013454565,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=iqlusion ct=eastnortheast key=pt",
+    "offset_heldout": 211882,
+    "ct": "EPEMHTWFHMJIRETWIFKAMPXRMFAGKETEYJMLBUWHMWRNBADCLDFAWLKRCNCONRRYZJSUAFYCDRNKSNXWQADVWFJCBMRZLTYXS",
+    "key_window": "NODERDIEERSTENKROKUSAUSDEMNOCHHALBWINTERLICHENRONDELLAUFBLUEHTENDASTATIHRWOHLUNDAUFALLDASKONNTESI",
+    "recovered": true,
+    "score": -7.5684451517929805,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=memory ct=scheidt key=ct",
+    "offset_heldout": 56407,
+    "ct": "KIIQKSGPOWUKCWXYAJYXACHLGKPSUHEYNRAVGRJQJYECINYBSNTYQKGKOTZGQNEIHXKOEXMTWCFJTPYAETCUFWVLVAVWIAUZM",
+    "key_window": "MAWIRDINBERLINSEINUNDHATIHREMLIEBLINGVONIHREMHOTELAUSEINENBRIEFGESCHRIEBENJASAGTEEFFISOWIRDESSEIN",
+    "recovered": true,
+    "score": -6.981866651642396,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=northeast ct=enigma key=pt",
+    "offset_heldout": 163559,
+    "ct": "JHRZGWBJGEOQGNVRISUNSXUBXHMEEQEWUIYILHFESXPEUFEEAAMGMMVYDOQBBBRONIKSCGETWUCWLOMXVNDZVXTINMGJHZWEQ",
+    "key_window": "INTUNDSCHWARZENRAENDERNINDERTUEROEFFNUNGERSCHEINENZUSEHENUNDEINWAHRESGLUECKDASSDIEKORRIDOREMEISTE",
+    "recovered": true,
+    "score": -7.331578987660221,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=sanborn ct=shadow key=ct",
+    "offset_heldout": 170705,
+    "ct": "LAPKLQLIBDLRBJJPFORRWRNSZESIISQRCYYOGCUWYEPCFWFEXPSQGGRWFRDTQYWKSTZUSOVZACVINJGYMNFIXIOONINHVEDNB",
+    "key_window": "AGTEDERUMDENALLDIESKAMISTTOTEINERUECKKEHRINMEINHAUSGIBTESNICHTINEINPAARWOCHENWIRDDIESCHEIDUNGAUSG",
+    "recovered": true,
+    "score": -7.707874256842499,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=iqlusion ct=scheidt key=pt",
+    "offset_heldout": 107509,
+    "ct": "YPGTTXMZWLORSMEHUIZFSXWICZJOMCNWYUZWTNBYFBILWVCHDKZTGHFUBGATNLNZXZPUZEEDYHXWFRSISVORRXBBVMRJVXNAK",
+    "key_window": "TENWEILESSEITIHRERVERHEIRATUNGWENIGSTENSFUERDIEJUNGEWELTANDEMRECHTENANZIEHUNGSPUNKTGEBRACHUNDSELB",
+    "recovered": true,
+    "score": -7.231189346075432,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 5
+   },
+   {
+    "label": "quagmire-iv beaufort pt=lodestone ct=eastnortheast key=ct",
+    "offset_heldout": 97915,
+    "ct": "OWAFUTBQBKBJBLRWPLBMJXZYYVTMVPMXRHRVGGCRCJXSKGPJGETCEWIBOHHOLJZQZFEVUVSSFQBCVCVJMGFZXHFJQLXAUWKHG",
+    "key_window": "EDASANDEREEFFIWAREINVERSTANDENUNDGEGENMITTAGSCHONERREICHTENSIEDASNEBENSTUBBENKAMMERGELEGENEGASTHA",
+    "recovered": true,
+    "score": -6.634534268745638,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=mengenlehreuhr ct=sanborn key=pt",
+    "offset_heldout": 167167,
+    "ct": "NSXNKSHGRJSHPWRKIHSPNITBJBKZDEGTSTYPFFSYPIVFAVCGZFQVLSBVFPVSHWWXGNLFKWMQXOXTALZVFIMCCJDLAVCLMLBBO",
+    "key_window": "ENNAMENWIEKIEKEBUSCHWIEWUHLHEIDESIEHAETTENHOERENSOLLENWIEZWICKERDASWORTAUSSPRACHNAMENVONGERADEZUB",
+    "recovered": true,
+    "score": -7.904301606792886,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=alexanderplatz ct=layertwo key=ct",
+    "offset_heldout": 142304,
+    "ct": "UDKUIGOQFYNFVQJDSXMKQZCQKSWESOPHKRTVJVJVUALEVFVODBKOHYIVBQATWANIDFHVGPHDXGVBOPMVAPNWEDRDLMCDFAOKC",
+    "key_window": "MITDEMGOTTESGERICHTWIEMANCHEHOCHTRABENDVERSICHERNISTFREILICHEINUNSINNNICHTSDAVONUMGEKEHRTUNSEREHR",
+    "recovered": true,
+    "score": -7.065452092480578,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv vigenere pt=scheidt ct=abscissa key=pt",
+    "offset_heldout": 125453,
+    "ct": "FYRRUMBGTICPAWEMGYVRXMQCEPROMQOMSMTCJKRHRWCSQLSDRORPYQSSRHEFEZSHDOQFGDXSIPTAGMIFFKPWJUQHVKUMAZRBF",
+    "key_window": "ERWODEREVIEINEZEITLANGGESCHWANKTHATTENZULETZTKEINESONDERLICHENSCHWIERIGKEITENGEMACHTWINVERGISSMEI",
+    "recovered": true,
+    "score": -7.5286323918753535,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=shadow ct=magnetic key=ct",
+    "offset_heldout": 225236,
+    "ct": "KIQUKGMDIETHUVFEXCIJIOKLDDXXXXLISDUBYMDSZZJHIAGZXLHPHCDYURXSCCEYAXRZUXOHUQYZLAKFKHTFRFKAIMTZKHYXV",
+    "key_window": "ALMIRISTEBENALLESVERSCHLOSSENWIESOLLICHEINENTOTSCHLAEGERANSEINERSEELEPACKENDAZUMUSSMANSELBERINTAK",
+    "recovered": true,
+    "score": -7.762361314885547,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=kryptos ct=pyramid key=ct",
+    "offset_heldout": 224348,
+    "ct": "GDVYLJJGALYHUPWBBSNYNCFMXFDKYTYRVLSABBZQVBMWQOBCWWEQCAUKZYOQFUTEIKHYQPLNSCLUFFLHCTBWTNBCVMPTNWAGK",
+    "key_window": "DDASSIHNENALLESANDERESOFRAGLICHERSCHEINTSIETREFFENSESGEHTMIRSCHONLANGEDURCHDENKOPFUNDDIESESCHLICH",
+    "recovered": true,
+    "score": -7.537368330241793,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=giza ct=berlinwall key=pt",
+    "offset_heldout": 62144,
+    "ct": "WBSQKDGKHYOLXWTESIRIUJQUBSLNDDWYZZXOLPLMCVSFLPZBZHNLIGCFVMSHLSYXHEUJXFUZDVQEMBBEUWZNFTFEYCRYYFURV",
+    "key_window": "EREINSAMGEFUEHLTUNDMITUNTERWARMIRSOSCHWERUMSHERZSCHWERERALSSIEWISSENKOENNENICHHABEESNICHTIMMERRIC",
+    "recovered": true,
+    "score": -6.859951329447071,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv beaufort pt=iqlusion ct=alexanderplatz key=pt",
+    "offset_heldout": 186831,
+    "ct": "VGLEUZNQFBJFPNPDWOTZZDAEFCEGGHKNAZMPWYBELMYDMNZZYVNPHGFLDENXBRSXSCWZTGZTEJUGZLZQXXTNSXCWHLWXJWWTG",
+    "key_window": "KANNESAUCHWENNMANMUSSKANNMANALLESUNDDANNGNAEDIGSTEFRAUSIEBRAUCHENSICHWEGENMEINERNICHTZUFUERCHTENA",
+    "recovered": true,
+    "score": -6.752388711005457,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinclock ct=compass key=pt",
+    "offset_heldout": 171668,
+    "ct": "IBUCEYLOFCOYFQEJOHYSYCWNEZYZBDGUMJJWACZCEUUVUEHOIRRZCIPYJZQWOJRFQEOXJDBJIJLTHONHSNPRZXGGOBCWYZGMF",
+    "key_window": "ZINHOHENCREMMENANBIETENKEINEZUFLUCHTINUNSEREMHAUSEDENNESHIESSEDASDIESHAUSVONALLERWELTABSCHLIESSEN",
+    "recovered": true,
+    "score": -7.549541259626556,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv beaufort pt=langley ct=berlinwall key=ct",
+    "offset_heldout": 86580,
+    "ct": "WOZRDTCNAZYCCPBHZWGRMYLMQAWFKRPIBAHAQLSHZVPXKIEVEHQPABFTSXBVPIURCRUTAYUOXWQEYSJVMYBFLKAFQZPAPMMUW",
+    "key_window": "STOERUNGWEILESEINENSTRICHDURCHUNSEREPLAENEMACHTEABERMEHRWARESNICHTUNDNUNISTESVORBEIRUMMSCHUETTELH",
+    "recovered": true,
+    "score": -7.06546994113516,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-ii variant-beaufort pt=standard ct=undergruund key=pt",
+    "offset_heldout": 70530,
+    "ct": "IQJURHUVLBYMLJBIAFJHKKQUUUUMJEEWGNCVECXZFOYLDQUWTKDHCLPDKYVZAENZXZQPSZBEADDNHQCGYSWEFKLTCJWLIJMCR",
+    "key_window": "NICHTMEHRSOGUTSEINOHERISTNOCHEBENSOGUTWIEFRUEHERSIEHABENIMMERNOCHSTRUDELWITZUNDPRUDELWITZUNDDAMAC",
+    "recovered": true,
+    "score": -7.602697096026645,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=eastnortheast ct=shadow key=pt",
+    "offset_heldout": 158885,
+    "ct": "MMBELPUJNPSWNYCTPHBYUYZYYUYVAWYZMDKAZPSYJJBSMBAEPRTBMGPMUTHWHQRCSZSKSMJUKMIUHZJIMXJKFPQMGFFTZWOKZ",
+    "key_window": "INEMFORTUNDESFEHLTBLOSSNOCHDASSSIEANNIECHENAUCHDIEGESCHICHTEERZAEHLENUNDWENNANNIECHENEINGESEGNETW",
+    "recovered": true,
+    "score": -6.787175256164945,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=kryptos ct=lucid key=pt",
+    "offset_heldout": 183563,
+    "ct": "ZCLFRZIJCHDYRCTFMSIKSWLUXBWWOXJYVMQEKQFTORYKNXXNHWMNRDCJOMCYUVNWDPLIXGYYCDCYFDUPRIPYVUPBLLESHEFMB",
+    "key_window": "BEDAMALSGEDACHTESWAERENUNGLUECKLICHEWEILICHDASHARTEDESLEBENSNOCHNICHTKANNTESEITDEMHABEICHESKENNEN",
+    "recovered": true,
+    "score": -7.004923669045077,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=abscissa ct=pyramid key=ct",
+    "offset_heldout": 102980,
+    "ct": "IJQTNCTDHISIWKIKXCHDJFRSSUWJWRABBWEPHIMRSXNPEDVMAUXRMFKFYNHAPVFIWYMOKTWYRPQMTSEXRDORNLOAWGWRLGCYV",
+    "key_window": "NUNEINERWOHLVERDIENTENRUHEHINGEBENWOLLTEFUERINNSTETTENBEDEUTETEDASNURWENIGETAGEDASEINURLAUBABGELA",
+    "recovered": true,
+    "score": -7.523416590817237,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=digetal ct=giza key=pt",
+    "offset_heldout": 128232,
+    "ct": "FHKWMHAHWZMDKIMLZMZZDGVIYTHOGKYZCFJHPUSATRBEUQONACNJVVAPMEYMZXBTGQMIKTWUOSOLWYXCGDCJIACILNEYNWSKS",
+    "key_window": "INDESEINDIEDIEGNAEDIGEFRAULETZTENWINTERZUSCHNITTALSSIESICHAUFDEMEISDENFUSSVERKNICKTHATTEFREILICHF",
+    "recovered": true,
+    "score": -7.55602490991126,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv vigenere pt=lucid ct=urania key=pt",
+    "offset_heldout": 102532,
+    "ct": "EAFUDOSAZRUVNZKXXKHFOWBSKEEZIPVFYENDASMJQDYDTUSWKZCRMQRUSFUFDWPZKGBIOJSFCKYVQGIKYTJFYAYIMBUPAOJYJ",
+    "key_window": "EINENWETTSTREITUNDDUSOLLSTSEHENDANNHABICHAUCHNOCHMEINEKRAEFTEDASBRAUCHSTDUMIRNICHTERSTZUVERSICHER",
+    "recovered": true,
+    "score": -7.0316860377487655,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=berlinclock ct=shadow key=ct",
+    "offset_heldout": 172285,
+    "ct": "OVPRXDXULCSXHRDSIPMYCICIQXVJITSCOKAVKQQWQWASNMFKEMYJUFADTUTHCDBQETQLXKDSWXZSNPUGLVLKDKEVQUEKLAXPP",
+    "key_window": "CHIHRHERZERLEICHTERTENACHEINERHALBENSTUNDEKLOPFTEESUNDAUFEFFISHEREINERSCHIENDIEGEHEIMRAETINDARFIC",
+    "recovered": true,
+    "score": -6.019453786039003,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 2
+   },
+   {
+    "label": "quagmire-iv vigenere pt=giza ct=pyramid key=ct",
+    "offset_heldout": 157217,
+    "ct": "HFNAKMRUOXAAHVDCZRHYLLLHGBDCPQEFVVODXFZSQBHZQGLSOUSXAYYMDUKSWPVNFHDFMPRUGJXAJCDUZPCVEFYRNWKMACITQ",
+    "key_window": "NDDIEBRIEFEDIEMIRGLEICHSOSONDERBARAUSSAHENWEILSIEDIEROTESTRIPPEHATTENUNDDREIODERVIERMALUMWICKELTU",
+    "recovered": true,
+    "score": -6.8768122675008145,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   },
+   {
+    "label": "quagmire-iv beaufort pt=northeast ct=carter key=pt",
+    "offset_heldout": 126370,
+    "ct": "OSOFWUWWGYDUBZIESGNPFGDBROECXZARYZODZJCMZVRBQFHKIIPDLWCEPZGBQVKWCJLVBOXEVBNQGGMVDAZTLPZVZZPMBFUUA",
+    "key_window": "DEMSELBENABENDAUSWENDIGGELERNTABERDOCHNEBENHERAUCHAUFIHRESCHOENHEITBEZIEHUNGSWEISENICHTSCHOENHEIT",
+    "recovered": true,
+    "score": -7.77687158295385,
+    "compatible": true,
+    "rank": 1,
+    "n_compatible_total": 1
+   }
+  ]
+ },
+ "supplementary": {
+  "configs": 311766,
+  "compatible": 1,
+  "expected": 0.7794150000000001,
+  "best": [
+   {
+    "label": "quagmire-iv beaufort pt=berlinclock ct=scheidt key=pt shift=16",
+    "fragments": [
+     "BGEIHMARSEFKA",
+     "NMAJBEDSCHD"
+    ],
+    "score": -8.95324619691891,
+    "quantile": 0.0012274102063557228
+   },
+   {
+    "label": "quagmire-iv beaufort pt=giza ct=tutankhamun key=pt shift=0",
+    "fragments": [
+     "RRLODEHMLSEMN",
+     "ECHEINKKGVO"
+    ],
+    "score": -9.185877159009472,
+    "quantile": 0.0005739085265212765
+   },
+   {
+    "label": "quagmire-iv vigenere pt=urania ct=shadow key=ct shift=0",
+    "fragments": [
+     "HJSAMANZWAICB",
+     "INNENPFIRIS"
+    ],
+    "score": -9.213109495903426,
+    "quantile": 0.0005194500532017393
+   },
+   {
+    "label": "quagmire-iv beaufort pt=magnetic ct=abscissa key=pt shift=7",
+    "fragments": [
+     "RURCAKOEISSGL",
+     "NDOPINAUNET"
+    ],
+    "score": -9.337010363121987,
+    "quantile": 0.00036445285990767195
+   },
+   {
+    "label": "quagmire-iv vigenere pt=weltzeituhr ct=eastnortheast key=std shift=7",
+    "fragments": [
+     "RORZIHRKESNNG",
+     "BERAFSNEZOG"
+    ],
+    "score": -9.39727048673717,
+    "quantile": 0.0003099943865881348
+   },
+   {
+    "label": "quagmire-iv vigenere pt=pyramid ct=shadow key=ct shift=1",
+    "fragments": [
+     "HJHDDANSWAIEC",
+     "GNNENWEIRGS"
+    ],
+    "score": -9.425938403119815,
+    "quantile": 0.00026810325326541385
+   },
+   {
+    "label": "quagmire-iv vigenere pt=digetal ct=shadow key=std shift=11",
+    "fragments": [
+     "RULDPOKARSTSH",
+     "UGKBERSEFUM"
+    ],
+    "score": -9.441569462690627,
+    "quantile": 0.00025553591326859756
+   },
+   {
+    "label": "quagmire-iv beaufort pt=pyramid ct=layertwo key=ct shift=19",
+    "fragments": [
+     "HUKDERIMVIGOB",
+     "NRITEINOSQV"
+    ],
+    "score": -9.446157073122322,
+    "quantile": 0.00025134679993632546
+   },
+   {
+    "label": "quagmire-iv vigenere pt=alexanderplatz ct=carter key=std shift=6",
+    "fragments": [
+     "LTNTUFRAHMSER",
+     "LCRAUFJEUMB"
+    ],
+    "score": -9.47097237838372,
+    "quantile": 0.00021783389327814876
+   },
+   {
+    "label": "quagmire-iv vigenere pt=eastnortheast ct=berlinclock key=ct shift=21",
+    "fragments": [
+     "CXVHKONUTORFD",
+     "STNBEDEIERJ"
+    ],
+    "score": -9.497958712946527,
+    "quantile": 0.0002010774399490604
+   },
+   {
+    "label": "quagmire-iv beaufort pt=berlinclock ct=northeast key=std shift=6",
+    "fragments": [
+     "SFAUEGABTTEFG",
+     "GFAENODIYED"
+    ],
+    "score": -9.503365935340467,
+    "quantile": 0.0001968883266167883
+   },
+   {
+    "label": "quagmire-iv vigenere pt=abscissa ct=eastnortheast key=std shift=4",
+    "fragments": [
+     "JUIGJIERZKTEN",
+     "HWENDTSRATI"
+    ],
+    "score": -9.524344165207784,
+    "quantile": 0.00017594275995542783
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=layertwo ct=eastnortheast key=ct shift=21",
+    "fragments": [
+     "IRDOUCHUNGHJY",
+     "ZEHERDIWMGW"
+    ],
+    "score": -9.538160522309564,
+    "quantile": 0.00016337541995861156
+   },
+   {
+    "label": "quagmire-iv variant-beaufort pt=sanborn ct=cairo key=pt shift=12",
+    "fragments": [
+     "ISFGXZANEHAUJ",
+     "SWACRVONENK"
+    ],
+    "score": -9.545170530771031,
+    "quantile": 0.00016337541995861156
+   },
+   {
+    "label": "quagmire-iv vigenere pt=howardcarter ct=carter key=pt shift=21",
+    "fragments": [
+     "SDABVIEMFURST",
+     "OGEOITADOCQ"
+    ],
+    "score": -9.563376960827066,
+    "quantile": 0.00015918630662633946
+   }
+  ],
+  "compatible_list": [
+   {
+    "label": "quagmire-iv beaufort pt=berlinclock ct=scheidt key=pt shift=16",
+    "fragments": [
+     "BGEIHMARSEFKA",
+     "NMAJBEDSCHD"
+    ],
+    "score": -8.95324619691891
+   }
+  ]
+ }
+}

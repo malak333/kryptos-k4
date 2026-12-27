@@ -1,0 +1,103 @@
+{
+ "facts": {
+  "length": 97,
+  "distinct": 26,
+  "missing": [],
+  "singletons_1based": {
+   "M": [
+    70
+   ],
+   "Y": [
+    65
+   ]
+  },
+  "doubles_1based": [
+   [
+    19,
+    20,
+    "BB"
+   ],
+   [
+    26,
+    27,
+    "QQ"
+   ],
+   [
+    33,
+    34,
+    "SS"
+   ],
+   [
+    43,
+    44,
+    "SS"
+   ],
+   [
+    47,
+    48,
+    "ZZ"
+   ],
+   [
+    68,
+    69,
+    "TT"
+   ]
+  ],
+  "self_enc_1based": [
+   33,
+   74
+  ],
+  "E_in_K4": 2,
+  "E_in_anchors": 3,
+  "anchor_letter_needs_vs_K4": {
+   "E": [
+    3,
+    2
+   ]
+  },
+  "playfair_alignment_odd_start_has_double": [
+   [
+    19,
+    20,
+    "BB"
+   ],
+   [
+    33,
+    34,
+    "SS"
+   ],
+   [
+    43,
+    44,
+    "SS"
+   ],
+   [
+    47,
+    48,
+    "ZZ"
+   ]
+  ],
+  "playfair_alignment_even_start_has_double": [
+   [
+    26,
+    27,
+    "QQ"
+   ],
+   [
+    68,
+    69,
+    "TT"
+   ]
+  ]
+ },
+ "control": {
+  "playfair_max_distinct": 25,
+  "playfair_max_doubled_digraph": 0,
+  "playfair_max_self_enc": 0,
+  "four_square_max_distinct": 25,
+  "two_square_max_distinct": 25,
+  "bifid_max_distinct": 25,
+  "control_passed": true,
+  "mixed_alphabet_four_square_distinct": 26
+ }
+}

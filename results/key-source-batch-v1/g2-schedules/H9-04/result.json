@@ -1,0 +1,362 @@
+{
+ "hypothesis": "H9-04",
+ "configs_tested": 3136721250,
+ "best_score": 11,
+ "n_configs_at_best": 33,
+ "histogram": {
+  "0": 1219530919,
+  "1": 1178497638,
+  "2": 543215934,
+  "3": 157586790,
+  "4": 32364316,
+  "5": 4920474,
+  "6": 555758,
+  "7": 45333,
+  "8": 3409,
+  "9": 484,
+  "10": 162,
+  "11": 33,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0
+ },
+ "familywise_expected_at_best": 1.338798989673443,
+ "binomial_expected_hist": {
+  "0": 1223702318.6565406,
+  "1": 1174754225.910279,
+  "2": 540386943.9187284,
+  "3": 158513503.54949367,
+  "4": 33287835.74539367,
+  "5": 5326053.719262987,
+  "6": 674633.4711066451,
+  "7": 69390.87131382636,
+  "8": 5898.224061675241,
+  "9": 419.42926660801714,
+  "10": 25.165755996481025,
+  "11": 1.2811657598208523,
+  "12": 0.055517182925570265,
+  "13": 0.002049865215713364,
+  "14": 6.442433535099145e-05,
+  "15": 1.7179822760264384e-06,
+  "16": 3.865460121059486e-08,
+  "17": 7.27616022787668e-10,
+  "18": 1.1318471465585946e-11,
+  "19": 1.4297016588108565e-13,
+  "20": 1.4297016588108565e-15,
+  "21": 1.0892965019511289e-17,
+  "22": 5.941617283369793e-20,
+  "23": 2.0666494898677545e-22,
+  "24": 3.4444158164462575e-25
+ },
+ "full_score_configs": [],
+ "best_configs_sample": [
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=abscissa",
+   "tableau_index": 2119,
+   "m": 38,
+   "s": 6,
+   "b": 3,
+   "a": 21,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=abscissa",
+   "tableau_index": 2119,
+   "m": 39,
+   "s": 8,
+   "b": 3,
+   "a": 21,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=abscissa",
+   "tableau_index": 2119,
+   "m": 40,
+   "s": 10,
+   "b": 3,
+   "a": 21,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=abscissa",
+   "tableau_index": 2119,
+   "m": 46,
+   "s": 22,
+   "b": 3,
+   "a": 21,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=abscissa",
+   "tableau_index": 2119,
+   "m": 47,
+   "s": 24,
+   "b": 3,
+   "a": 21,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 24,
+   "s": 2,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 25,
+   "s": 4,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 25,
+   "s": 5,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 26,
+   "s": 7,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 26,
+   "s": 8,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 27,
+   "s": 10,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 27,
+   "s": 11,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 28,
+   "s": 13,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 28,
+   "s": 14,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 29,
+   "s": 16,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 29,
+   "s": 17,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 30,
+   "s": 19,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 30,
+   "s": 20,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 31,
+   "s": 22,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 31,
+   "s": 23,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 32,
+   "s": 25,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 32,
+   "s": 26,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 33,
+   "s": 28,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 33,
+   "s": 29,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 34,
+   "s": 31,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 34,
+   "s": 32,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 35,
+   "s": 0,
+   "b": 3,
+   "a": 22,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 35,
+   "s": 34,
+   "b": 3,
+   "a": 19,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 36,
+   "s": 1,
+   "b": 3,
+   "a": 22,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 36,
+   "s": 2,
+   "b": 3,
+   "a": 22,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 37,
+   "s": 3,
+   "b": 3,
+   "a": 22,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 37,
+   "s": 4,
+   "b": 3,
+   "a": 22,
+   "score": 11
+  },
+  {
+   "tableau": "beaufort pt=weltzeituhr ct=scheidt",
+   "tableau_index": 2149,
+   "m": 38,
+   "s": 5,
+   "b": 3,
+   "a": 22,
+   "score": 11
+  }
+ ],
+ "seconds": 149.35240197181702
+}

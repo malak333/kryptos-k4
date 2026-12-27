@@ -1,0 +1,344 @@
+{
+ "plants": [
+  {
+   "cfg": [
+    "BERLINAC",
+    "IQLUSONA",
+    "vig",
+    "key=pt"
+   ],
+   "L": 62,
+   "o": 38,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv vigenere pt=berlin ct=iqlusion key=pt"
+  },
+  {
+   "cfg": [
+    "BERLINWA",
+    "MENGLHRU",
+    "var",
+    "key=ct"
+   ],
+   "L": 94,
+   "o": 75,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv variant-beaufort pt=berlinwall ct=mengenlehreuhr key=ct"
+  },
+  {
+   "cfg": [
+    "LODESTNA",
+    "ENIGMABC",
+    "var",
+    "key=pt"
+   ],
+   "L": 62,
+   "o": 41,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv variant-beaufort pt=lodestone ct=enigma key=pt"
+  },
+  {
+   "cfg": [
+    "ENIGMABC",
+    "ABSCIDEF",
+    "vig",
+    "key=pt"
+   ],
+   "L": 49,
+   "o": 19,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv vigenere pt=enigma ct=abscissa key=pt"
+  },
+  {
+   "cfg": [
+    "ABSCIDEF",
+    "HOWARDCT",
+    "beau",
+    "key=ct"
+   ],
+   "L": 62,
+   "o": 32,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv beaufort pt=abscissa ct=howardcarter key=ct"
+  },
+  {
+   "cfg": [
+    "ALEXNDRP",
+    "LAYERTWO",
+    "vig",
+    "key=ct"
+   ],
+   "L": 94,
+   "o": 67,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv vigenere pt=alexanderplatz ct=layertwo key=ct"
+  },
+  {
+   "cfg": [
+    "CAIROBDE",
+    "INVSBLEA",
+    "vig",
+    "key=ct"
+   ],
+   "L": 49,
+   "o": 19,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv vigenere pt=cairo ct=invisible key=ct"
+  },
+  {
+   "cfg": [
+    "EGYPTABC",
+    "URANIBCD",
+    "var",
+    "key=pt"
+   ],
+   "L": 62,
+   "o": 38,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv variant-beaufort pt=egypt ct=urania key=pt"
+  },
+  {
+   "cfg": [
+    "CARTEBDF",
+    "TUANKHMB",
+    "var",
+    "key=pt"
+   ],
+   "L": 49,
+   "o": 27,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv variant-beaufort pt=carter ct=tutankhamun key=pt"
+  },
+  {
+   "cfg": [
+    "ABCDEFGH",
+    "LANGEYBC",
+    "beau",
+    "key=pt"
+   ],
+   "L": 94,
+   "o": 64,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-ii beaufort pt=standard ct=langley key=pt"
+  },
+  {
+   "cfg": [
+    "INVSBLEA",
+    "URANIBCD",
+    "var",
+    "key=ct"
+   ],
+   "L": 62,
+   "o": 35,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv variant-beaufort pt=invisible ct=urania key=ct"
+  },
+  {
+   "cfg": [
+    "LAYERTWO",
+    "ALEXNDRP",
+    "var",
+    "key=ct"
+   ],
+   "L": 49,
+   "o": 38,
+   "mine_at_o": 24,
+   "scorer_at_o": 24,
+   "scorer_cfg_label": "quagmire-iv variant-beaufort pt=layertwo ct=alexanderplatz key=ct"
+  }
+ ],
+ "primary": {
+  "configs": 7380,
+  "hist": [
+   3146,
+   2682,
+   1127,
+   320,
+   83,
+   20,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 6,
+  "n_best": 2,
+  "best_rows": [
+   {
+    "text": "I2-rev",
+    "cfg": [
+     "ABCDEFGH",
+     "KRYPTOSA",
+     "beau",
+     "key=pt"
+    ],
+    "offset": 10,
+    "matches": 6
+   },
+   {
+    "text": "I3-fwd",
+    "cfg": [
+     "KRYPTOSA",
+     "ABCDEFGH",
+     "vig",
+     "key=ct"
+    ],
+    "offset": 68,
+    "matches": 6
+   }
+  ],
+  "fwe": 1.7654484064344598
+ },
+ "secondary": {
+  "configs": 3322230,
+  "hist": [
+   1340688,
+   1235327,
+   549545,
+   158078,
+   32702,
+   5198,
+   625,
+   59,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 8,
+  "n_best": 8,
+  "best_rows": [
+   {
+    "text": "I1-rev",
+    "cfg": [
+     "INVSBLEA",
+     "EASTNORH",
+     "beau",
+     "key=ct"
+    ],
+    "offset": 4,
+    "matches": 8
+   },
+   {
+    "text": "I1-rev",
+    "cfg": [
+     "SCHEIDTA",
+     "LANGEYBC",
+     "beau",
+     "key=pt"
+    ],
+    "offset": 36,
+    "matches": 8
+   },
+   {
+    "text": "I2-rev",
+    "cfg": [
+     "MAGNETIC",
+     "CAIROBDE",
+     "var",
+     "key=ct"
+    ],
+    "offset": 40,
+    "matches": 8
+   },
+   {
+    "text": "I3-fwd",
+    "cfg": [
+     "MENGLHRU",
+     "WELTZIUH",
+     "vig",
+     "key=pt"
+    ],
+    "offset": 48,
+    "matches": 8
+   },
+   {
+    "text": "I3-fwd",
+    "cfg": [
+     "MENGLHRU",
+     "CARTEBDF",
+     "var",
+     "key=pt"
+    ],
+    "offset": 76,
+    "matches": 8
+   },
+   {
+    "text": "I3-rev",
+    "cfg": [
+     "INVSBLEA",
+     "ABSCIDEF",
+     "beau",
+     "key=ct"
+    ],
+    "offset": 62,
+    "matches": 8
+   },
+   {
+    "text": "I3-rev",
+    "cfg": [
+     "EGYPTABC",
+     "MEORYABC",
+     "var",
+     "key=pt"
+    ],
+    "offset": 67,
+    "matches": 8
+   },
+   {
+    "text": "I3-rev",
+    "cfg": [
+     "HOWARDCT",
+     "PALIMSET",
+     "vig",
+     "key=pt"
+    ],
+    "offset": 1,
+    "matches": 8
+   }
+  ],
+  "fwe": 6.719357559915195
+ },
+ "agree": {
+  "primary": true,
+  "secondary": true
+ }
+}

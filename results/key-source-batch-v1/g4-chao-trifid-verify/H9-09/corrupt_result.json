@@ -1,0 +1,487 @@
+{
+ "n": 60,
+ "n_still_sat": 3,
+ "all_sat_verified": true,
+ "trials": [
+  {
+   "p": 8,
+   "pos": 66,
+   "from": "L",
+   "to": "A",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 10,
+   "pos": 26,
+   "from": "O",
+   "to": "P",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 3,
+   "pos": 70,
+   "from": "L",
+   "to": "C",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 10,
+   "pos": 33,
+   "from": "T",
+   "to": "W",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 2,
+   "pos": 33,
+   "from": "T",
+   "to": "K",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 8,
+   "pos": 33,
+   "from": "T",
+   "to": "X",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 24,
+   "from": "T",
+   "to": "Y",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 7,
+   "pos": 26,
+   "from": "O",
+   "to": "K",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 70,
+   "from": "L",
+   "to": "I",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 6,
+   "pos": 24,
+   "from": "T",
+   "to": "H",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 30,
+   "from": "E",
+   "to": "C",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 7,
+   "pos": 64,
+   "from": "E",
+   "to": "A",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 3,
+   "pos": 33,
+   "from": "T",
+   "to": "J",
+   "sat_at_planted_p": true,
+   "verified": true
+  },
+  {
+   "p": 3,
+   "pos": 27,
+   "from": "R",
+   "to": "H",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 28,
+   "from": "T",
+   "to": "Z",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 24,
+   "from": "T",
+   "to": "N",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 2,
+   "pos": 64,
+   "from": "E",
+   "to": "B",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 3,
+   "pos": 33,
+   "from": "T",
+   "to": "Q",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 9,
+   "pos": 27,
+   "from": "R",
+   "to": "L",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 9,
+   "pos": 67,
+   "from": "I",
+   "to": "G",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 2,
+   "pos": 23,
+   "from": "S",
+   "to": "P",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 6,
+   "pos": 66,
+   "from": "L",
+   "to": "U",
+   "sat_at_planted_p": true,
+   "verified": true
+  },
+  {
+   "p": 2,
+   "pos": 66,
+   "from": "L",
+   "to": "I",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 64,
+   "from": "E",
+   "to": "C",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 12,
+   "pos": 30,
+   "from": "E",
+   "to": "O",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 24,
+   "from": "T",
+   "to": "E",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 66,
+   "from": "L",
+   "to": "F",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 7,
+   "pos": 22,
+   "from": "A",
+   "to": "T",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 9,
+   "pos": 32,
+   "from": "S",
+   "to": "D",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 73,
+   "from": "K",
+   "to": "G",
+   "sat_at_planted_p": true,
+   "verified": true
+  },
+  {
+   "p": 4,
+   "pos": 65,
+   "from": "R",
+   "to": "A",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 3,
+   "pos": 28,
+   "from": "T",
+   "to": "I",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 68,
+   "from": "N",
+   "to": "F",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 65,
+   "from": "R",
+   "to": "T",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 22,
+   "from": "A",
+   "to": "C",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 30,
+   "from": "E",
+   "to": "M",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 12,
+   "pos": 29,
+   "from": "H",
+   "to": "C",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 7,
+   "pos": 63,
+   "from": "B",
+   "to": "G",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 12,
+   "pos": 68,
+   "from": "N",
+   "to": "R",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 6,
+   "pos": 70,
+   "from": "L",
+   "to": "R",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 11,
+   "pos": 70,
+   "from": "L",
+   "to": "T",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 2,
+   "pos": 65,
+   "from": "R",
+   "to": "J",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 12,
+   "pos": 30,
+   "from": "E",
+   "to": "U",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 6,
+   "pos": 31,
+   "from": "A",
+   "to": "R",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 10,
+   "pos": 66,
+   "from": "L",
+   "to": "I",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 30,
+   "from": "E",
+   "to": "T",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 70,
+   "from": "L",
+   "to": "A",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 8,
+   "pos": 33,
+   "from": "T",
+   "to": "A",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 71,
+   "from": "O",
+   "to": "J",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 28,
+   "from": "T",
+   "to": "G",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 6,
+   "pos": 66,
+   "from": "L",
+   "to": "B",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 32,
+   "from": "S",
+   "to": "R",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 9,
+   "pos": 32,
+   "from": "S",
+   "to": "M",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 6,
+   "pos": 65,
+   "from": "R",
+   "to": "A",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 7,
+   "pos": 29,
+   "from": "H",
+   "to": "E",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 7,
+   "pos": 73,
+   "from": "K",
+   "to": "Q",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 12,
+   "pos": 66,
+   "from": "L",
+   "to": "B",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 10,
+   "pos": 71,
+   "from": "O",
+   "to": "V",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 5,
+   "pos": 30,
+   "from": "E",
+   "to": "F",
+   "sat_at_planted_p": false,
+   "verified": null
+  },
+  {
+   "p": 4,
+   "pos": 67,
+   "from": "I",
+   "to": "T",
+   "sat_at_planted_p": false,
+   "verified": null
+  }
+ ]
+}

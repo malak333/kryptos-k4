@@ -1,0 +1,53 @@
+{
+ "plant": "kryptos/kryptos vigenere PALIMPSEST line-restart",
+ "full_survivors": [
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "word": "PALIMPSEST",
+   "score": 24,
+   "c": 24
+  },
+  {
+   "variant": "c",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "period": 10,
+   "score": 24,
+   "c": 14,
+   "key": {
+    "7": 11,
+    "8": 6,
+    "9": 4,
+    "0": 3,
+    "1": 7,
+    "2": 17,
+    "3": 15,
+    "4": 18,
+    "5": 3,
+    "6": 6
+   }
+  },
+  {
+   "variant": "c",
+   "tableau": "variant-beaufort pt=kryptos ct=kryptos",
+   "period": 10,
+   "score": 24,
+   "c": 14,
+   "key": {
+    "7": 15,
+    "8": 20,
+    "9": 22,
+    "0": 23,
+    "1": 19,
+    "2": 9,
+    "3": 11,
+    "4": 8,
+    "5": 23,
+    "6": 20
+   }
+  }
+ ],
+ "sole_in_b": true,
+ "k1_line1_ct": "EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ",
+ "k1_line1_decrypt": "BETWEENSUBTLESHADINGANDTHEABSENC"
+}

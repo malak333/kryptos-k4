@@ -330,6 +330,28 @@ pub fn findings() -> Vec<Finding> {
             next_test: "See docs/conclusions.md: test only specific, preregistered key sources, or rerun when more plaintext is released.",
             promoted_candidate: false,
         },
+        Finding {
+            id: "F23",
+            title: "A preregistered batch of 21 specific key sources and low-parameter families reproduces the anchors nowhere",
+            related_hypothesis: "H1",
+            source_inputs: &[
+                "experiments/key-source-batch/preregistration.md",
+                "experiments/key-source-batch/hypotheses-v1.json",
+                "results/key-source-batch-v1",
+            ],
+            transformation_steps: &[
+                "preregister 22 hypotheses (H9-01 to H9-22) drafted from five angles and vetted against F15-F22, committed before scoring",
+                "pin each downloaded corpus by SHA-256 in an addendum before scoring it",
+                "for each hypothesis, recover planted true keys at 24/24, then score K4 over exactly the registered parameters",
+                "have an independent verifier re-implement each core check, plant keys with its own encryption code, and compare coverage with the registration",
+                "report best partial scores as family-wise expected counts, configs x P(Bin(c, 1/26) >= best), or against the registered shuffle null",
+            ],
+            output_summary: "No configuration reproduces all 24 anchors. Eliminated: constants pi, e, sqrt2, phi and integer sequences as numeric running keys; progressive periodic keys with any primer up to length 20 (exact); stepped Alberti-disk keys on all 4,107 registered tableaux (3.1 billion configurations); affine-polynomial progressive keys; Hill n = 2 and 3 (linear and affine) and n = 4 linear as a single layer; Chaocipher with registered keyword wheels; trifid with any cube at periods 2-97 (exact); Playfair, bifid and other single-alphabet 25-letter squares (proof: K4 uses all 26 letters); W-delimited key schedules in every decidable cell; Morse-plate, CIA-inscription and summed-keyword keys; line-restart keys; keyed columnar at widths 9-16; sculpture-phrase Quagmire alphabets; the carved-panel layout and K3-style rotations of ? + K4; 27 routes combined with the 8 v1 running-key corpora; a running key from any German prose (0 of 8,103 tableaux compatible); and word-initial keys from K1-K3 and Carter. H9-19 (the German 1989 travel-regulation text) is not scored because its registered source needs a login.",
+            baseline_comparison: "All 21 controls recovered planted keys at 24/24, and all 21 verifier verdicts are confirmed with no bug found. Every best partial score is at chance: for example 8/24 over 2.4 million constant streams (4.85 expected at that score) 11/24 over 3.1 billion Alberti configurations (1.34 expected), and 11/24 over 553 million route and running-key configurations (0.24 expected). Expected false full matches for the whole batch are below 1e-4, dominated by Hill n = 4.",
+            interpretation: "These specific sources and families are not the K4 key or cipher as single layers. The result narrows the space but does not change the conclusion: what remains open has too many free values for 24 anchors, unless a specific source is proposed. Caveats: two- and four-square with two different squares, and Hill combined with a transposition, are not covered.",
+            next_test: "Score H9-19 only if its registered facsimile becomes reachable; otherwise wait for more plaintext or a new preregistered source.",
+            promoted_candidate: false,
+        },
     ]
 }
 

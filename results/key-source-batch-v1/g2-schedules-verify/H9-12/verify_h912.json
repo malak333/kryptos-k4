@@ -1,0 +1,208 @@
+{
+ "k4_configs": 21216,
+ "k4_hist": [
+  8211,
+  7967,
+  3732,
+  1045,
+  222,
+  37,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "k4_best": 6,
+ "k4_best_cfgs": [
+  [
+   "kryptos",
+   "('PALIMPSEST', 'ABSCISSA')",
+   "(2, 6)",
+   "-1",
+   "(1, -1)"
+  ],
+  [
+   "kryptos",
+   "('KRYPTOS', 'PALIMPSEST', 'ABSCISSA')",
+   "(6, 8, 2)",
+   "1",
+   "(1, 1, -1)"
+  ]
+ ],
+ "fw_expected": 5.075305337522154,
+ "single_word": {
+  "configs": 200,
+  "hist": [
+   90,
+   74,
+   30,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "full": 0
+ },
+ "plants": [
+  {
+   "plant": {
+    "alphabet": "kryptos",
+    "words": [
+     "PALIMPSEST",
+     "ABSCISSA"
+    ],
+    "phases": [
+     3,
+     6
+    ],
+    "s0": 1,
+    "signs": [
+     1,
+     -1
+    ]
+   },
+   "scorer_found": true,
+   "scorer_n_full": 1,
+   "verifier_n_full": 1,
+   "scorer_dups_decrypt_plant": true,
+   "hist_equal": true
+  },
+  {
+   "plant": {
+    "alphabet": "standard",
+    "words": [
+     "KRYPTOS",
+     "PALIMPSEST",
+     "ABSCISSA"
+    ],
+    "phases": [
+     6,
+     3,
+     7
+    ],
+    "s0": 1,
+    "signs": [
+     -1,
+     1,
+     -1
+    ]
+   },
+   "scorer_found": true,
+   "scorer_n_full": 1,
+   "verifier_n_full": 1,
+   "scorer_dups_decrypt_plant": true,
+   "hist_equal": true
+  },
+  {
+   "plant": {
+    "alphabet": "standard",
+    "words": [
+     "KRYPTOS",
+     "PALIMPSEST",
+     "ABSCISSA"
+    ],
+    "phases": [
+     6,
+     0,
+     7
+    ],
+    "s0": 1,
+    "signs": [
+     1,
+     1,
+     -1
+    ]
+   },
+   "scorer_found": true,
+   "scorer_n_full": 1,
+   "verifier_n_full": 1,
+   "scorer_dups_decrypt_plant": true,
+   "hist_equal": true
+  },
+  {
+   "plant": {
+    "alphabet": "kryptos",
+    "words": [
+     "KRYPTOS",
+     "PALIMPSEST",
+     "ABSCISSA"
+    ],
+    "phases": [
+     5,
+     6,
+     0
+    ],
+    "s0": 1,
+    "signs": [
+     -1,
+     1,
+     -1
+    ]
+   },
+   "scorer_found": true,
+   "scorer_n_full": 1,
+   "verifier_n_full": 1,
+   "scorer_dups_decrypt_plant": true,
+   "hist_equal": true
+  },
+  {
+   "plant": {
+    "alphabet": "kryptos",
+    "words": [
+     "KRYPTOS",
+     "PALIMPSEST",
+     "ABSCISSA"
+    ],
+    "phases": [
+     0,
+     7,
+     3
+    ],
+    "s0": -1,
+    "signs": [
+     1,
+     1,
+     -1
+    ]
+   },
+   "scorer_found": true,
+   "scorer_n_full": 1,
+   "verifier_n_full": 1,
+   "scorer_dups_decrypt_plant": true,
+   "hist_equal": true
+  }
+ ]
+}

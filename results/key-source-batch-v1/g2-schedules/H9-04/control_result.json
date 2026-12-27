@@ -1,0 +1,171 @@
+{
+ "plants": [
+  {
+   "plant": {
+    "tableau": "vigenere pt=berlinwall ct=scheidt",
+    "m": 15,
+    "s": 4,
+    "b": 16,
+    "a": 23
+   },
+   "recovered_at_24": true,
+   "n_full_score": 2,
+   "all_full_verified_by_reencryption": true,
+   "full_score_configs": [
+    {
+     "tableau": "vigenere pt=berlinwall ct=scheidt",
+     "tableau_index": 3924,
+     "m": 15,
+     "s": 4,
+     "b": 16,
+     "a": 23
+    },
+    {
+     "tableau": "variant-beaufort pt=berlinwall ct=scheidt",
+     "tableau_index": 3926,
+     "m": 15,
+     "s": 4,
+     "b": 10,
+     "a": 3
+    }
+   ],
+   "configs": 3136721250
+  },
+  {
+   "plant": {
+    "tableau": "vigenere pt=standard ct=lucid",
+    "m": 47,
+    "s": 30,
+    "b": 9,
+    "a": 18
+   },
+   "recovered_at_24": true,
+   "n_full_score": 12,
+   "all_full_verified_by_reencryption": true,
+   "full_score_configs": [
+    {
+     "tableau": "vigenere pt=standard ct=lucid",
+     "tableau_index": 24,
+     "m": 43,
+     "s": 22,
+     "b": 9,
+     "a": 18
+    },
+    {
+     "tableau": "vigenere pt=standard ct=lucid",
+     "tableau_index": 24,
+     "m": 44,
+     "s": 24,
+     "b": 9,
+     "a": 18
+    },
+    {
+     "tableau": "vigenere pt=standard ct=lucid",
+     "tableau_index": 24,
+     "m": 45,
+     "s": 26,
+     "b": 9,
+     "a": 18
+    },
+    {
+     "tableau": "vigenere pt=standard ct=lucid",
+     "tableau_index": 24,
+     "m": 46,
+     "s": 28,
+     "b": 9,
+     "a": 18
+    },
+    {
+     "tableau": "vigenere pt=standard ct=lucid",
+     "tableau_index": 24,
+     "m": 47,
+     "s": 30,
+     "b": 9,
+     "a": 18
+    },
+    {
+     "tableau": "vigenere pt=standard ct=lucid",
+     "tableau_index": 24,
+     "m": 48,
+     "s": 32,
+     "b": 9,
+     "a": 18
+    },
+    {
+     "tableau": "variant-beaufort pt=standard ct=lucid",
+     "tableau_index": 26,
+     "m": 43,
+     "s": 22,
+     "b": 17,
+     "a": 8
+    },
+    {
+     "tableau": "variant-beaufort pt=standard ct=lucid",
+     "tableau_index": 26,
+     "m": 44,
+     "s": 24,
+     "b": 17,
+     "a": 8
+    },
+    {
+     "tableau": "variant-beaufort pt=standard ct=lucid",
+     "tableau_index": 26,
+     "m": 45,
+     "s": 26,
+     "b": 17,
+     "a": 8
+    },
+    {
+     "tableau": "variant-beaufort pt=standard ct=lucid",
+     "tableau_index": 26,
+     "m": 46,
+     "s": 28,
+     "b": 17,
+     "a": 8
+    },
+    {
+     "tableau": "variant-beaufort pt=standard ct=lucid",
+     "tableau_index": 26,
+     "m": 47,
+     "s": 30,
+     "b": 17,
+     "a": 8
+    },
+    {
+     "tableau": "variant-beaufort pt=standard ct=lucid",
+     "tableau_index": 26,
+     "m": 48,
+     "s": 32,
+     "b": 17,
+     "a": 8
+    }
+   ],
+   "configs": 3136721250
+  }
+ ],
+ "shuffle_null": {
+  "tableaux": [
+   "vigenere pt=standard ct=standard",
+   "beaufort pt=standard ct=standard",
+   "variant-beaufort pt=standard ct=standard",
+   "vigenere pt=standard ct=kryptos",
+   "beaufort pt=standard ct=kryptos",
+   "variant-beaufort pt=standard ct=kryptos",
+   "vigenere pt=kryptos ct=standard",
+   "beaufort pt=kryptos ct=standard",
+   "variant-beaufort pt=kryptos ct=standard",
+   "vigenere pt=kryptos ct=kryptos",
+   "beaufort pt=kryptos ct=kryptos",
+   "variant-beaufort pt=kryptos ct=kryptos"
+  ],
+  "shuffles": 100,
+  "configs_per_shuffle": 9165000,
+  "total_24_survivors": 0,
+  "best_score_per_shuffle_hist": {
+   "6": 7,
+   "7": 56,
+   "8": 29,
+   "9": 8
+  }
+ }
+}

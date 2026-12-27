@@ -1,0 +1,251 @@
+{
+ "variants": {
+  "a": {
+   "configs": 6,
+   "best": 7,
+   "best_rows": [
+    [
+     "a",
+     "beaufort pt=standard ct=standard",
+     null,
+     7,
+     21
+    ]
+   ],
+   "fw_expected": 0.04646739349230923,
+   "full_expected": 1.1580063556465404e-29,
+   "n_full": 0
+  },
+  "b": {
+   "configs": 18,
+   "best": 5,
+   "best_rows": [
+    [
+     "b",
+     "variant-beaufort pt=kryptos ct=kryptos",
+     "KRYPTOS",
+     5,
+     24
+    ]
+   ],
+   "fw_expected": 0.034869403824838156,
+   "full_expected": 1.9765697922960974e-33,
+   "n_full": 0
+  },
+  "c": {
+   "configs": 72,
+   "best": 13,
+   "best_rows": [
+    [
+     "c",
+     "vigenere pt=standard ct=standard",
+     12,
+     13,
+     12
+    ],
+    [
+     "c",
+     "beaufort pt=standard ct=standard",
+     11,
+     13,
+     13
+    ],
+    [
+     "c",
+     "beaufort pt=standard ct=standard",
+     12,
+     13,
+     12
+    ],
+    [
+     "c",
+     "variant-beaufort pt=standard ct=standard",
+     12,
+     13,
+     12
+    ]
+   ],
+   "fw_expected": 2.8799999999956567,
+   "full_expected": 6.5388957589909e-17,
+   "n_full": 0
+  }
+ },
+ "scorer_rows_identical": true,
+ "plants": [
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=standard ct=standard",
+   "word": "PALIMPSEST",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=standard ct=standard",
+   "word": "ABSCISSA",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=standard ct=standard",
+   "word": "KRYPTOS",
+   "scorer_found": true
+  },
+  {
+   "variant": "c",
+   "tableau": "vigenere pt=standard ct=standard",
+   "period": 5,
+   "scorer_found": true
+  },
+  {
+   "variant": "a",
+   "tableau": "vigenere pt=standard ct=standard",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "beaufort pt=standard ct=standard",
+   "word": "PALIMPSEST",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "beaufort pt=standard ct=standard",
+   "word": "ABSCISSA",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "beaufort pt=standard ct=standard",
+   "word": "KRYPTOS",
+   "scorer_found": true
+  },
+  {
+   "variant": "c",
+   "tableau": "beaufort pt=standard ct=standard",
+   "period": 8,
+   "scorer_found": true
+  },
+  {
+   "variant": "a",
+   "tableau": "beaufort pt=standard ct=standard",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "variant-beaufort pt=standard ct=standard",
+   "word": "PALIMPSEST",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "variant-beaufort pt=standard ct=standard",
+   "word": "ABSCISSA",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "variant-beaufort pt=standard ct=standard",
+   "word": "KRYPTOS",
+   "scorer_found": true
+  },
+  {
+   "variant": "c",
+   "tableau": "variant-beaufort pt=standard ct=standard",
+   "period": 6,
+   "scorer_found": true
+  },
+  {
+   "variant": "a",
+   "tableau": "variant-beaufort pt=standard ct=standard",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "word": "PALIMPSEST",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "word": "ABSCISSA",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "word": "KRYPTOS",
+   "scorer_found": true
+  },
+  {
+   "variant": "c",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "period": 1,
+   "scorer_found": true
+  },
+  {
+   "variant": "a",
+   "tableau": "vigenere pt=kryptos ct=kryptos",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "beaufort pt=kryptos ct=kryptos",
+   "word": "PALIMPSEST",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "beaufort pt=kryptos ct=kryptos",
+   "word": "ABSCISSA",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "beaufort pt=kryptos ct=kryptos",
+   "word": "KRYPTOS",
+   "scorer_found": true
+  },
+  {
+   "variant": "c",
+   "tableau": "beaufort pt=kryptos ct=kryptos",
+   "period": 2,
+   "scorer_found": true
+  },
+  {
+   "variant": "a",
+   "tableau": "beaufort pt=kryptos ct=kryptos",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "variant-beaufort pt=kryptos ct=kryptos",
+   "word": "PALIMPSEST",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "variant-beaufort pt=kryptos ct=kryptos",
+   "word": "ABSCISSA",
+   "scorer_found": true
+  },
+  {
+   "variant": "b",
+   "tableau": "variant-beaufort pt=kryptos ct=kryptos",
+   "word": "KRYPTOS",
+   "scorer_found": true
+  },
+  {
+   "variant": "c",
+   "tableau": "variant-beaufort pt=kryptos ct=kryptos",
+   "period": 11,
+   "scorer_found": true
+  },
+  {
+   "variant": "a",
+   "tableau": "variant-beaufort pt=kryptos ct=kryptos",
+   "scorer_found": true
+  }
+ ],
+ "k1_line1": "BETWEENSUBTLESHADINGANDTHEABSENC"
+}

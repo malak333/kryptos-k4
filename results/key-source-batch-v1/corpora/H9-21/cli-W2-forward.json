@@ -1,0 +1,89 @@
+{
+ "corpus_letters": 62678,
+ "offsets": 62605,
+ "configurations": 1126890,
+ "anchor_letters": 24,
+ "match_histogram": [
+  481272,
+  414760,
+  173227,
+  46963,
+  9208,
+  1285,
+  159,
+  16,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "expected_at_best": 27.20836193267578,
+ "best_matches": 7,
+ "full_matches": 0,
+ "top_hits": [
+  {
+   "offset": 8306,
+   "tableau": "quagmire-ii beaufort pt=standard ct=kryptos key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 10280,
+   "tableau": "quagmire-i vigenere pt=kryptos ct=standard key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 18702,
+   "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+   "matches": 7
+  },
+  {
+   "offset": 30231,
+   "tableau": "quagmire-ii vigenere pt=standard ct=kryptos key=ct",
+   "matches": 7
+  },
+  {
+   "offset": 30522,
+   "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=ct",
+   "matches": 7
+  },
+  {
+   "offset": 34978,
+   "tableau": "standard beaufort pt=standard ct=standard key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 42618,
+   "tableau": "quagmire-ii variant-beaufort pt=standard ct=kryptos key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 44010,
+   "tableau": "quagmire-ii beaufort pt=standard ct=kryptos key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 50107,
+   "tableau": "standard variant-beaufort pt=standard ct=standard key=pt",
+   "matches": 7
+  },
+  {
+   "offset": 50335,
+   "tableau": "quagmire-ii vigenere pt=standard ct=kryptos key=pt",
+   "matches": 7
+  }
+ ],
+ "promoted_candidate": false
+}

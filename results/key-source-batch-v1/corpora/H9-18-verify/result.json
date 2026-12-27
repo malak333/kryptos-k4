@@ -1,0 +1,1041 @@
+{
+ "perm_count": 27,
+ "carved_distinct": 20,
+ "double_rot_dups_removed": [
+  "double-rotate-ccw 8,24",
+  "double-rotate-ccw 8,24 inverse"
+ ],
+ "perm_labels": [
+  "global-reversal",
+  "carved-a",
+  "carved-a inverse",
+  "carved-a reversed",
+  "carved-a inverse reversed",
+  "carved-b",
+  "carved-b inverse",
+  "carved-b reversed",
+  "carved-b inverse reversed",
+  "carved-c inverse",
+  "carved-c inverse reversed",
+  "carved-d inverse",
+  "carved-d inverse reversed",
+  "carved-e",
+  "carved-e inverse",
+  "carved-e reversed",
+  "carved-e inverse reversed",
+  "carved-f",
+  "carved-f reversed",
+  "carved-g inverse",
+  "carved-g inverse reversed",
+  "double-rotate-cw 24,8",
+  "double-rotate-cw 24,8 inverse",
+  "double-rotate-cw 8,24",
+  "double-rotate-cw 8,24 inverse",
+  "double-rotate-ccw 24,8",
+  "double-rotate-ccw 24,8 inverse"
+ ],
+ "registered_offsets": 568832,
+ "controls": [
+  {
+   "perm": "carved-e",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+   "corpus": "k1k3-plain",
+   "offset": 127,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-e",
+     "order": "A",
+     "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+     "corpus": "k1k3-plain",
+     "offset": 127,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-e",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+   "corpus": "k1k3-plain",
+   "offset": 282,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-e",
+     "order": "B",
+     "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+     "corpus": "k1k3-plain",
+     "offset": 282,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-c inverse",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "k1k3-cipher",
+   "offset": 671,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-c inverse",
+     "order": "A",
+     "cfg": "vigenere pt=kryptos ct=standard key=ct",
+     "corpus": "k1k3-cipher",
+     "offset": 671,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-f",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=kryptos key=pt",
+   "corpus": "tableau",
+   "offset": 426,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-f",
+     "order": "B",
+     "cfg": "vigenere pt=standard ct=kryptos key=pt",
+     "corpus": "tableau",
+     "offset": 426,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-b",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "k1k3-plain-reversed",
+   "offset": 88,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-b",
+     "order": "B",
+     "cfg": "vigenere pt=kryptos ct=standard key=ct",
+     "corpus": "k1k3-plain-reversed",
+     "offset": 88,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-b inverse reversed",
+   "order": "B",
+   "cfg": "variant-beaufort pt=standard ct=standard key=pt",
+   "corpus": "k1k3-plain",
+   "offset": 127,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-b inverse reversed",
+     "order": "B",
+     "cfg": "variant-beaufort pt=standard ct=standard key=pt",
+     "corpus": "k1k3-plain",
+     "offset": 127,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-b",
+   "order": "A",
+   "cfg": "vigenere pt=standard ct=kryptos key=ct",
+   "corpus": "k1k3-cipher-reversed",
+   "offset": 671,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-b",
+     "order": "A",
+     "cfg": "vigenere pt=standard ct=kryptos key=ct",
+     "corpus": "k1k3-cipher-reversed",
+     "offset": 671,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-c inverse",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=standard key=pt",
+   "corpus": "k1k3-plain-reversed",
+   "offset": 371,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-c inverse",
+     "order": "A",
+     "cfg": "beaufort pt=kryptos ct=standard key=pt",
+     "corpus": "k1k3-plain-reversed",
+     "offset": 371,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-b inverse",
+   "order": "A",
+   "cfg": "variant-beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "k1k3-cipher",
+   "offset": 194,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-b inverse",
+     "order": "A",
+     "cfg": "variant-beaufort pt=standard ct=kryptos key=pt",
+     "corpus": "k1k3-cipher",
+     "offset": 194,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "double-rotate-ccw 24,8",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=standard key=pt",
+   "corpus": "tableau",
+   "offset": 735,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "double-rotate-ccw 24,8",
+     "order": "A",
+     "cfg": "vigenere pt=kryptos ct=standard key=pt",
+     "corpus": "tableau",
+     "offset": 735,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-a inverse",
+   "order": "A",
+   "cfg": "beaufort pt=standard ct=kryptos key=ct",
+   "corpus": "tableau",
+   "offset": 774,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-a inverse",
+     "order": "A",
+     "cfg": "beaufort pt=standard ct=kryptos key=ct",
+     "corpus": "tableau",
+     "offset": 774,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-c inverse",
+   "order": "A",
+   "cfg": "variant-beaufort pt=standard ct=standard key=pt",
+   "corpus": "tableau",
+   "offset": 253,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-c inverse",
+     "order": "A",
+     "cfg": "variant-beaufort pt=standard ct=standard key=pt",
+     "corpus": "tableau",
+     "offset": 253,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "global-reversal",
+   "order": "B",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 231229,
+   "recovered_24": true,
+   "n_full_hits": 2,
+   "full_hits": [
+    {
+     "perm": "global-reversal",
+     "order": "A",
+     "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+     "corpus": "carter-v1-reversed",
+     "offset": 51066,
+     "score": 24
+    },
+    {
+     "perm": "global-reversal",
+     "order": "B",
+     "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+     "corpus": "carter-v1",
+     "offset": 231229,
+     "score": 24
+    }
+   ],
+   "best": 24
+  },
+  {
+   "perm": "carved-a inverse",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 147037,
+   "recovered_24": true,
+   "n_full_hits": 1,
+   "full_hits": [
+    {
+     "perm": "carved-a inverse",
+     "order": "B",
+     "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+     "corpus": "carter-v1-reversed",
+     "offset": 147037,
+     "score": 24
+    }
+   ],
+   "best": 24
+  }
+ ],
+ "total_configs": 552904704,
+ "histogram": [
+  215603832,
+  207052885,
+  95343659,
+  27976877,
+  5865252,
+  932598,
+  116889,
+  11674,
+  979,
+  53,
+  4,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "best": 11,
+ "p_tail_best": 4.268147798193553e-10,
+ "familywise_expected": 0.23598789949884583,
+ "full_matches": 0,
+ "expected_hist": [
+  215699998.29628098,
+  207071998.3644297,
+  95253119.24763767,
+  27940914.979307048,
+  5867592.145654481,
+  938814.7433047171,
+  118916.53415193083,
+  12231.414941341458,
+  1039.6702700140238,
+  73.93210808988613,
+  4.4359264853931695,
+  0.22582898471092497,
+  0.009785922670806748,
+  0.00036132637553747994,
+  1.1355971802606513e-05,
+  3.028259147361737e-07,
+  6.813583081563909e-09,
+  1.2825568153532062e-10,
+  1.9950883794383208e-12,
+  2.5201116371852474e-14,
+  2.5201116371852476e-16,
+  1.9200850569030457e-18,
+  1.0473191219471158e-20,
+  3.642849119816055e-23,
+  6.071415199693426e-26
+ ],
+ "hits_ge9": [
+  {
+   "perm": "global-reversal",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 41255,
+   "score": 9
+  },
+  {
+   "perm": "global-reversal",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 79042,
+   "score": 9
+  },
+  {
+   "perm": "global-reversal",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 66222,
+   "score": 11
+  },
+  {
+   "perm": "global-reversal",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1",
+   "offset": 241040,
+   "score": 9
+  },
+  {
+   "perm": "global-reversal",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 203253,
+   "score": 9
+  },
+  {
+   "perm": "global-reversal",
+   "order": "B",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 216073,
+   "score": 11
+  },
+  {
+   "perm": "carved-a",
+   "order": "A",
+   "cfg": "variant-beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 244667,
+   "score": 9
+  },
+  {
+   "perm": "carved-a reversed",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 127063,
+   "score": 9
+  },
+  {
+   "perm": "carved-b",
+   "order": "A",
+   "cfg": "beaufort pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1",
+   "offset": 113669,
+   "score": 9
+  },
+  {
+   "perm": "carved-b",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 238866,
+   "score": 9
+  },
+  {
+   "perm": "carved-b inverse",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 10631,
+   "score": 9
+  },
+  {
+   "perm": "carved-b reversed",
+   "order": "A",
+   "cfg": "vigenere pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 68186,
+   "score": 9
+  },
+  {
+   "perm": "carved-b reversed",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 90286,
+   "score": 9
+  },
+  {
+   "perm": "carved-b inverse reversed",
+   "order": "A",
+   "cfg": "variant-beaufort pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1",
+   "offset": 231483,
+   "score": 10
+  },
+  {
+   "perm": "carved-b inverse reversed",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 221204,
+   "score": 9
+  },
+  {
+   "perm": "carved-b inverse reversed",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1",
+   "offset": 229528,
+   "score": 9
+  },
+  {
+   "perm": "carved-b inverse reversed",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 20167,
+   "score": 9
+  },
+  {
+   "perm": "carved-b inverse reversed",
+   "order": "B",
+   "cfg": "variant-beaufort pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 209849,
+   "score": 9
+  },
+  {
+   "perm": "carved-c inverse",
+   "order": "A",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 245195,
+   "score": 9
+  },
+  {
+   "perm": "carved-c inverse reversed",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1",
+   "offset": 182843,
+   "score": 9
+  },
+  {
+   "perm": "carved-c inverse reversed",
+   "order": "B",
+   "cfg": "beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 34817,
+   "score": 9
+  },
+  {
+   "perm": "carved-d inverse reversed",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 267679,
+   "score": 9
+  },
+  {
+   "perm": "carved-d inverse reversed",
+   "order": "B",
+   "cfg": "beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 276242,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse",
+   "order": "A",
+   "cfg": "variant-beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 59320,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 180683,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 32235,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 234006,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 226627,
+   "score": 9
+  },
+  {
+   "perm": "carved-e reversed",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 231679,
+   "score": 10
+  },
+  {
+   "perm": "carved-e reversed",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 50600,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse reversed",
+   "order": "A",
+   "cfg": "beaufort pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 194447,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse reversed",
+   "order": "A",
+   "cfg": "beaufort pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 278909,
+   "score": 9
+  },
+  {
+   "perm": "carved-e inverse reversed",
+   "order": "A",
+   "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 165535,
+   "score": 9
+  },
+  {
+   "perm": "carved-f",
+   "order": "A",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 83307,
+   "score": 9
+  },
+  {
+   "perm": "carved-f reversed",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 240238,
+   "score": 9
+  },
+  {
+   "perm": "carved-f reversed",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 10035,
+   "score": 9
+  },
+  {
+   "perm": "carved-f reversed",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 78089,
+   "score": 9
+  },
+  {
+   "perm": "carved-g inverse",
+   "order": "B",
+   "cfg": "variant-beaufort pt=standard ct=standard key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 75482,
+   "score": 9
+  },
+  {
+   "perm": "carved-g inverse",
+   "order": "B",
+   "cfg": "variant-beaufort pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 142459,
+   "score": 9
+  },
+  {
+   "perm": "carved-g inverse",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 5112,
+   "score": 9
+  },
+  {
+   "perm": "carved-g inverse reversed",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 188290,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 24,8",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 148268,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 24,8",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 155629,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 24,8",
+   "order": "A",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 1279,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 24,8",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 202469,
+   "score": 10
+  },
+  {
+   "perm": "double-rotate-cw 24,8",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 228079,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 24,8",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 48274,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 8,24",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 175274,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 8,24",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 96729,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 8,24",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1",
+   "offset": 254311,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 8,24",
+   "order": "B",
+   "cfg": "beaufort pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1",
+   "offset": 177197,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-cw 8,24 inverse",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 277360,
+   "score": 10
+  },
+  {
+   "perm": "double-rotate-cw 8,24 inverse",
+   "order": "B",
+   "cfg": "variant-beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1-reversed",
+   "offset": 161335,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-ccw 24,8",
+   "order": "A",
+   "cfg": "beaufort pt=standard ct=kryptos key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 11854,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-ccw 24,8 inverse",
+   "order": "A",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 146902,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-ccw 24,8 inverse",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 192153,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-ccw 24,8 inverse",
+   "order": "B",
+   "cfg": "vigenere pt=standard ct=standard key=pt",
+   "corpus": "carter-v1",
+   "offset": 221681,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-ccw 24,8 inverse",
+   "order": "B",
+   "cfg": "variant-beaufort pt=standard ct=kryptos key=pt",
+   "corpus": "carter-v1",
+   "offset": 113324,
+   "score": 9
+  },
+  {
+   "perm": "double-rotate-ccw 24,8 inverse",
+   "order": "B",
+   "cfg": "vigenere pt=kryptos ct=standard key=ct",
+   "corpus": "carter-v1-reversed",
+   "offset": 247114,
+   "score": 9
+  }
+ ],
+ "per_perm_best": {
+  "global-reversal": 11,
+  "carved-a": 9,
+  "carved-a inverse": 8,
+  "carved-a reversed": 9,
+  "carved-a inverse reversed": 8,
+  "carved-b": 9,
+  "carved-b inverse": 9,
+  "carved-b reversed": 9,
+  "carved-b inverse reversed": 10,
+  "carved-c inverse": 9,
+  "carved-c inverse reversed": 9,
+  "carved-d inverse": 8,
+  "carved-d inverse reversed": 9,
+  "carved-e": 8,
+  "carved-e inverse": 9,
+  "carved-e reversed": 10,
+  "carved-e inverse reversed": 9,
+  "carved-f": 9,
+  "carved-f reversed": 9,
+  "carved-g inverse": 9,
+  "carved-g inverse reversed": 9,
+  "double-rotate-cw 24,8": 10,
+  "double-rotate-cw 24,8 inverse": 8,
+  "double-rotate-cw 8,24": 9,
+  "double-rotate-cw 8,24 inverse": 10,
+  "double-rotate-ccw 24,8": 9,
+  "double-rotate-ccw 24,8 inverse": 9
+ },
+ "extra_offsets": {
+  "total": 118224,
+  "histogram": [
+   46131,
+   44319,
+   20351,
+   6064,
+   1168,
+   162,
+   29,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 6,
+  "hits_ge7": []
+ },
+ "opposite_direction": {
+  "total": 552904704,
+  "histogram": [
+   215515349,
+   207126336,
+   95382107,
+   27963162,
+   5857426,
+   931168,
+   116616,
+   11513,
+   971,
+   51,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 11,
+  "hits_ge10": [
+   {
+    "perm": "global-reversal [as-inverse]",
+    "order": "A",
+    "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+    "corpus": "carter-v1",
+    "offset": 66222,
+    "score": 11
+   },
+   {
+    "perm": "global-reversal [as-inverse]",
+    "order": "B",
+    "cfg": "variant-beaufort pt=kryptos ct=kryptos key=pt",
+    "corpus": "carter-v1-reversed",
+    "offset": 216073,
+    "score": 11
+   },
+   {
+    "perm": "carved-b inverse reversed [as-inverse]",
+    "order": "B",
+    "cfg": "vigenere pt=standard ct=kryptos key=ct",
+    "corpus": "carter-v1",
+    "offset": 133388,
+    "score": 10
+   },
+   {
+    "perm": "double-rotate-cw 24,8 inverse [as-inverse]",
+    "order": "B",
+    "cfg": "beaufort pt=kryptos ct=standard key=pt",
+    "corpus": "carter-v1",
+    "offset": 202469,
+    "score": 10
+   },
+   {
+    "perm": "double-rotate-cw 8,24 [as-inverse]",
+    "order": "B",
+    "cfg": "vigenere pt=standard ct=kryptos key=pt",
+    "corpus": "carter-v1-reversed",
+    "offset": 277360,
+    "score": 10
+   }
+  ],
+  "familywise_expected": 0.23598789949884583
+ },
+ "perm_set_equal_to_scorer": true,
+ "best_decrypt": "EFUTZSVVWKUSNEEWDYGEQQZSSNOXIHEADTLNEKBPTQSDTTCTBUDRIQGXWZVRYOOMERLABAKOPAVOQIHLDUDMFOSBBJTCDSNVJ",
+ "best_decrypt_same_both": true,
+ "my_shuffles": [
+  {
+   "best": 10,
+   "n_at_best": 2
+  },
+  {
+   "best": 10,
+   "n_at_best": 2
+  },
+  {
+   "best": 10,
+   "n_at_best": 8
+  },
+  {
+   "best": 10,
+   "n_at_best": 1
+  },
+  {
+   "best": 10,
+   "n_at_best": 5
+  },
+  {
+   "best": 11,
+   "n_at_best": 1
+  },
+  {
+   "best": 10,
+   "n_at_best": 3
+  },
+  {
+   "best": 10,
+   "n_at_best": 8
+  },
+  {
+   "best": 11,
+   "n_at_best": 2
+  },
+  {
+   "best": 11,
+   "n_at_best": 1
+  }
+ ]
+}

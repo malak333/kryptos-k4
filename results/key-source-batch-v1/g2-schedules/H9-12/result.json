@@ -1,0 +1,131 @@
+{
+ "hypothesis": "H9-12",
+ "configs_tested": 21216,
+ "best_score": 6,
+ "n_configs_at_best": 2,
+ "histogram": {
+  "0": 8211,
+  "1": 7967,
+  "2": 3732,
+  "3": 1045,
+  "4": 222,
+  "5": 37,
+  "6": 2,
+  "7": 0,
+  "8": 0,
+  "9": 0,
+  "10": 0,
+  "11": 0,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0
+ },
+ "familywise_expected_at_best": 5.075305337522154,
+ "full_score_configs": [],
+ "full_score_decryptions": [],
+ "best_configs": [
+  {
+   "alphabet": "kryptos",
+   "words": [
+    "PALIMPSEST",
+    "ABSCISSA"
+   ],
+   "phases": [
+    2,
+    6
+   ],
+   "s0": -1,
+   "signs": [
+    1,
+    -1
+   ],
+   "score": 6
+  },
+  {
+   "alphabet": "kryptos",
+   "words": [
+    "KRYPTOS",
+    "PALIMPSEST",
+    "ABSCISSA"
+   ],
+   "phases": [
+    6,
+    8,
+    2
+   ],
+   "s0": 1,
+   "signs": [
+    1,
+    1,
+    -1
+   ],
+   "score": 6
+  }
+ ],
+ "zero_weight_single_word": {
+  "configs": 200,
+  "histogram": {
+   "0": 90,
+   "1": 74,
+   "2": 30,
+   "3": 5,
+   "4": 1
+  },
+  "n_full": 0
+ },
+ "free_periodic_key_consistency_same_alphabet": {
+  "standard/vigenere/p7": false,
+  "standard/vigenere/p8": false,
+  "standard/vigenere/p10": false,
+  "standard/vigenere/p40": false,
+  "standard/vigenere/p56": true,
+  "standard/vigenere/p70": true,
+  "standard/vigenere/p280": true,
+  "standard/beaufort/p7": false,
+  "standard/beaufort/p8": false,
+  "standard/beaufort/p10": false,
+  "standard/beaufort/p40": false,
+  "standard/beaufort/p56": true,
+  "standard/beaufort/p70": true,
+  "standard/beaufort/p280": true,
+  "standard/variant-beaufort/p7": false,
+  "standard/variant-beaufort/p8": false,
+  "standard/variant-beaufort/p10": false,
+  "standard/variant-beaufort/p40": false,
+  "standard/variant-beaufort/p56": true,
+  "standard/variant-beaufort/p70": true,
+  "standard/variant-beaufort/p280": true,
+  "kryptos/vigenere/p7": false,
+  "kryptos/vigenere/p8": false,
+  "kryptos/vigenere/p10": false,
+  "kryptos/vigenere/p40": false,
+  "kryptos/vigenere/p56": true,
+  "kryptos/vigenere/p70": true,
+  "kryptos/vigenere/p280": true,
+  "kryptos/beaufort/p7": false,
+  "kryptos/beaufort/p8": false,
+  "kryptos/beaufort/p10": false,
+  "kryptos/beaufort/p40": false,
+  "kryptos/beaufort/p56": true,
+  "kryptos/beaufort/p70": true,
+  "kryptos/beaufort/p280": true,
+  "kryptos/variant-beaufort/p7": false,
+  "kryptos/variant-beaufort/p8": false,
+  "kryptos/variant-beaufort/p10": false,
+  "kryptos/variant-beaufort/p40": false,
+  "kryptos/variant-beaufort/p56": true,
+  "kryptos/variant-beaufort/p70": true,
+  "kryptos/variant-beaufort/p280": true
+ },
+ "note": "free periodic key consistent at period p (True) would mean anchors alone cannot reject period p; 280 > 97 so trivially consistent"
+}

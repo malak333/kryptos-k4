@@ -1,0 +1,260 @@
+{
+ "material_sha256": {
+  "I1-forward": "1aa209b7a2aa18099980a53f0606f33d9d5414ad8aa48c2c73a17ba185aa291f",
+  "I1-reversed": "1bd64263b7628f36095d5f2bb9ec1f8d349b4ec477ab69507d034ea74422ec22",
+  "I2-forward": "41eca41437c75b21d126d12a549e8861bb996c26cb2ac5227204fef66ee99013",
+  "I2-reversed": "672da26d17235ed326077b2a659887d20c0272d2924c33eafc904b0c98d7d196",
+  "I3-forward": "f1b8412604f6d4ed84a6fd5a369b833c21121d6057e910885b2e7b359497ca92",
+  "I3-reversed": "97d3f4c0f3e4b5f64665dac03d01cd93245e8663b8a3a25a3a8d4d945ede16a4"
+ },
+ "material": {
+  "I1": "ANDYESHALLKNOWTHETRUTHANDTHETRUTHSHALLMAKEYOUFREE",
+  "I2": "ANDYESHALLKNOWTHETRUTHANDTHETRUTHSHALLMAKEYOUFREEJOHNVIIIXXXII",
+  "I3": "INHONOROFTHOSEMEMBERSOFTHECENTRALINTELLIGENCEAGENCYWHOGAVETHEIRLIVESINTHESERVICEOFTHEIRCOUNTRY"
+ },
+ "wording_check": "NOT performed against cia.gov (no web access/downloads in this scoring run); registered wording used as-is and frozen here by SHA-256",
+ "control_plant": {
+  "offset": 40,
+  "keytext_sha256": "c8c3580049e7a9592b28c48789e10a9e6d55959039603b907dc4f812053b1b1f",
+  "results": {
+   "standard vigenere pt=standard ct=standard key=pt": {
+    "score_at_planted_offset": 24,
+    "argmax_offsets": [
+     40
+    ],
+    "repeated_text_scan_agrees": true,
+    "one_anchor_changed_score": 23
+   },
+   "standard beaufort pt=standard ct=standard key=pt": {
+    "score_at_planted_offset": 24,
+    "argmax_offsets": [
+     40
+    ],
+    "repeated_text_scan_agrees": true,
+    "one_anchor_changed_score": 23
+   },
+   "standard variant-beaufort pt=standard ct=standard key=pt": {
+    "score_at_planted_offset": 24,
+    "argmax_offsets": [
+     40
+    ],
+    "repeated_text_scan_agrees": true,
+    "one_anchor_changed_score": 23
+   },
+   "quagmire-iii variant-beaufort pt=kryptos ct=kryptos key=pt": {
+    "score_at_planted_offset": 24,
+    "argmax_offsets": [
+     40
+    ],
+    "repeated_text_scan_agrees": true,
+    "one_anchor_changed_score": 23
+   }
+  }
+ },
+ "cli_primary_agreement": {
+  "I1-forward": {
+   "cli_offsets": 49,
+   "cli_best": 5,
+   "cli_full": 0,
+   "cli_configs": 882,
+   "rowwise_agree": true
+  },
+  "I1-reversed": {
+   "cli_offsets": 49,
+   "cli_best": 5,
+   "cli_full": 0,
+   "cli_configs": 882,
+   "rowwise_agree": true
+  },
+  "I2-forward": {
+   "cli_offsets": 62,
+   "cli_best": 5,
+   "cli_full": 0,
+   "cli_configs": 1116,
+   "rowwise_agree": true
+  },
+  "I2-reversed": {
+   "cli_offsets": 62,
+   "cli_best": 6,
+   "cli_full": 0,
+   "cli_configs": 1116,
+   "rowwise_agree": true
+  },
+  "I3-forward": {
+   "cli_offsets": 94,
+   "cli_best": 6,
+   "cli_full": 0,
+   "cli_configs": 1692,
+   "rowwise_agree": true
+  },
+  "I3-reversed": {
+   "cli_offsets": 94,
+   "cli_best": 5,
+   "cli_full": 0,
+   "cli_configs": 1692,
+   "rowwise_agree": true
+  }
+ },
+ "primary": {
+  "set": "18 running-key configurations",
+  "configs": 7380,
+  "histogram": [
+   3146,
+   2682,
+   1127,
+   320,
+   83,
+   20,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 6,
+  "n_best": 2,
+  "best_configs": [
+   {
+    "text": "I2-reversed",
+    "tableau": "quagmire-ii beaufort pt=standard ct=kryptos key=pt",
+    "offset": 10,
+    "matches": 6
+   },
+   {
+    "text": "I3-forward",
+    "tableau": "quagmire-i vigenere pt=kryptos ct=standard key=ct",
+    "offset": 68,
+    "matches": 6
+   }
+  ],
+  "full_score_configs": [],
+  "familywise_expected_at_best": 1.7654484064344598
+ },
+ "secondary": {
+  "set": "8,103 registered-tableau configurations",
+  "configs": 3322230,
+  "histogram": [
+   1340688,
+   1235327,
+   549545,
+   158078,
+   32702,
+   5198,
+   625,
+   59,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 8,
+  "n_best": 8,
+  "best_configs": [
+   {
+    "text": "I1-reversed",
+    "tableau": "quagmire-iv beaufort pt=invisible ct=eastnortheast key=ct",
+    "offset": 4,
+    "matches": 8
+   },
+   {
+    "text": "I1-reversed",
+    "tableau": "quagmire-iv beaufort pt=scheidt ct=langley key=pt",
+    "offset": 36,
+    "matches": 8
+   },
+   {
+    "text": "I2-reversed",
+    "tableau": "quagmire-iv variant-beaufort pt=magnetic ct=cairo key=ct",
+    "offset": 40,
+    "matches": 8
+   },
+   {
+    "text": "I3-forward",
+    "tableau": "quagmire-iv vigenere pt=mengenlehreuhr ct=weltzeituhr key=pt",
+    "offset": 48,
+    "matches": 8
+   },
+   {
+    "text": "I3-forward",
+    "tableau": "quagmire-iv variant-beaufort pt=mengenlehreuhr ct=carter key=pt",
+    "offset": 76,
+    "matches": 8
+   },
+   {
+    "text": "I3-reversed",
+    "tableau": "quagmire-iv beaufort pt=invisible ct=abscissa key=ct",
+    "offset": 62,
+    "matches": 8
+   },
+   {
+    "text": "I3-reversed",
+    "tableau": "quagmire-iv variant-beaufort pt=egypt ct=memory key=pt",
+    "offset": 67,
+    "matches": 8
+   },
+   {
+    "text": "I3-reversed",
+    "tableau": "quagmire-iv vigenere pt=howardcarter ct=palimpsest key=pt",
+    "offset": 1,
+    "matches": 8
+   }
+  ],
+  "full_score_configs": [],
+  "familywise_expected_at_best": 6.719357559915195,
+  "expected_histogram_binomial": [
+   1296073.265710276,
+   1244230.335081865,
+   572345.954137658,
+   167888.14654704632,
+   35256.51077487973,
+   5641.0417239807575,
+   714.5319517042292,
+   73.49471503243501,
+   6.247050777756975,
+   0.44423472197382935,
+   0.026654083318429767,
+   0.0013569351507564244,
+   5.880052319944506e-05,
+   2.1710962412102794e-06,
+   6.823445329518021e-08,
+   1.8195854212048055e-09,
+   4.094067197710813e-11,
+   7.706479430985058e-13,
+   1.1987856892643426e-14,
+   1.5142556074918013e-16,
+   1.5142556074918013e-18,
+   1.1537185580889915e-20,
+   6.293010316849043e-23,
+   2.188873153686624e-25,
+   3.6481219228110402e-28
+  ]
+ },
+ "I1_exact_closure": "anchor pairs (21,70),(22,71),(23,72),(24,73) share key letter mod 49; no registered tableau gives equal implied keys on all 4 pairs, so I1 cannot reach 24/24 on any of the 8,103 configurations at any offset"
+}

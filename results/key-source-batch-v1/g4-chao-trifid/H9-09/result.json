@@ -1,0 +1,1245 @@
+{
+ "hypothesis": "H9-09",
+ "periods": [
+  2,
+  97
+ ],
+ "k4": [
+  {
+   "period": 2,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ACIKLPRSTVZ",
+    "BHNQ",
+    "GY",
+    "MO"
+   ]
+  },
+  {
+   "period": 3,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "ACEFGHIKLMNOPQRSTVZ"
+   ]
+  },
+  {
+   "period": 4,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "ACEFGHIKLMNOPQRSTVYZ"
+   ]
+  },
+  {
+   "period": 5,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 21,
+   "forced_identical_triples_certificate": [
+    "EFHKLNOPQRSTVZ"
+   ]
+  },
+  {
+   "period": 6,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABEFGHLNOPQRSTV"
+   ]
+  },
+  {
+   "period": 7,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHKLNOPQRSTVZ"
+   ]
+  },
+  {
+   "period": 8,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ACEGHKMOPQRSTVY",
+    "BN"
+   ]
+  },
+  {
+   "period": 9,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ABCEKLMNPRTVWZ",
+    "FOQS"
+   ]
+  },
+  {
+   "period": 10,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "ACEFGHKLNOPQRSTVWZ"
+   ]
+  },
+  {
+   "period": 11,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCEFGKLNOPQRSTW"
+   ]
+  },
+  {
+   "period": 12,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHLMNOPQRSTV"
+   ]
+  },
+  {
+   "period": 13,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "AEHIKLNOPQRSTVW",
+    "FZ"
+   ]
+  },
+  {
+   "period": 14,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ABCEFHILMNQRSTYZ"
+   ]
+  },
+  {
+   "period": 15,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "AI",
+    "BCEFGHKLNORSTV",
+    "JP"
+   ]
+  },
+  {
+   "period": 16,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 17,
+   "forced_identical_triples_certificate": [
+    "ABCDEGKNOPRSTVWY",
+    "FL"
+   ]
+  },
+  {
+   "period": 17,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 17,
+   "forced_identical_triples_certificate": [
+    "ABCDGIKLMNOQRSTW",
+    "FHPV"
+   ]
+  },
+  {
+   "period": 18,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCEFHIKLMNOPQRSTWYZ"
+   ]
+  },
+  {
+   "period": 19,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 27,
+   "forced_identical_triples_certificate": [
+    "ABCEFHIKLNOPQRSTVW"
+   ]
+  },
+  {
+   "period": 20,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABDEFHLNORTW",
+    "GP"
+   ]
+  },
+  {
+   "period": 21,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ABCEFKLNPQRSTVZ",
+    "OWX"
+   ]
+  },
+  {
+   "period": 22,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 27,
+   "forced_identical_triples_certificate": [
+    "AEGLNOQRSTW",
+    "CJ",
+    "HI"
+   ]
+  },
+  {
+   "period": 23,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ABCEGIKLMNOQRSTV"
+   ]
+  },
+  {
+   "period": 24,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ABCDEFHJLMNOQRSTV"
+   ]
+  },
+  {
+   "period": 25,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ACDEHIKLNOPQRSTVY"
+   ]
+  },
+  {
+   "period": 26,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ACEGHIKLOPQRSTW"
+   ]
+  },
+  {
+   "period": 27,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ACDEFGIKLNOQRSTWZ"
+   ]
+  },
+  {
+   "period": 28,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLMNOPQRSTWXZ"
+   ]
+  },
+  {
+   "period": 29,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCFGJKLNOPRST"
+   ]
+  },
+  {
+   "period": 30,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCDEFGHIJKLNOPRST"
+   ]
+  },
+  {
+   "period": 31,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "BDEGHIKLNORSTW",
+    "PY"
+   ]
+  },
+  {
+   "period": 32,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABDGHKLNORSTUY"
+   ]
+  },
+  {
+   "period": 33,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 21,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 34,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 21,
+   "forced_identical_triples_certificate": [
+    "ABEFGHKLMNOSTU",
+    "RW"
+   ]
+  },
+  {
+   "period": 35,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHKLNOSTUXZ",
+    "IW"
+   ]
+  },
+  {
+   "period": 36,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLMNORSTUWZ"
+   ]
+  },
+  {
+   "period": 37,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 26,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 38,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 39,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNORSTUWZ"
+   ]
+  },
+  {
+   "period": 40,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "AEGHLNORTUW",
+    "BIS"
+   ]
+  },
+  {
+   "period": 41,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 15,
+   "forced_identical_triples_certificate": [
+    "ABDEGHLNORTUW",
+    "FSV",
+    "IJ"
+   ]
+  },
+  {
+   "period": 42,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 15,
+   "forced_identical_triples_certificate": [
+    "AB",
+    "CEN",
+    "FV",
+    "GHJKQRTW",
+    "OUX"
+   ]
+  },
+  {
+   "period": 43,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "AEGHLNOQSTUVW",
+    "JK"
+   ]
+  },
+  {
+   "period": 44,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "AEGHKLNOQRSTUV",
+    "CJ"
+   ]
+  },
+  {
+   "period": 45,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCDEGHIJKLNOQRSTUV"
+   ]
+  },
+  {
+   "period": 46,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 21,
+   "forced_identical_triples_certificate": [
+    "ADEGHIJKLNOQRSTUV"
+   ]
+  },
+  {
+   "period": 47,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "BEGHIJKLQRST",
+    "DOU"
+   ]
+  },
+  {
+   "period": 48,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "ACDEFGHJLOQRTU",
+    "NV"
+   ]
+  },
+  {
+   "period": 49,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "AEHIJKLOQRSTUZ",
+    "DG"
+   ]
+  },
+  {
+   "period": 50,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ACEFHKLOPQRSTUV",
+    "IN"
+   ]
+  },
+  {
+   "period": 51,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ACEFGHIKLNOPQRSTUV"
+   ]
+  },
+  {
+   "period": 52,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ACEFGHIKLNOPQRSTUW"
+   ]
+  },
+  {
+   "period": 53,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ACEGHIKLNOPQRSTUW"
+   ]
+  },
+  {
+   "period": 54,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ACEGHIKLNOPQRTUW",
+    "SZ"
+   ]
+  },
+  {
+   "period": 55,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ACEGHKLNOPQRSTUWZ"
+   ]
+  },
+  {
+   "period": 56,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNOPQRSTUWZ"
+   ]
+  },
+  {
+   "period": 57,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNOPQRSTUWZ"
+   ]
+  },
+  {
+   "period": 58,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEGHKLNOPRSTUWZ",
+    "FI"
+   ]
+  },
+  {
+   "period": 59,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEGHKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 60,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ABCDEFGHIKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 61,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "ABCDEGHIJKLNOPRSTUWY"
+   ]
+  },
+  {
+   "period": 62,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "ADEGHIJKLNORSTU",
+    "PY"
+   ]
+  },
+  {
+   "period": 63,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "ADEGHJKLNORSTU",
+    "CP"
+   ]
+  },
+  {
+   "period": 64,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "AEGHJKLNORSTUY"
+   ]
+  },
+  {
+   "period": 65,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ACEGHJKLNORSTUV"
+   ]
+  },
+  {
+   "period": 66,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ACEGHJKLNORSTUZ"
+   ]
+  },
+  {
+   "period": 67,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ACDEGHIKLNORSTUVZ"
+   ]
+  },
+  {
+   "period": 68,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "ADEGHIKLMNORSTU"
+   ]
+  },
+  {
+   "period": 69,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "ADEGHIKLNORSTUX",
+    "BF",
+    "CMZ"
+   ]
+  },
+  {
+   "period": 70,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLORSTUXZ"
+   ]
+  },
+  {
+   "period": 71,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ABCDEFGHIKLMNORSTUZ"
+   ]
+  },
+  {
+   "period": 72,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 22,
+   "forced_identical_triples_certificate": [
+    "ACFGHIKLNORSTUZ",
+    "DW"
+   ]
+  },
+  {
+   "period": 73,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ACEFGHILNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 74,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 75,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 76,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 23,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ]
+  },
+  {
+   "period": 77,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ACEFGHIKLNORSTUWZ"
+   ]
+  },
+  {
+   "period": 78,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 25,
+   "forced_identical_triples_certificate": [
+    "ABEGIKLNOSTUWZ",
+    "CR"
+   ]
+  },
+  {
+   "period": 79,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "ABCDEFGHIKLNORSTUW"
+   ]
+  },
+  {
+   "period": 80,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 24,
+   "forced_identical_triples_certificate": [
+    "ABEFGHILNORSTUW"
+   ]
+  },
+  {
+   "period": 81,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ABEFGHLNORSTUWY"
+   ]
+  },
+  {
+   "period": 82,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 15,
+   "forced_identical_triples_certificate": [
+    "BP",
+    "DR",
+    "GJLNOSTUW"
+   ]
+  },
+  {
+   "period": 83,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 14,
+   "forced_identical_triples_certificate": [
+    "AP",
+    "EGHOQRSTUWY"
+   ]
+  },
+  {
+   "period": 84,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 15,
+   "forced_identical_triples_certificate": [
+    "CR",
+    "ELP",
+    "GKX",
+    "JW",
+    "NV",
+    "OU",
+    "QT"
+   ]
+  },
+  {
+   "period": 85,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 15,
+   "forced_identical_triples_certificate": [
+    "AHLQSTY",
+    "GR",
+    "OU"
+   ]
+  },
+  {
+   "period": 86,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 17,
+   "forced_identical_triples_certificate": [
+    "AEGHLNOPQRTUV",
+    "IX",
+    "JK",
+    "SW"
+   ]
+  },
+  {
+   "period": 87,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 17,
+   "forced_identical_triples_certificate": [
+    "ACEGHIJKLNOPQRSTUVW"
+   ]
+  },
+  {
+   "period": 88,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 20,
+   "forced_identical_triples_certificate": [
+    "AEGHKLMNOQRSTUV",
+    "CJ"
+   ]
+  },
+  {
+   "period": 89,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "AMV",
+    "BF",
+    "CDEGHIJKLNOQRSTU"
+   ]
+  },
+  {
+   "period": 90,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "ACR",
+    "BEJSTZ",
+    "DGIOU",
+    "FLM",
+    "KQ"
+   ]
+  },
+  {
+   "period": 91,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "ABCEFGHIJKLOQRSTUZ"
+   ]
+  },
+  {
+   "period": 92,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "CKR",
+    "DGILN",
+    "EM",
+    "FH",
+    "JTZ",
+    "OSU"
+   ]
+  },
+  {
+   "period": 93,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 17,
+   "forced_identical_triples_certificate": [
+    "BDEGIJKLNOSTUZ",
+    "CR",
+    "MP"
+   ]
+  },
+  {
+   "period": 94,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 18,
+   "forced_identical_triples_certificate": [
+    "BEFGHIKLNPRSTZ",
+    "COU"
+   ]
+  },
+  {
+   "period": 95,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ADEGIJLOPU",
+    "BQ",
+    "CKR"
+   ]
+  },
+  {
+   "period": 96,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 17,
+   "forced_identical_triples_certificate": [
+    "ABCDEFGHIJKLNOPQRSTUW"
+   ]
+  },
+  {
+   "period": 97,
+   "solvable": false,
+   "solver2_solvable": false,
+   "dfs_nodes": 4,
+   "n_classes": 19,
+   "forced_identical_triples_certificate": [
+    "ACEGHIKLOPQRSTUW",
+    "BF"
+   ]
+  }
+ ],
+ "k4_solvable_periods": [],
+ "solver_disagreements_k4": 0,
+ "all_k4_unsat_have_identical_triple_certificate": true,
+ "null_shuffles_per_period": 10000,
+ "null_seed": 20261227,
+ "null_pass_counts": {
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0,
+  "6": 0,
+  "7": 0,
+  "8": 0,
+  "9": 0,
+  "10": 0,
+  "11": 0,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0,
+  "25": 0,
+  "26": 0,
+  "27": 0,
+  "28": 0,
+  "29": 0,
+  "30": 0,
+  "31": 0,
+  "32": 0,
+  "33": 0,
+  "34": 0,
+  "35": 0,
+  "36": 0,
+  "37": 0,
+  "38": 0,
+  "39": 0,
+  "40": 0,
+  "41": 0,
+  "42": 0,
+  "43": 0,
+  "44": 0,
+  "45": 0,
+  "46": 0,
+  "47": 0,
+  "48": 0,
+  "49": 0,
+  "50": 0,
+  "51": 0,
+  "52": 0,
+  "53": 0,
+  "54": 0,
+  "55": 0,
+  "56": 0,
+  "57": 0,
+  "58": 0,
+  "59": 0,
+  "60": 0,
+  "61": 0,
+  "62": 0,
+  "63": 0,
+  "64": 0,
+  "65": 0,
+  "66": 0,
+  "67": 0,
+  "68": 0,
+  "69": 0,
+  "70": 0,
+  "71": 0,
+  "72": 0,
+  "73": 0,
+  "74": 0,
+  "75": 0,
+  "76": 0,
+  "77": 0,
+  "78": 0,
+  "79": 0,
+  "80": 0,
+  "81": 0,
+  "82": 0,
+  "83": 0,
+  "84": 0,
+  "85": 0,
+  "86": 0,
+  "87": 0,
+  "88": 0,
+  "89": 0,
+  "90": 0,
+  "91": 0,
+  "92": 0,
+  "93": 0,
+  "94": 0,
+  "95": 0,
+  "96": 0,
+  "97": 0
+ },
+ "r_p": {
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.0,
+  "5": 0.0,
+  "6": 0.0,
+  "7": 0.0,
+  "8": 0.0,
+  "9": 0.0,
+  "10": 0.0,
+  "11": 0.0,
+  "12": 0.0,
+  "13": 0.0,
+  "14": 0.0,
+  "15": 0.0,
+  "16": 0.0,
+  "17": 0.0,
+  "18": 0.0,
+  "19": 0.0,
+  "20": 0.0,
+  "21": 0.0,
+  "22": 0.0,
+  "23": 0.0,
+  "24": 0.0,
+  "25": 0.0,
+  "26": 0.0,
+  "27": 0.0,
+  "28": 0.0,
+  "29": 0.0,
+  "30": 0.0,
+  "31": 0.0,
+  "32": 0.0,
+  "33": 0.0,
+  "34": 0.0,
+  "35": 0.0,
+  "36": 0.0,
+  "37": 0.0,
+  "38": 0.0,
+  "39": 0.0,
+  "40": 0.0,
+  "41": 0.0,
+  "42": 0.0,
+  "43": 0.0,
+  "44": 0.0,
+  "45": 0.0,
+  "46": 0.0,
+  "47": 0.0,
+  "48": 0.0,
+  "49": 0.0,
+  "50": 0.0,
+  "51": 0.0,
+  "52": 0.0,
+  "53": 0.0,
+  "54": 0.0,
+  "55": 0.0,
+  "56": 0.0,
+  "57": 0.0,
+  "58": 0.0,
+  "59": 0.0,
+  "60": 0.0,
+  "61": 0.0,
+  "62": 0.0,
+  "63": 0.0,
+  "64": 0.0,
+  "65": 0.0,
+  "66": 0.0,
+  "67": 0.0,
+  "68": 0.0,
+  "69": 0.0,
+  "70": 0.0,
+  "71": 0.0,
+  "72": 0.0,
+  "73": 0.0,
+  "74": 0.0,
+  "75": 0.0,
+  "76": 0.0,
+  "77": 0.0,
+  "78": 0.0,
+  "79": 0.0,
+  "80": 0.0,
+  "81": 0.0,
+  "82": 0.0,
+  "83": 0.0,
+  "84": 0.0,
+  "85": 0.0,
+  "86": 0.0,
+  "87": 0.0,
+  "88": 0.0,
+  "89": 0.0,
+  "90": 0.0,
+  "91": 0.0,
+  "92": 0.0,
+  "93": 0.0,
+  "94": 0.0,
+  "95": 0.0,
+  "96": 0.0,
+  "97": 0.0
+ },
+ "expected_chance_solvable_periods_sum_r_p": 0.0,
+ "null_solver2_crosscheck_instances": 28800,
+ "null_solver2_disagreements": 0,
+ "null_example_solvable_shuffle_indices": {},
+ "elapsed_s": 255.14201092720032
+}

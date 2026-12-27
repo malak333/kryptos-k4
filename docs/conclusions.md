@@ -1,6 +1,6 @@
 # Conclusions
 
-Written: 2026-11-04, after phases 4–6; updated 2026-11-05 for the exact Quagmire search (F21, F22). This is not a claimed solution.
+Written: 2026-11-04, after phases 4–6; updated 2026-11-05 for the exact Quagmire search (F21, F22) and 2026-12-27 for the key-source batch (F23). This is not a claimed solution.
 
 K4 has 97 letters, and 24 of them are known: `EASTNORTHEAST` at one-based
 22–34 and `BERLINCLOCK` at 64–74. This project asked one question of every
@@ -33,6 +33,7 @@ Each line is exact or measured against a stated null. The full record is
 | Same routes plus any per-column alphabet | No excess over a ciphertext-shuffle null | F18 |
 | Running key from K1–K3 plaintext, K1–K3 ciphertext, the tableau, or Carter's 1923 account | No full match; best at chance level | F16 |
 | Running key from any English text, on any registered tableau | 1 compatible configuration of 8,103, against 1.13 expected by chance | F17 |
+| 21 preregistered key sources and low-parameter families: numeric constants and sequences, progressive and Alberti stepped keys, Hill n ≤ 3 (n = 4 linear), Chaocipher, trifid, 25-letter squares, W-delimited and line-restart keys, sculpture and CIA texts, carved-layout routes, routes plus running keys, German prose, acrostics | No full match; every best at chance | F23 |
 | Ciphertext-only statistics and the six-position web-page prior | No lane survived | F5, F14 |
 | Published solution claims | Quarantined; the one checkable mechanism is internally inconsistent | F13 |
 
@@ -51,7 +52,8 @@ configurations leave fewer than about 24 free key values at the anchor
 positions. Every class below is open for that reason, not for lack of trying:
 
 1. **Non-periodic keys with free values at the anchors.** These include a
-   running key from non-English or already-enciphered text, a key stream from
+   running key from already-enciphered text or a non-English language other
+   than German (German prose is eliminated, F23), a key stream from
    numbers (the World Clock, dates, coordinates) beyond the preregistered
    sequences in F3, and one-time-pad-like material. Any such key can fit 24
    letters by construction. The anchors can only test a *specific* proposed

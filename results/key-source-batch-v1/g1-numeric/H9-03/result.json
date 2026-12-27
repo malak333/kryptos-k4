@@ -1,0 +1,1580 @@
+{
+ "hypothesis": "H9-03",
+ "c_of_L": {
+  "2": 22,
+  "3": 21,
+  "4": 20,
+  "5": 19,
+  "6": 18,
+  "7": 17,
+  "8": 16,
+  "9": 15,
+  "10": 14,
+  "11": 13,
+  "12": 12,
+  "13": 11,
+  "14": 11,
+  "15": 9,
+  "16": 8,
+  "17": 7,
+  "18": 7,
+  "19": 9,
+  "20": 11
+ },
+ "registered_c_of_L_verified": true,
+ "regression_s0_F15": {
+  "cells": 156,
+  "consistent": 0,
+  "note": "matches F15: Vigenere/Beaufort/variant on standard or Kryptos alphabet eliminated at periods 1-26"
+ },
+ "controls": [
+  {
+   "plant": "random mod-26 primer [2, 14, 24, 12, 6, 8, 7, 22, 25] L=9 s=5 P1 phase=0 beaufort P=kryptos Q=standard",
+   "consistent_and_primer_recovered": true,
+   "recovered_primer": {
+    "3": 12,
+    "4": 6,
+    "5": 8,
+    "6": 7,
+    "7": 22,
+    "8": 25,
+    "0": 2,
+    "1": 14,
+    "2": 24
+   },
+   "all_consistent_cells_on_this_synthetic": [
+    [
+     "beaufort P=kryptos Q=standard",
+     9,
+     5,
+     "P1"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     9,
+     15,
+     "P2"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     2,
+     "P2"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     10,
+     "P1"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     15,
+     "P2"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     23,
+     "P1"
+    ]
+   ]
+  },
+  {
+   "plant": "random mod-26 primer [2, 14, 24, 12, 6, 8, 7, 22, 25] L=9 s=5 P1 phase=4 beaufort P=kryptos Q=standard",
+   "consistent_and_primer_recovered": true,
+   "recovered_primer": {
+    "3": 22,
+    "4": 25,
+    "5": 7,
+    "6": 19,
+    "7": 3,
+    "8": 17,
+    "0": 6,
+    "1": 8,
+    "2": 7
+   },
+   "all_consistent_cells_on_this_synthetic": [
+    [
+     "beaufort P=kryptos Q=standard",
+     9,
+     5,
+     "P1"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     9,
+     15,
+     "P2"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     2,
+     "P2"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     10,
+     "P1"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     15,
+     "P2"
+    ],
+    [
+     "beaufort P=kryptos Q=standard",
+     18,
+     23,
+     "P1"
+    ]
+   ]
+  },
+  {
+   "plant": "digit primer [0, 1, 6, 6, 9, 0, 4, 7, 5, 9, 2, 3, 1] L=13 s=2 P2 phase=0 vigenere P=standard Q=standard",
+   "consistent_and_primer_recovered": true,
+   "recovered_primer": {
+    "8": 5,
+    "9": 9,
+    "10": 2,
+    "11": 3,
+    "12": 1,
+    "0": 0,
+    "1": 1,
+    "2": 6,
+    "3": 6,
+    "4": 9,
+    "5": 0,
+    "6": 4,
+    "7": 7
+   }
+  },
+  {
+   "plant": "M1_K2_coord_digits P1 phase=3 s=7 beaufort P=kryptos Q=kryptos",
+   "specific_24of24": true,
+   "full_score_hits": [
+    {
+     "material": "M1_K2_coord_digits",
+     "phase": 3,
+     "s": 7,
+     "rule": "P1",
+     "tableau": "beaufort P=kryptos Q=kryptos",
+     "tableau_index": 10,
+     "score": 24
+    }
+   ],
+   "generic_mod26_consistent": true,
+   "generic_digit_registered_reading": false,
+   "generic_digit_phase_extended": true,
+   "digit_phases": [
+    3
+   ]
+  },
+  {
+   "plant": "ABSCISSA/std-index P1 phase=2 s=7 beaufort P=kryptos Q=kryptos",
+   "specific_24of24": true,
+   "full_score_hits": [
+    {
+     "material": "ABSCISSA/std-index",
+     "phase": 2,
+     "s": 7,
+     "rule": "P1",
+     "tableau": "beaufort P=kryptos Q=kryptos",
+     "tableau_index": 10,
+     "score": 24
+    }
+   ],
+   "generic_mod26_consistent": true,
+   "generic_digit_registered_reading": false,
+   "generic_digit_phase_extended": false,
+   "digit_phases": []
+  },
+  {
+   "plant": "ABSCISSA/kryptos-index P1 phase=2 s=7 beaufort P=kryptos Q=kryptos",
+   "specific_24of24": true,
+   "full_score_hits": [
+    {
+     "material": "ABSCISSA/kryptos-index",
+     "phase": 2,
+     "s": 7,
+     "rule": "P1",
+     "tableau": "beaufort P=kryptos Q=kryptos",
+     "tableau_index": 10,
+     "score": 24
+    }
+   ],
+   "generic_mod26_consistent": true,
+   "generic_digit_registered_reading": false,
+   "generic_digit_phase_extended": false,
+   "digit_phases": []
+  }
+ ],
+ "A_generic": {
+  "configs": 22800,
+  "cells_per_type": 11400,
+  "consistent_mod26": [],
+  "consistent_digit_registered": [],
+  "consistent_digit_phase_extended": [],
+  "per_L": {
+   "2": {
+    "c": 22,
+    "best_excess_mod26": 5,
+    "best_excess_digit": 5,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=standard",
+      4,
+      "P2"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      8,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      17,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      9,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      18,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      22,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      13,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      3,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      6,
+      "P1"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      16,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 4.4538705986405396e-29,
+    "expected_false_consistent_digit": 6.588565974320325e-30,
+    "binomial_familywise_for_best_mod26": 0.7677203579673907
+   },
+   "3": {
+    "c": 21,
+    "best_excess_mod26": 5,
+    "best_excess_digit": 4,
+    "argbest_mod26": [
+     [
+      "beaufort P=standard Q=standard",
+      4,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      10,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      13,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      13,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      16,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      22,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      4,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      10,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.1580063556465404e-27,
+    "expected_false_consistent_digit": 6.588565974320326e-29,
+    "binomial_familywise_for_best_mod26": 0.6125595983168493
+   },
+   "4": {
+    "c": 20,
+    "best_excess_mod26": 5,
+    "best_excess_digit": 4,
+    "argbest_mod26": [
+     [
+      "beaufort P=standard Q=standard",
+      1,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      4,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      14,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 3.010816524681005e-26,
+    "expected_false_consistent_digit": 6.5885659743203275e-28,
+    "binomial_familywise_for_best_mod26": 0.4819290159062982
+   },
+   "5": {
+    "c": 19,
+    "best_excess_mod26": 5,
+    "best_excess_digit": 4,
+    "argbest_mod26": [
+     [
+      "beaufort P=kryptos Q=standard",
+      10,
+      "P2"
+     ],
+     [
+      "beaufort P=kryptos Q=standard",
+      24,
+      "P1"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      2,
+      "P1"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      16,
+      "P2"
+     ],
+     [
+      "beaufort P=kryptos Q=kryptos",
+      12,
+      "P1"
+     ],
+     [
+      "beaufort P=kryptos Q=kryptos",
+      18,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      10,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      24,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 7.828122964170612e-25,
+    "expected_false_consistent_digit": 6.588565974320327e-27,
+    "binomial_familywise_for_best_mod26": 0.3732443713407199
+   },
+   "6": {
+    "c": 18,
+    "best_excess_mod26": 5,
+    "best_excess_digit": 4,
+    "argbest_mod26": [
+     [
+      "vigenere P=kryptos Q=kryptos",
+      1,
+      "P1"
+     ],
+     [
+      "beaufort P=kryptos Q=kryptos",
+      7,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      25,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 2.0353119706843596e-23,
+    "expected_false_consistent_digit": 6.588565974320329e-26,
+    "binomial_familywise_for_best_mod26": 0.28400855790792917
+   },
+   "7": {
+    "c": 17,
+    "best_excess_mod26": 6,
+    "best_excess_digit": 3,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=standard",
+      7,
+      "P2"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      23,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      3,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      19,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 5.291811123779334e-22,
+    "expected_false_consistent_digit": 6.588565974320328e-25,
+    "binomial_familywise_for_best_mod26": 0.01664695596206115
+   },
+   "8": {
+    "c": 16,
+    "best_excess_mod26": 4,
+    "best_excess_digit": 3,
+    "argbest_mod26": [
+     [
+      "vigenere P=kryptos Q=kryptos",
+      3,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      16,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      24,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      2,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      10,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      23,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.375870892182627e-20,
+    "expected_false_consistent_digit": 6.588565974320328e-24,
+    "binomial_familywise_for_best_mod26": 1.6469718761747256
+   },
+   "9": {
+    "c": 15,
+    "best_excess_mod26": 4,
+    "best_excess_digit": 2,
+    "argbest_mod26": [
+     [
+      "vigenere P=kryptos Q=standard",
+      17,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=standard",
+      23,
+      "P1"
+     ],
+     [
+      "beaufort P=kryptos Q=standard",
+      3,
+      "P1"
+     ],
+     [
+      "beaufort P=kryptos Q=standard",
+      9,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=standard",
+      3,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=standard",
+      9,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 3.57726431967483e-19,
+    "expected_false_consistent_digit": 6.58856597432033e-23,
+    "binomial_familywise_for_best_mod26": 1.2738341303514045
+   },
+   "10": {
+    "c": 14,
+    "best_excess_mod26": 3,
+    "best_excess_digit": 2,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=standard",
+      15,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      11,
+      "P1"
+     ],
+     [
+      "vigenere P=kryptos Q=standard",
+      5,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=standard",
+      21,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 9.300887231154558e-18,
+    "expected_false_consistent_digit": 6.588565974320329e-22,
+    "binomial_familywise_for_best_mod26": 9.035099243476482
+   },
+   "11": {
+    "c": 13,
+    "best_excess_mod26": 3,
+    "best_excess_digit": 2,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=kryptos",
+      8,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=kryptos",
+      22,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      8,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      16,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      20,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      22,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=kryptos",
+      4,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=kryptos",
+      18,
+      "P1"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      4,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=kryptos",
+      18,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 2.4182306801001854e-16,
+    "expected_false_consistent_digit": 6.58856597432033e-21,
+    "binomial_familywise_for_best_mod26": 7.3054458754086085
+   },
+   "12": {
+    "c": 12,
+    "best_excess_mod26": 3,
+    "best_excess_digit": 1,
+    "argbest_mod26": [
+     [
+      "beaufort P=standard Q=kryptos",
+      4,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      9,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      22,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 6.287399768260481e-15,
+    "expected_false_consistent_digit": 6.588565974320329e-20,
+    "binomial_familywise_for_best_mod26": 5.783350911508878
+   },
+   "13": {
+    "c": 11,
+    "best_excess_mod26": 3,
+    "best_excess_digit": 0,
+    "argbest_mod26": [
+     [
+      "beaufort P=standard Q=standard",
+      2,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      4,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      6,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      8,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      10,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      12,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      14,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      16,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      18,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      20,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.6347239397477253e-13,
+    "expected_false_consistent_digit": 6.588565974320331e-19,
+    "binomial_familywise_for_best_mod26": 4.464201942795779
+   },
+   "14": {
+    "c": 11,
+    "best_excess_mod26": 4,
+    "best_excess_digit": 0,
+    "argbest_mod26": [
+     [
+      "vigenere P=kryptos Q=kryptos",
+      11,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=kryptos Q=kryptos",
+      15,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.6347239397477253e-13,
+    "expected_false_consistent_digit": 6.588565974320331e-19,
+    "binomial_familywise_for_best_mod26": 0.34845716041091046
+   },
+   "15": {
+    "c": 9,
+    "best_excess_mod26": 3,
+    "best_excess_digit": -1,
+    "argbest_mod26": [
+     [
+      "beaufort P=kryptos Q=standard",
+      5,
+      "P1"
+     ],
+     [
+      "beaufort P=kryptos Q=standard",
+      9,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.1050733832694622e-10,
+    "expected_false_consistent_digit": 6.588565974320331e-17,
+    "binomial_familywise_for_best_mod26": 2.407826186069666
+   },
+   "16": {
+    "c": 8,
+    "best_excess_mod26": 3,
+    "best_excess_digit": -1,
+    "argbest_mod26": [
+     [
+      "beaufort P=kryptos Q=kryptos",
+      10,
+      "P1"
+     ],
+     [
+      "beaufort P=kryptos Q=kryptos",
+      12,
+      "P2"
+     ],
+     [
+      "beaufort P=kryptos Q=kryptos",
+      25,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 2.8731907965006016e-09,
+    "expected_false_consistent_digit": 6.588565974320331e-16,
+    "binomial_familywise_for_best_mod26": 1.652404927975307
+   },
+   "17": {
+    "c": 7,
+    "best_excess_mod26": 2,
+    "best_excess_digit": -1,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=standard",
+      5,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      11,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      6,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      11,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      19,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      24,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      15,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      21,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      9,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      10,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 7.470296070901564e-08,
+    "expected_false_consistent_digit": 6.588565974320331e-15,
+    "binomial_familywise_for_best_mod26": 16.38311946081531
+   },
+   "18": {
+    "c": 7,
+    "best_excess_mod26": 2,
+    "best_excess_digit": -2,
+    "argbest_mod26": [
+     [
+      "beaufort P=standard Q=standard",
+      10,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      11,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      23,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      24,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      6,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      9,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      19,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=kryptos",
+      22,
+      "P2"
+     ],
+     [
+      "beaufort P=kryptos Q=standard",
+      4,
+      "P2"
+     ],
+     [
+      "beaufort P=kryptos Q=standard",
+      7,
+      "P1"
+     ]
+    ],
+    "expected_false_consistent_mod26": 7.470296070901564e-08,
+    "expected_false_consistent_digit": 6.588565974320331e-15,
+    "binomial_familywise_for_best_mod26": 16.38311946081531
+   },
+   "19": {
+    "c": 9,
+    "best_excess_mod26": 2,
+    "best_excess_digit": -1,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=standard",
+      8,
+      "P2"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      9,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      13,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      13,
+      "P2"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      21,
+      "P2"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      22,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      4,
+      "P2"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      11,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      13,
+      "P1"
+     ],
+     [
+      "beaufort P=standard Q=standard",
+      13,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.1050733832694622e-10,
+    "expected_false_consistent_digit": 6.588565974320331e-17,
+    "binomial_familywise_for_best_mod26": 26.68922376767407
+   },
+   "20": {
+    "c": 11,
+    "best_excess_mod26": 2,
+    "best_excess_digit": 0,
+    "argbest_mod26": [
+     [
+      "vigenere P=standard Q=standard",
+      4,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      8,
+      "P2"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      17,
+      "P1"
+     ],
+     [
+      "vigenere P=standard Q=standard",
+      21,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      5,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      9,
+      "P1"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      18,
+      "P2"
+     ],
+     [
+      "variant-beaufort P=standard Q=standard",
+      22,
+      "P1"
+     ],
+     [
+      "vigenere P=kryptos Q=standard",
+      7,
+      "P2"
+     ],
+     [
+      "vigenere P=kryptos Q=standard",
+      9,
+      "P2"
+     ]
+    ],
+    "expected_false_consistent_mod26": 1.6347239397477253e-13,
+    "expected_false_consistent_digit": 6.588565974320331e-19,
+    "binomial_familywise_for_best_mod26": 38.76207512933635
+   }
+  },
+  "expected_false_consistent_total_mod26": 1.5250062384726345e-07,
+  "expected_false_consistent_total_digit": 1.3969809641640001e-14,
+  "F15_covered_flags_P2_std_std_and_kry_kry": [
+   {
+    "L": 2,
+    "s": 1,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 2,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 3,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 4,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 5,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 6,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 7,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 8,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 9,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 10,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 11,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 12,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 2
+   },
+   {
+    "L": 2,
+    "s": 14,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 15,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 16,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 17,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 18,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 19,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 20,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 21,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 22,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 23,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 24,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 2,
+    "s": 25,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 3,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 6
+   },
+   {
+    "L": 4,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 4
+   },
+   {
+    "L": 5,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 10
+   },
+   {
+    "L": 6,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 6
+   },
+   {
+    "L": 7,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 14
+   },
+   {
+    "L": 8,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 8
+   },
+   {
+    "L": 9,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 18
+   },
+   {
+    "L": 10,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 10
+   },
+   {
+    "L": 11,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 22
+   },
+   {
+    "L": 12,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 12
+   },
+   {
+    "L": 13,
+    "s": 1,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 2,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 3,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 4,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 5,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 6,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 7,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 8,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 9,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 10,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 11,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 12,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 14,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 15,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 16,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 17,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 18,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 19,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 20,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 21,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 22,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 23,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 13,
+    "s": 24,
+    "rule": "P2",
+    "key_period": 13
+   },
+   {
+    "L": 13,
+    "s": 25,
+    "rule": "P2",
+    "key_period": 26
+   },
+   {
+    "L": 14,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 14
+   },
+   {
+    "L": 16,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 16
+   },
+   {
+    "L": 18,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 18
+   },
+   {
+    "L": 20,
+    "s": 13,
+    "rule": "P2",
+    "key_period": 20
+   }
+  ],
+  "shuffle_null_200": {
+   "2": {
+    "k4": 5,
+    "null_mean": 5.095,
+    "null_max": 8,
+    "frac_null_ge_k4": 0.9
+   },
+   "3": {
+    "k4": 5,
+    "null_mean": 5.1,
+    "null_max": 7,
+    "frac_null_ge_k4": 0.9
+   },
+   "4": {
+    "k4": 5,
+    "null_mean": 5.1,
+    "null_max": 6,
+    "frac_null_ge_k4": 0.9
+   },
+   "5": {
+    "k4": 5,
+    "null_mean": 4.88,
+    "null_max": 6,
+    "frac_null_ge_k4": 0.765
+   },
+   "6": {
+    "k4": 5,
+    "null_mean": 4.66,
+    "null_max": 7,
+    "frac_null_ge_k4": 0.55
+   },
+   "7": {
+    "k4": 6,
+    "null_mean": 4.53,
+    "null_max": 7,
+    "frac_null_ge_k4": 0.055
+   },
+   "8": {
+    "k4": 4,
+    "null_mean": 4.12,
+    "null_max": 6,
+    "frac_null_ge_k4": 0.9
+   },
+   "9": {
+    "k4": 4,
+    "null_mean": 3.82,
+    "null_max": 6,
+    "frac_null_ge_k4": 0.665
+   },
+   "10": {
+    "k4": 3,
+    "null_mean": 3.515,
+    "null_max": 6,
+    "frac_null_ge_k4": 0.99
+   },
+   "11": {
+    "k4": 3,
+    "null_mean": 3.22,
+    "null_max": 5,
+    "frac_null_ge_k4": 0.955
+   },
+   "12": {
+    "k4": 3,
+    "null_mean": 3.03,
+    "null_max": 4,
+    "frac_null_ge_k4": 0.88
+   },
+   "13": {
+    "k4": 3,
+    "null_mean": 2.84,
+    "null_max": 5,
+    "frac_null_ge_k4": 0.725
+   },
+   "14": {
+    "k4": 4,
+    "null_mean": 2.92,
+    "null_max": 5,
+    "frac_null_ge_k4": 0.135
+   },
+   "15": {
+    "k4": 3,
+    "null_mean": 2.615,
+    "null_max": 4,
+    "frac_null_ge_k4": 0.565
+   },
+   "16": {
+    "k4": 3,
+    "null_mean": 2.43,
+    "null_max": 4,
+    "frac_null_ge_k4": 0.42
+   },
+   "17": {
+    "k4": 2,
+    "null_mean": 2.18,
+    "null_max": 4,
+    "frac_null_ge_k4": 0.96
+   },
+   "18": {
+    "k4": 2,
+    "null_mean": 2.055,
+    "null_max": 4,
+    "frac_null_ge_k4": 0.905
+   },
+   "19": {
+    "k4": 2,
+    "null_mean": 2.29,
+    "null_max": 4,
+    "frac_null_ge_k4": 0.99
+   },
+   "20": {
+    "k4": 2,
+    "null_mean": 2.605,
+    "null_max": 4,
+    "frac_null_ge_k4": 1.0
+   }
+  }
+ },
+ "B_specific": {
+  "configs": 78000,
+  "best": 7,
+  "hist": [
+   30510,
+   29173,
+   13300,
+   3983,
+   884,
+   131,
+   18,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best_configs": [
+   {
+    "material": "M1_K2_coord_digits",
+    "phase": 6,
+    "s": 23,
+    "rule": "P1",
+    "tableau": "variant-beaufort P=standard Q=standard",
+    "tableau_index": 2,
+    "score": 7
+   }
+  ],
+  "full_score_configs": [],
+  "chance": {
+   "configs": 78000,
+   "best": 7,
+   "P_bin_ge_best": 2.4144647598856852e-05,
+   "familywise_expected": 1.8832825127108344,
+   "expected_full_false_matches": 8.565135766616423e-30
+  }
+ },
+ "configs_tested": 100800
+}

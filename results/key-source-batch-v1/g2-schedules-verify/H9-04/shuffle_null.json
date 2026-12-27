@@ -1,0 +1,12 @@
+{
+ "shuffles": 100,
+ "survivors_24": 0,
+ "best_hist": {
+  "6": 5,
+  "7": 54,
+  "8": 35,
+  "9": 6
+ },
+ "k4_familywise_expected_at_11": 1.338798989673443,
+ "full_match_expectation": 3.444415816446253e-25
+}

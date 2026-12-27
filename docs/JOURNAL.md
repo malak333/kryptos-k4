@@ -7,6 +7,26 @@ Routine runs that repeat an earlier result do not get an entry.
 The earlier long-form log (96 entries, 2026-05-20 through 2026-06-01) is
 `experiments/PROGRESS_LOG.md` at git tag `pre-slimdown`.
 
+## 2026-12-27: Key-source batch v1 (F23)
+
+- Preregistered 22 specific hypotheses (H9-01 to H9-22) in
+  `experiments/key-source-batch/`. Five agents each proposed from one angle
+  without looking at anchor fits, and a critic removed overlaps with F15–F22.
+  The file was committed before scoring.
+- Scored the 18 that need no download first. Every control recovered a planted key
+  at 24/24, and every independent verifier confirmed its group. No
+  configuration reproduces the anchors, and every best partial is at chance.
+  Results are in `results/key-source-batch-v1/`.
+- Deviation: the H9-22 inscription wording was checked on cia.gov after
+  scoring, not before. It matches the registered letters, so the result is
+  unchanged (addendum in the preregistration).
+- After the owner approved the downloads, pinned the corpora by SHA-256
+  (`008b465`) and scored H9-18, H9-20 and H9-21. All negative: 27 routes
+  combined with the v1 running-key corpora (best 11/24, 0.24 expected), German
+  prose (0 of 8,103 tableaux compatible), and acrostic keys (best 7/24).
+- Open: H9-19. Its registered *Neues Deutschland* facsimile on ZEFYS needs a
+  login.
+
 ## 2026-11-05: Every Quagmire cell decided (F22)
 
 - The last undecided cell, Quagmire III Vigenère period 24, has a one-line
