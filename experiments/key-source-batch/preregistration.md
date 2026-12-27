@@ -523,3 +523,24 @@ whose letters match I1 and I3 exactly:
 
 I2 is I1 plus the registered `JOHNVIIIXXXII`; the lobby carving gives the
 citation as "John 8:32". The H9-22 result is unchanged.
+
+## Addendum (2026-12-27, before scoring H9-18, H9-20, H9-21): corpus files
+
+Downloaded 2026-12-27 with the owner's approval. The files are not
+committed; each is pinned here before it is scored.
+
+| File | Source | Letters | SHA-256 |
+| --- | --- | ---: | --- |
+| `kryptos-1383311672.wiki` | English Wikipedia "Kryptos", revision 1383311672 (2026-11-02; the revision live on 2026-11-04), `action=raw` | n/a | MediaWiki SHA-1 `8fd7ca7ae2187faa34925a36cd323d388848988e` |
+| `k1k3-plain.txt`, `k1k3-cipher.txt`, `tableau.txt` | Extracted from that revision | 769, 768, 871 | Match the v1 running-key preregistration exactly |
+| `carter-v1.txt` | archive.org `in.ernet.dli.2015.77344`, `_djvu.txt` (425,324 bytes) | 282,392 | `355086705f8d02be7f49efcb41f4652deaab74a3b438d8e3bf20e2fb6e0a6e9b`, matching v1 |
+| `*-reversed.txt` | Letters only, reversed | same | k1k3-plain and k1k3-cipher match v1. tableau and carter-v1 differ in file bytes from the v1 hashes, but `running-key` gives output identical to the archived `results/running-key/corpus-v1` JSON (every offset, every configuration), so the letter streams are the same |
+| `german-v1.txt` (H9-20) | Project Gutenberg ebook #5323, Fontane, *Effi Briest* (German), `pg5323.txt`, raw SHA-256 `fc2cc841038004b845426452f808e6537045604d66d2878c7007a8909e9240df` | 477,573 | `feb2c22041ce9d8d2f6f34e3f5dd19dc17f3d4235ac283ce6a4547ae4dec626f` |
+
+For `german-v1.txt`: text between the `*** START` and `*** END` markers;
+Ä/Ö/Ü to AE/OE/UE and ß to SS, then A–Z only. The few French accented letters
+(à â ç è é ô) are dropped by the A–Z filter.
+
+H9-19 is not scored. Its registered source, the *Neues Deutschland*
+1989-11-10 facsimile on ZEFYS DDR-Presse, redirects to a login page, and the
+registration forbids wording from memory or an unnamed source.
