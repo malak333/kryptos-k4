@@ -1,0 +1,497 @@
+{
+ "registered plant": {
+  "my_found": true,
+  "my_full": 4,
+  "one_anchor_changed": 23,
+  "scorer_full": [
+   [
+    "INTERPRETATIT",
+    "reversed",
+    "E-kept-107",
+    "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    5
+   ],
+   [
+    "INTERPRETATIT",
+    "reversed",
+    "E-kept-106",
+    "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    5
+   ],
+   [
+    "INTERPRETATIU",
+    "reversed",
+    "E-kept-107",
+    "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    5
+   ],
+   [
+    "INTERPRETATIU",
+    "reversed",
+    "E-kept-106",
+    "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    5
+   ]
+  ]
+ },
+ "extra plant stripped cyclic wrap": {
+  "my_found": true,
+  "my_full": 2,
+  "one_anchor_changed": 23,
+  "scorer_full": [
+   [
+    "INTERPRETATIT",
+    "forward",
+    "stripped-81",
+    "standard variant-beaufort pt=standard ct=standard",
+    70
+   ],
+   [
+    "INTERPRETATIU",
+    "forward",
+    "stripped-81",
+    "standard variant-beaufort pt=standard ct=standard",
+    70
+   ]
+  ]
+ },
+ "extra plant E106 last offset": {
+  "my_found": true,
+  "my_full": 2,
+  "one_anchor_changed": 23,
+  "scorer_full": [
+   [
+    "INTERPRETATIT",
+    "reversed",
+    "E-kept-106",
+    "standard vigenere pt=standard ct=standard",
+    9
+   ],
+   [
+    "INTERPRETATIU",
+    "reversed",
+    "E-kept-106",
+    "standard vigenere pt=standard ct=standard",
+    9
+   ]
+  ]
+ },
+ "primary": {
+  "configs": 1224,
+  "hist": [
+   480,
+   479,
+   203,
+   46,
+   12,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 5,
+  "n_best": 4,
+  "best_rows": [
+   {
+    "order_index": 0,
+    "order": [
+     "L1",
+     "L2",
+     "L3",
+     "L4",
+     "L5",
+     "L6",
+     "L7"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": false,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 33,
+    "matches": 5
+   },
+   {
+    "order_index": 0,
+    "order": [
+     "L1",
+     "L2",
+     "L3",
+     "L4",
+     "L5",
+     "L6",
+     "L7"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": false,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "var",
+    "offset": 22,
+    "matches": 5
+   },
+   {
+    "order_index": 0,
+    "order": [
+     "L1",
+     "L2",
+     "L3",
+     "L4",
+     "L5",
+     "L6",
+     "L7"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": false,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 33,
+    "matches": 5
+   },
+   {
+    "order_index": 0,
+    "order": [
+     "L1",
+     "L2",
+     "L3",
+     "L4",
+     "L5",
+     "L6",
+     "L7"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": false,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "var",
+    "offset": 22,
+    "matches": 5
+   }
+  ],
+  "full": [],
+  "fwe": 2.3711194600889947
+ },
+ "secondary": {
+  "configs": 12337920,
+  "hist": [
+   5032982,
+   4684044,
+   1960025,
+   538117,
+   103961,
+   16923,
+   1726,
+   128,
+   14,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 8,
+  "n_best": 14,
+  "best_rows": [
+   {
+    "order_index": 462,
+    "order": [
+     "L1",
+     "L5",
+     "L7",
+     "L3",
+     "L2",
+     "L4",
+     "L6"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 13,
+    "matches": 8
+   },
+   {
+    "order_index": 462,
+    "order": [
+     "L1",
+     "L5",
+     "L7",
+     "L3",
+     "L2",
+     "L4",
+     "L6"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 13,
+    "matches": 8
+   },
+   {
+    "order_index": 1035,
+    "order": [
+     "L2",
+     "L4",
+     "L6",
+     "L1",
+     "L5",
+     "L7",
+     "L3"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 47,
+    "matches": 8
+   },
+   {
+    "order_index": 1035,
+    "order": [
+     "L2",
+     "L4",
+     "L6",
+     "L1",
+     "L5",
+     "L7",
+     "L3"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 47,
+    "matches": 8
+   },
+   {
+    "order_index": 1596,
+    "order": [
+     "L3",
+     "L2",
+     "L4",
+     "L6",
+     "L1",
+     "L5",
+     "L7"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 59,
+    "matches": 8
+   },
+   {
+    "order_index": 1596,
+    "order": [
+     "L3",
+     "L2",
+     "L4",
+     "L6",
+     "L1",
+     "L5",
+     "L7"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 59,
+    "matches": 8
+   },
+   {
+    "order_index": 2657,
+    "order": [
+     "L4",
+     "L6",
+     "L1",
+     "L5",
+     "L7",
+     "L3",
+     "L2"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 27,
+    "matches": 8
+   },
+   {
+    "order_index": 2657,
+    "order": [
+     "L4",
+     "L6",
+     "L1",
+     "L5",
+     "L7",
+     "L3",
+     "L2"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 27,
+    "matches": 8
+   },
+   {
+    "order_index": 3537,
+    "order": [
+     "L5",
+     "L7",
+     "L3",
+     "L2",
+     "L4",
+     "L6",
+     "L1"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 76,
+    "matches": 8
+   },
+   {
+    "order_index": 3537,
+    "order": [
+     "L5",
+     "L7",
+     "L3",
+     "L2",
+     "L4",
+     "L6",
+     "L1"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 76,
+    "matches": 8
+   },
+   {
+    "order_index": 3692,
+    "order": [
+     "L6",
+     "L1",
+     "L5",
+     "L7",
+     "L3",
+     "L2",
+     "L4"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 16,
+    "matches": 8
+   },
+   {
+    "order_index": 3692,
+    "order": [
+     "L6",
+     "L1",
+     "L5",
+     "L7",
+     "L3",
+     "L2",
+     "L4"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 16,
+    "matches": 8
+   },
+   {
+    "order_index": 4594,
+    "order": [
+     "L7",
+     "L3",
+     "L2",
+     "L4",
+     "L6",
+     "L1",
+     "L5"
+    ],
+    "spelling": "INTERPRETATIT",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 61,
+    "matches": 8
+   },
+   {
+    "order_index": 4594,
+    "order": [
+     "L7",
+     "L3",
+     "L2",
+     "L4",
+     "L6",
+     "L1",
+     "L5"
+    ],
+    "spelling": "INTERPRETATIU",
+    "reversed": true,
+    "mode": "S81",
+    "alpha": "KRYPTOS",
+    "sign": "vig",
+    "offset": 61,
+    "matches": 8
+   }
+  ],
+  "full": [],
+  "fwe": 24.953990550211415
+ },
+ "agree_with_scorer": {
+  "primary_hist": true,
+  "secondary_hist": true
+ }
+}

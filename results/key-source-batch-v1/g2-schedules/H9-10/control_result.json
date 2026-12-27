@@ -1,0 +1,53 @@
+{
+ "plants": [
+  {
+   "variant": "a",
+   "planted_key": [
+    23,
+    15,
+    21,
+    0,
+    13,
+    4
+   ],
+   "cell_c": 18,
+   "plant_survives": true,
+   "recovered_key_matches": true,
+   "survivors_in_cell_Treg": [
+    "vigenere pt=kryptos ct=kryptos",
+    "variant-beaufort pt=kryptos ct=kryptos"
+   ],
+   "G_cell_solvable": true
+  },
+  {
+   "variant": "b",
+   "planted_key": [
+    18,
+    4,
+    9,
+    17,
+    12,
+    16
+   ],
+   "cell_c": 18,
+   "plant_survives": true,
+   "recovered_key_matches": true,
+   "survivors_in_cell_Treg": [
+    "vigenere pt=kryptos ct=kryptos",
+    "variant-beaufort pt=kryptos ct=kryptos"
+   ],
+   "G_cell_solvable": true
+  }
+ ],
+ "null_draws": {
+  "draws": 1000,
+  "observed_survivors": {
+   "decidable": 0,
+   "undecidable": 9563824
+  },
+  "expected_survivors": {
+   "decidable": 0.7785060326664036,
+   "undecidable": 9534233.497194607
+  }
+ }
+}

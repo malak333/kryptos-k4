@@ -1,0 +1,474 @@
+{
+ "material_agreement_with_scorer": {
+  "dec_pi": {
+   "compared": 50001,
+   "first_mismatch": null
+  },
+  "b26_pi": {
+   "compared": 10151,
+   "first_mismatch": null
+  },
+  "dec_e": {
+   "compared": 50001,
+   "first_mismatch": null
+  },
+  "b26_e": {
+   "compared": 10151,
+   "first_mismatch": null
+  },
+  "dec_sqrt2": {
+   "compared": 50001,
+   "first_mismatch": null
+  },
+  "b26_sqrt2": {
+   "compared": 10151,
+   "first_mismatch": null
+  },
+  "dec_phi": {
+   "compared": 50001,
+   "first_mismatch": null
+  },
+  "b26_phi": {
+   "compared": 10151,
+   "first_mismatch": null
+  }
+ },
+ "configs": 2400000,
+ "k4_hist": [
+  946726,
+  898722,
+  408217,
+  117969,
+  24074,
+  3755,
+  484,
+  52,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "k4_best": 8,
+ "k4_best_hits": [
+  [
+   "sqrt2",
+   "b26",
+   null,
+   5053,
+   [
+    "STD",
+    "KRY",
+    "vig"
+   ]
+  ]
+ ],
+ "min_stream_len": 6416,
+ "hist_equals_scorer": true,
+ "familywise_expected": 4.854106471796494,
+ "controls": [
+  {
+   "plant": [
+    "pi",
+    "g1",
+    null,
+    1234,
+    [
+     "KRY",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "e",
+    "b26",
+    null,
+    777,
+    [
+     "STD",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "g1",
+    null,
+    9999,
+    [
+     "STD",
+     "STD",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "e",
+    "g2",
+    1,
+    4999,
+    [
+     "STD",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "sqrt2",
+    "g3",
+    0,
+    4999,
+    [
+     "STD",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "phi",
+    "g4",
+    1,
+    4999,
+    [
+     "STD",
+     "KRY",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "phi",
+    "b26",
+    null,
+    9999,
+    [
+     "STD",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "sqrt2",
+    "g1",
+    null,
+    0,
+    [
+     "STD",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "b26",
+    null,
+    0,
+    [
+     "KRY",
+     "STD",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "e",
+    "g3",
+    1,
+    0,
+    [
+     "KRY",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "g4",
+    0,
+    2718,
+    [
+     "KRY",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "e",
+    "g2",
+    0,
+    0,
+    [
+     "KRY",
+     "KRY",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "e",
+    "b26",
+    null,
+    6799,
+    [
+     "STD",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "g2",
+    1,
+    3209,
+    [
+     "KRY",
+     "STD",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "phi",
+    "g1",
+    null,
+    7007,
+    [
+     "STD",
+     "KRY",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "e",
+    "g1",
+    null,
+    901,
+    [
+     "STD",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "g4",
+    0,
+    2494,
+    [
+     "STD",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "g3",
+    1,
+    511,
+    [
+     "STD",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "sqrt2",
+    "g3",
+    1,
+    1365,
+    [
+     "STD",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "phi",
+    "g4",
+    1,
+    2477,
+    [
+     "STD",
+     "STD",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "sqrt2",
+    "g2",
+    0,
+    260,
+    [
+     "KRY",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "sqrt2",
+    "g2",
+    0,
+    2517,
+    [
+     "STD",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "sqrt2",
+    "g1",
+    null,
+    4845,
+    [
+     "STD",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  },
+  {
+   "plant": [
+    "pi",
+    "b26",
+    null,
+    8136,
+    [
+     "STD",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_recovers_24": true,
+   "scorer_n_24_hits": 1
+  }
+ ],
+ "all_controls_pass": true,
+ "b26_backconv_err": {
+  "pi": 4.779841189310999e-15,
+  "e": 6.0233629959224825e-15,
+  "sqrt2": 2.371142506188494e-15,
+  "phi": 6.46545821858166e-15
+ }
+}

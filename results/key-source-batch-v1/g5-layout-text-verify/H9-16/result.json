@@ -1,0 +1,342 @@
+{
+ "n_perms": 13,
+ "perms": [
+  "dbl-cw(2,2)",
+  "dbl-cw(2,2)-inv",
+  "dbl-cw(2,7)",
+  "dbl-cw(2,7)-inv",
+  "dbl-cw(2,14)",
+  "dbl-cw(2,14)-inv",
+  "dbl-cw(2,49)",
+  "dbl-cw(7,7)",
+  "dbl-cw(7,7)-inv",
+  "rot-cw(14)",
+  "rot-cw(14)-inv",
+  "rot-cw(49)",
+  "rot-cw(49)-inv"
+ ],
+ "perm_sets_equal": true,
+ "k3_my_rotation_hits": [
+  [
+   "cw",
+   4,
+   48
+  ],
+  [
+   "cw",
+   8,
+   24
+  ],
+  [
+   "cw",
+   12,
+   16
+  ],
+  [
+   "cw",
+   16,
+   12
+  ],
+  [
+   "cw",
+   24,
+   8
+  ],
+  [
+   "cw",
+   48,
+   4
+  ],
+  [
+   "ccw",
+   4,
+   48
+  ],
+  [
+   "ccw",
+   8,
+   24
+  ],
+  [
+   "ccw",
+   12,
+   16
+  ],
+  [
+   "ccw",
+   16,
+   12
+  ],
+  [
+   "ccw",
+   24,
+   8
+  ],
+  [
+   "ccw",
+   48,
+   4
+  ]
+ ],
+ "plants": [
+  {
+   "label": "registered",
+   "perm": "dbl-cw(2,49)",
+   "order": "A",
+   "alpha": "KRYPTOS",
+   "sign": "vig",
+   "p": 5,
+   "mine": [
+    19,
+    0
+   ],
+   "scorer": [
+    19,
+    0
+   ]
+  },
+  {
+   "label": "regB",
+   "perm": "dbl-cw(2,49)",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "vig",
+   "p": 5,
+   "mine": [
+    19,
+    0
+   ],
+   "scorer": [
+    19,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,2)",
+   "perm": "dbl-cw(2,2)",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "vig",
+   "p": 1,
+   "mine": [
+    23,
+    0
+   ],
+   "scorer": [
+    23,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,2)-inv",
+   "perm": "dbl-cw(2,2)-inv",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "beau",
+   "p": 6,
+   "mine": [
+    18,
+    0
+   ],
+   "scorer": [
+    18,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,7)",
+   "perm": "dbl-cw(2,7)",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "var",
+   "p": 11,
+   "mine": [
+    13,
+    0
+   ],
+   "scorer": [
+    13,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,7)-inv",
+   "perm": "dbl-cw(2,7)-inv",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "vig",
+   "p": 4,
+   "mine": [
+    20,
+    0
+   ],
+   "scorer": [
+    20,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,14)",
+   "perm": "dbl-cw(2,14)",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "beau",
+   "p": 9,
+   "mine": [
+    15,
+    0
+   ],
+   "scorer": [
+    15,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,14)-inv",
+   "perm": "dbl-cw(2,14)-inv",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "var",
+   "p": 2,
+   "mine": [
+    22,
+    0
+   ],
+   "scorer": [
+    22,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(2,49)",
+   "perm": "dbl-cw(2,49)",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "vig",
+   "p": 7,
+   "mine": [
+    17,
+    0
+   ],
+   "scorer": [
+    17,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(7,7)",
+   "perm": "dbl-cw(7,7)",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "beau",
+   "p": 12,
+   "mine": [
+    13,
+    0
+   ],
+   "scorer": [
+    13,
+    0
+   ]
+  },
+  {
+   "label": "dbl-cw(7,7)-inv",
+   "perm": "dbl-cw(7,7)-inv",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "var",
+   "p": 5,
+   "mine": [
+    19,
+    0
+   ],
+   "scorer": [
+    19,
+    0
+   ]
+  },
+  {
+   "label": "rot-cw(14)",
+   "perm": "rot-cw(14)",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "vig",
+   "p": 10,
+   "mine": [
+    14,
+    0
+   ],
+   "scorer": [
+    14,
+    0
+   ]
+  },
+  {
+   "label": "rot-cw(14)-inv",
+   "perm": "rot-cw(14)-inv",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "beau",
+   "p": 3,
+   "mine": [
+    21,
+    0
+   ],
+   "scorer": [
+    21,
+    0
+   ]
+  },
+  {
+   "label": "rot-cw(49)",
+   "perm": "rot-cw(49)",
+   "order": "B",
+   "alpha": "KRYPTOS",
+   "sign": "var",
+   "p": 8,
+   "mine": [
+    16,
+    0
+   ],
+   "scorer": [
+    16,
+    0
+   ]
+  },
+  {
+   "label": "rot-cw(49)-inv",
+   "perm": "rot-cw(49)-inv",
+   "order": "A",
+   "alpha": "ABCDEFG",
+   "sign": "vig",
+   "p": 1,
+   "mine": [
+    23,
+    0
+   ],
+   "scorer": [
+    23,
+    0
+   ]
+  }
+ ],
+ "k4": {
+  "configs": 1872,
+  "survivors": [],
+  "min_failures": 9,
+  "best": [
+   {
+    "perm": "rot-cw(14)",
+    "order": "B",
+    "alpha": "KRYPTOS",
+    "sign": "beau",
+    "period": 12,
+    "checks": 12,
+    "failures": 9,
+    "best_fit": 15
+   }
+  ],
+  "max_best_fit": 15,
+  "expected_false": 1.3926256981711042e-15
+ }
+}

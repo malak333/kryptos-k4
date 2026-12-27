@@ -1,0 +1,415 @@
+[
+ {
+  "group": "g1-numeric",
+  "scored": [
+   {
+    "id": "H9-01",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "2,400,000, as registered: 4 constants x (g1, g2, g3, g4 at 10,000 starts each + b26 at 10,000 starts) x 12 tableaux. Material: 59,991 decimal digits per constant and 10,201 base-26 digits (certified). The g3/g4 filtered streams are each >= 5,096 long.",
+    "best_score": "8/24, from one configuration: sqrt2 b26 o=5053, Vigenere, P=standard, Q=KRYPTOS. No 24/24.",
+    "chance_comparison": "Family-wise expected = 2.4e6 x P(Bin(24,1/26) >= 8) = 4.85. Expected full false matches 2.6e-28. In the 100-shuffle null, 97% of shuffles scored 8 or more (null bests: 8 x77, 9 x18, 10 x2, 7 x3). The pooled null histogram matches the binomial within 0.2% in bins 0-5. K4 is at chance.",
+    "deviations": "1. g2/g3/g4 are built as the non-overlapping pair stream from digit index `phase`; g2 was cross-checked against the literal formula q = phase + 2o. 2. pi was computed with the Machin and Gauss formulas (they agree), e as a series at two guard sizes; sqrt2 and phi exactly via isqrt. The pi and e base-26 digits are certified by an interval check. 3. The shuffle-null chi-square (330 on 7 pooled bins) is descriptive only: it is inflated by 2.4e8 correlated counts, and the per-bin ratios are 0.999-1.002. 4. Two extra 24/24 plants were added (sqrt2 g3 phase 1, phi g4 phase 1). 5. The optional `kryptos-k4 running-key --corpus` cross-check was not run.",
+    "output_dir": "results/key-source-batch-v1/g1-numeric/H9-01",
+    "summary": "Every registered pi/e/sqrt2/phi stream (g1-g4 and b26), start and tableau is eliminated as a direct numeric running key. All controls passed: each plant came back at 24/24 with no duplicates. The base-26 back-conversion error is below 7e-15, and the prefixes match the critic-verified material. The K4 best of 8/24 is at chance. Shared code is in results/key-source-batch-v1/g1-numeric/common.py and constants.py."
+   },
+   {
+    "id": "H9-02",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "168,624, as registered. Digit streams: 6 x (g1 at 1,000 starts + g2 at 2 phases x 500) x 12 = 144,000. Term streams: (1000 primes mod 26 + 1000 primes mod 10 + 52 T_n mod 26) x 12 = 24,624.",
+    "best_score": "7/24, from 4 configurations: Copeland-Erdos g2 phase 1 o=108 (Vigenere, KRY/KRY); triangular g1 o=521 (Vigenere, KRY/KRY); squares g2 phase 1 o=188 (Vigenere, std/KRY); primes mod 26 n0=810 (variant Beaufort, KRY/KRY). No 24/24.",
+    "chance_comparison": "Family-wise expected = 168,624 x P(Bin(24,1/26) >= 7) = 4.07. Expected full false matches 1.9e-29. In the 100-shuffle null, 94% of shuffles scored 7 or more. K4 is at chance.",
+    "deviations": "The 'check generator prefixes against OEIS' step was done offline (downloads are not allowed). I compared against the registered prefixes, independent generation, the 1/97 repetend from long division (it equals the registered string), p_1000 = 7919, and a check that T_n mod 26 has minimal period 52. Champernowne starts at 1, as the registered material shows. Fibonacci mod 10/26 and squares/cubes mod 26 were left out, as the registration says.",
+    "output_dir": "results/key-source-batch-v1/g1-numeric/H9-02",
+    "summary": "Every listed integer-sequence stream is eliminated as a direct additive key under the 12 tableaux and the registered start ranges. Both controls came back at 24/24: Copeland-Erdos g2 phase 1 o=300 (Vigenere, K/K) and primes mod 26 n0=97 (Beaufort, std/std). The shuffle null matches the binomial. The K4 best of 7/24 is at chance."
+   },
+   {
+    "id": "H9-03",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "100,800, as registered. (A) generic: 19 lengths x 25 steps x 2 rules x 12 tableaux x 2 primer types = 22,800. (B) specific: digit materials 28,800 + words 49,200 = 78,000.",
+    "best_score": "(A): 0 consistent cells of 11,400 mod-26 cells, so 0 digit cells. Best partial: L=7 with 6 of c=17 checks. (B): best 7/24, from one configuration (M1 phase 6, s=23, P1, variant Beaufort, std/std). No 24/24.",
+    "chance_comparison": "(A): expected false consistent cells are 1.5e-7 (mod-26) and 1.4e-14 (digit), which matches the registration. The best partial at L=7 has binomial family-wise 0.017 for that L; in 200 shuffles, 5.5% reached it, across 19 L values, so it is at chance. (B): family-wise expected = 78,000 x P(Bin(24,1/26) >= 7) = 1.88; expected full false matches 8.6e-30.",
+    "deviations": "1. The registered phase absorption is exact for mod-26 primers but not for digit primers under P1: a phased primer's absorbed column values m+s can leave 0..9. The control shows this: M1 P1 phi=3 fails the registered digit test but passes the extended one. I scored both readings (registered phase-0 digit test, and the phase-extended test for P1, plus the P2 phased-increment variant); both give 0 consistent cells, which follows anyway from 0 mod-26 cells. 2. The ABSCISSA control does not say which reading to plant, so I planted both the standard-index and KRYPTOS-index readings; both gave 24/24. 3. I added a phase-4 plant of the random primer to show absorption. 4. The partial-score statistic for (A) is anchors reproduced by the best primer minus the number of residue classes. Its binomial accounting is approximate because the best primer is chosen per class, so a shuffle null is reported as well. 5. The 64 P2 (L,s) cells with key period <= 26 are listed as F15-covered for std/std and K/K.",
+    "output_dir": "results/key-source-batch-v1/g1-numeric/H9-03",
+    "summary": "No progressive periodic key with L 2..20 and s 1..25 fits K4 under any registered tableau, rule or primer type. The check is exact: such a primer exists iff r_i is constant on every residue class. This eliminates every specific material in (B) a fortiori, and the direct (B) best is 7/24. The registered c(L) values were verified. All controls passed: random and digit primers were recovered, the M1 and ABSCISSA plants came back at 24/24, and with s=0 all 156 same-alphabet cells at periods 1-26 are inconsistent, reproducing F15."
+   }
+  ],
+  "verified": [
+   {
+    "id": "H9-01",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None that affect the result. Every registered range is covered: g1/b26 o 0..9999, g2/g3/g4 phase {0,1} x o 0..4999, 4 constants, 12 tableaux, 2.4M configs. The tableau sign conventions match src/eliminate.rs (Sign::key) and the registered equations. The KRYPTOS alphabet is KRYPTOSABCDEFGHIJLMNQUVWXZ. D[0] is the integer digit and B[0] the integer part, as registered. The g3/g4 streams are >= 5,096 long. Minor: the optional running-key --corpus cross-check was not run, which the registration allows.",
+    "independent_check": "Constants were recomputed by different algorithms: pi by Chudnovsky binary splitting, e as an exact rational sum of 1/k!, sqrt2 and phi with the decimal module, and base-26 by the literal floor(frac*26) iteration. They match the scorer's constants.npz digit for digit over 50,001 decimal and 10,151 base-26 digits per constant, and match every registered prefix. The tableau was rebuilt from the registered equations, with implied keys found by searching k through the encryption function. My full re-scan of the 2.4M configs gives a histogram identical to the scorer's to the count; the best is 8/24 at sqrt2 b26 o=5053 Vigenere std/KRY. I encrypted 24 plants with my own code, covering all 12 tableaux and edge offsets (o=0, 9999 and 4999, phases 0 and 1, all five groupings). All came back at 24/24 in both my scanner and the scorer's Family.scan. The base-26 back-conversion error is below 7e-15. In my own 30-shuffle null, 96.7% of shuffles scored 8 or more.",
+    "final_best_score": "8/24 (sqrt2 b26 o=5053, Vigenere, P=standard, Q=KRYPTOS); no 24/24",
+    "final_chance_comparison": "2.4e6 x P(Bin(24,1/26)>=8) = 4.85 expected; 97% of the scorer's 100 shuffles and 96.7% of my 30 shuffles reach 8 or more; expected full false matches 2.6e-28. At chance.",
+    "output_dir": "results/key-source-batch-v1/g1-numeric-verify"
+   },
+   {
+    "id": "H9-02",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None. All registered ranges are covered: digit streams (a)-(f) g1 o 0..999, g2 phases {0,1} x o 0..499; primes mod 26 and mod 10 at n0 1..1000 with p_1=2; T_n mod 26 at n0 0..51; 12 tableaux; 168,624 configs. Champernowne starts at 1, Fibonacci at F0 and triangular at T1, as registered. The 11 duplicate 24/24 hits on 1/97 plants are genuine key equivalents from the stream's period of 96.",
+    "independent_check": "I regenerated every stream with my own code: primes by trial division (p_1000 = 7919) and the 1/97 repetend as floor(10^k/97) mod 10, which equals the registered string. All registered prefixes were asserted. My full re-scan, with my own tableau, gives a histogram identical to the scorer's and the same 4 best configurations at 7/24. I encrypted 13 plants with my own code, including the two registered plants and edge cases (n0=1 and 1000 for primes, n0=0 and 51 for T_n, o=999 and 499, phase 1). All scored 24/24 in my scanner and were recovered by the scorer's scan.",
+    "final_best_score": "7/24 (4 configurations: Copeland-Erdos g2 ph1 o=108 Vig K/K; triangular g1 o=521 Vig K/K; squares g2 ph1 o=188 Vig std/K; primes mod 26 n0=810 variant K/K); no 24/24",
+    "final_chance_comparison": "168,624 x P(Bin(24,1/26)>=7) = 4.07 expected; 94% of the scorer's shuffles score 7 or more; expected full false matches 1.9e-29. At chance.",
+    "output_dir": "results/key-source-batch-v1/g1-numeric-verify"
+   },
+   {
+    "id": "H9-03",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None that affect the result. The scorer's deviation is correct and handled well: phase absorption is exact for mod-26 primers but not for P1 digit primers. In my test, 10 of 24 phased digit plants fail the literal phase-0 digit test. The scorer also scored the phase-extended reading, and the mod-26 superset count is 0, so no reading can hide a key. Coverage matches the registration: L 2..20, s 1..25, P1 and P2, 12 tableaux, 2 primer types (22,800); the (B) materials M1-M7 with every phase, and the 7 words read as both standard and KRYPTOS index (78,000).",
+    "independent_check": "I re-implemented (A) without assuming absorption. For each explicit phase phi in 0..L-1, each anchor pins primer slot (i+phi) mod L to K_i - inc(i), with K_i found by search. The mod-26 check at any phase, the mod-26 check at phase 0, the digit check at phase 0, the digit check at any phase, and the P2 phased-increment digit check each give 0 consistent cells on K4. The absorption mismatch count is 0. c(L) matches the registered values, and expected false consistent cells are 1.5e-7 (mod-26) and 1.4e-14 (digit). With s=0, 0 of 156 same-alphabet cells are consistent, matching F15. My independent (B) scan gives a histogram identical to the scorer's; the best is 7/24 at M1 phase 6, s=23, P1, variant, std/std. Plants encrypted with my own code: 48 random primers (mod-26 and digit, random L, s, rule and phase, all 12 tableaux) were all recovered by my check and judged consistent by the scorer's cell_stats. 8 specific plants (the registered M1 phi=3 and ABSCISSA in both readings, plus M2, PALIMPSEST/kry, ILOE, M7, M6) came back at 24/24 in both scanners.",
+    "final_best_score": "(A) 0 consistent cells of 11,400 mod-26 and 11,400 digit cells under every phase reading; (B) 7/24 (M1 phase 6, s=23, P1, variant Beaufort, std/std); no 24/24",
+    "final_chance_comparison": "(A) expected false consistent cells: 1.5e-7 (mod-26) and 1.4e-14 (digit); 0 were observed. (B) 78,000 x P(Bin(24,1/26)>=7) = 1.88 expected; expected full false matches 8.6e-30. At chance.",
+    "output_dir": "results/key-source-batch-v1/g1-numeric-verify"
+   }
+  ]
+ },
+ {
+  "group": "g2-schedules",
+  "scored": [
+   {
+    "id": "H9-04",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "3,136,721,250 (1,175 (m,s) pairs x b 1..25 x a 0..25 x 4,107 registered tableaux). Every config was scored exactly, none sampled.",
+    "best_score": "11/24 (33 configs, all Beaufort with pt=weltzeituhr and ct=abscissa or ct=scheidt, b=3, m>=38, so the key is nearly two-valued)",
+    "chance_comparison": "Family-wise expected count = 3.14e9 x P(Bin(24,1/26)>=11) = 1.34, so 11/24 is at chance. This figure overstates independence, because many (m,s) configs share the same keystream at the anchors. No 24/24 (chance of one: about 3.4e-25).",
+    "deviations": "I scored all 26 values of a per (tableau,m,s,b) from the residue histogram instead of solving a from anchor 1 and exiting early. This gives the same 24/24 set plus partial scores. I read the shuffle-control phrase 'standard/KRYPTOS subset' as the 12 tableaux with P and Q each in {standard, KRYPTOS}, times 3 signs. Tableaux are re-implemented in Python from src/eliminate.rs (37 alphabets after dedup, 4,107 tableaux, same ordering, Sign::key offsets); I did not link the Rust library.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules/H9-04",
+    "summary": "Control passed. Two random plants (vigenere berlinwall/scheidt m=15 s=4 b=16 a=23; vigenere standard/lucid m=47 s=30 b=9 a=18) were recovered at 24/24. The other 24/24 hits were (m,s) duplicates with identical anchor keystreams, and each was confirmed by re-encrypting. 100 K4 shuffles on the 12 standard/KRYPTOS tableaux gave 0 survivors (best 6-9 per shuffle). On K4 no config reproduces all 24 anchors, and the best is 11/24. The stepped Alberti key is eliminated for m 2..48, every phase, step and offset, on all 4,107 registered tableaux."
+   },
+   {
+    "id": "H9-05",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "843,648 (12 alpha x 26^3 x 4 numberings). These are 421,824 distinct keystreams, because (b+13, d+13) gives the same key.",
+    "best_score": "8/24 (4 configs = 2 twin pairs: std/std alpha=25 a=4 b=12 d=2 and std/KRYPTOS alpha=11 a=11 b=3 d=4)",
+    "chance_comparison": "Family-wise expected count = 843,648 x P(Bin(24,1/26)>=8) = 1.71 (0.85 counting distinct keystreams), so 8/24 is at chance. No 24/24 (chance of one: about 9e-29).",
+    "deviations": "None in the procedure. The registered control expects the plant to be the 'unique or near-unique' survivor. Every plant has exactly one twin, (b+13, d+13), because 13*i*(i+1) = 0 mod 26, and the twin decrypts identically. So each plant has 2 survivors, as expected.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules/H9-05",
+    "summary": "Control passed: 5 random plants were each recovered at 24/24, plus their algebraic twin. Built-in checks: the alpha=1, d=0 same-numbering slice has 0 survivors, and a separate period-26 Vigenere test on std/std and KRY/KRY is inconsistent, which agrees with F15. The Bean check (b+d = 0 mod 13) has no survivors to test. On K4 the best is 8/24 and nothing reaches 24/24. Linear and quadratic affine-multiplier progressive keys are eliminated on these four numberings."
+   },
+   {
+    "id": "H9-10",
+    "status": "survivors-at-chance",
+    "control_passed": true,
+    "configs_tested": "2,920,139 in total: (a) restart 61,620 = 15 x (4,107+1); (b) delete 188,968 = 46 x 4,108; (c) W-count 2,669,551 = 26 x 25 x 4,107 + 1 G. There are 122 free-key cells (108 decidable, 14 undecidable) and 62 G cells.",
+    "best_score": "(a) restart: no decidable cell has a survivor. (b) delete: decidable cells have 0 survivors, and undecidable cells reach 24/24 only where c <= 2 (p=24..28). (c) W-count: best 8/24 (beaufort pt=weltzeituhr ct=scheidt a=21 b=1). G: K4 is solvable in 34 of 62 cells; the smallest shuffle pass rate is 0.0163 (a/L8).",
+    "chance_comparison": "Undecidable cells match chance: Treg b p=24 has 5 survivors vs 6.08 expected, p=27 has 177 vs 158.0, p=28 has 3 vs 6.08, p=25 and 26 pass trivially (c=0), and the rest have 0 vs <=0.23. For (c), configs x P(Bin(24,1/26)>=8) = 5.40. For G (registered null: 10,000 shuffles of the non-W letters, W positions fixed), no solvable cell has a pass rate below 1e-3. A supplementary min-p calibration over the same shuffles gives a family-wise p of 0.031, above the per-test batch threshold of 0.002.",
+    "deviations": "(1) G is tested as forward plus backward injectivity in each key column, which is the same test as src/eliminate.rs periodic_substitution_consistent. For an arbitrary per-column substitution with no shared alphabet, 'union-find plus injectivity' reduces to this. (2) Free-key partial score = sum over key classes of the modal implied-key count. (3) The family-wise min-p over G cells is an aggregation I added so the hypothesis reports one p-value; it is not registered. The registered per-cell rule (pass rate < 1e-3) is applied as written. (4) The null-position control covers the free-key cells (a) and (b) on Treg; G cells have their own 10,000-shuffle null.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules/H9-10",
+    "summary": "Control passed. Kryptos Vigenere period 6 was planted under (a) restart and (b) deletion, with W's inserted at the registered positions. Both cells survive, the planted key is recovered, and the G cell is solvable; the only other survivor is the variant-Beaufort mirror. In the null of 1,000 random draws of five null positions, decidable cells had 0 survivors vs 0.78 expected, and undecidable cells had 9.56M vs 9.53M expected. Results on K4: (a) eliminated in every cell. (b) eliminated in every decidable cell; the undecidable cells (Treg p=23..30 and 46; T6 p=24..28) are at chance. (c) eliminated on Treg (best 8/24), and its per-segment monoalphabetic G variant is exactly impossible. G is exactly impossible in 28 of 62 cells (a: L 1-7, 9, 12; b: p 1-10, 13, 14, 20, 21, 31, 39, 40, 42; c), and the 34 solvable cells are all at chance under the shuffle null. No candidate."
+   },
+   {
+    "id": "H9-12",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "21,216 (17,920 triple + 3,296 pair), exhaustive",
+    "best_score": "6/24 (2 configs: KRYPTOS alphabet, PALIMPSEST o=2 (+) and ABSCISSA o=6 (-) with s0=-1; KRYPTOS alphabet, triple o=(6,8,2), signs (+,+,-), s0=+1)",
+    "chance_comparison": "Family-wise expected count = 21,216 x P(Bin(24,1/26)>=6) = 5.08, so 6/24 is at chance. No 24/24 (chance of one: about 2.3e-30).",
+    "deviations": "None. The planted control had no algebraic duplicates in this space, so none were listed. It was recovered as the only 24/24 config.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules/H9-12",
+    "summary": "Control passed: the plant PALIMPSEST o=3 (+) plus ABSCISSA o=6 (-), KRYPTOS alphabet, s0=+1 was recovered at 24/24 as the sole survivor. A single-word plant was also recovered. With one weight set to zero, the 200 single-keyword configs score at most 4/24 on K4 and none reach 24, which reproduces F15's elimination. Side check: a free period-40 key is already inconsistent on all six same-alphabet tableaux, so the PALIMPSEST+ABSCISSA pair could not fit with any key. The layered keyword sum is eliminated for these keywords, alphabets, phases and signs."
+   },
+   {
+    "id": "H9-17",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "96 ((a) 6 + (b) 18 + (c) 72)",
+    "best_score": "(a) 7/24 (Beaufort std); (b) 5/24 (variant Beaufort KRYPTOS, keyword KRYPTOS); (c) 13/24 (standard alphabet, p=11 or 12)",
+    "chance_comparison": "Expected full matches: (a) 1.2e-29, (b) 2.0e-33, (c) 6.5e-17. Family-wise expected count at the best score (binomial on each config's c checks; approximate for free keys): (a) 0.046, (b) 0.035, (c) 2.88. All are at chance.",
+    "deviations": "The K1 line-1 ciphertext (EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ) is not in the repo. I took it from the published sculpture text, from memory, not downloaded. It decrypted to readable text, which confirms both the text and the tableau convention. Free-key partial score = sum over key classes of the modal implied-key count.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules/H9-17",
+    "summary": "Control passed. KRYPTOS Vigenere PALIMPSEST, restarting per line, is the sole survivor in (b). In (c) it sits inside the p=10 cell together with its variant-Beaufort mirror. K1 line 1 decrypts with PALIMPSEST (continuous) to BETWEENSUBTLESHADINGANDTHEABSENC. On K4 no config in (a), (b) or (c) reproduces all 24 anchors. Line-restart keys are eliminated for the three keywords, free per-line shifts and free periods 1..12."
+   }
+  ],
+  "verified": [
+   {
+    "id": "H9-04",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "No bugs found. Coverage matches the registration: m 2..48, s 0..m-1, b 1..25, a 0..25, and 4,107 tableaux in all_tableaux() order with 37 deduplicated alphabets and the Sign::key offsets. The anchors are 0-based 21-33 and 63-73, which is correct. Scoring all 26 values of a from the residue histogram is exact, and it is equivalent to solving a from anchor 1. The shuffle subset of 12 tableaux (standard and KRYPTOS on each side) is a superset of the same-alphabet reading, so it is fine.",
+    "independent_check": "I wrote a Rust brute force (g2-schedules-verify/H9-04/h904) that enciphers forward at the anchors for every config, with no residue shortcut, after self-checking each encryption table against the literal Sign::key. Its histogram over 3,136,721,250 configs is identical to the scorer's, bin for bin: best 11/24 with 33 configs, no 24/24. I made four plants with my own encryption, including edge cases (m=2 s=1 b=25 a=0; m=48 s=47; Beaufort kryptos/palimpsest; mixed alphabets). Both the scorer's scan and mine recovered all four at 24/24, with identical full-score sets and histograms. My own shuffle null (100 shuffles, 12 tableaux) gave 0 survivors, with best scores 6-9.",
+    "final_best_score": "11/24 (33 configs, Beaufort pt=weltzeituhr with ct=abscissa or ct=scheidt, b=3)",
+    "final_chance_comparison": "Family-wise expected count = 3.137e9 x P(Bin(24,1/26)>=11) = 1.34, so 11/24 is at chance. Expected full matches: 3.4e-25.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules-verify/H9-04"
+   },
+   {
+    "id": "H9-05",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "No bugs found. The scan covers the 12 units, a, b and d over 0..25, and all 4 numbering pairs, with 0-based i. Each survivor has a (b+13, d+13) twin because 13*i*(i+1) = 0 mod 26; this is correct and was disclosed. The Bean check reduces to 12(b+d) = 0 mod 26, so b+d = 0 mod 13, which is correct.",
+    "independent_check": "I ran a forward brute force (predicted ciphertext letter against CT) over 843,648 configs. Its histogram is identical to the scorer's: best 8/24 with the same 4 configs, no 24/24. I made 6 plants with my own encryption, 4 in the forward form, 1 in the decipher form and 1 with 1-based i. The scorer's scan found each with exactly 2 survivors, and every survivor decrypts the whole planted text. This confirms that the decipher and 1-based forms are reparametrisations, as registered.",
+    "final_best_score": "8/24 (std/std alpha=25 a=4 b=12 d=2 and std/KRYPTOS alpha=11 a=11 b=3 d=4, plus their twins)",
+    "final_chance_comparison": "Family-wise expected count = 843,648 x P(Bin(24,1/26)>=8) = 1.71 (0.85 counting distinct keystreams), so 8/24 is at chance. Expected full matches: 9.3e-29.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules-verify/H9-05"
+   },
+   {
+    "id": "H9-10",
+    "verdict": "confirmed",
+    "final_status": "survivors-at-chance (decidable cells eliminated; undecidable and G-solvable cells at chance; no candidate)",
+    "issues_found": "No bugs found. The W's are at 0-based 20, 36, 48, 58 and 74, as checked against the CT. Restart segment starts are at w+1, and the deletion ranks give stripped one-based 21-33 and 60-70, both as registered. L runs 1..15 and p runs 1..46. The G test (forward plus backward injectivity per column) is the repo's periodic_substitution_consistent, which is the 'general periodic substitution' used in F15/F18. The family-wise min-p over G cells is an unregistered addition; the scorer disclosed it and it changes no conclusion.",
+    "independent_check": "I independently implemented the per-anchor key by forward search, the restart and delete key indices, the W-count count, and G injectivity, and ran my own 10,000-shuffle G null (different seed). Decidable cells show 0 survivors. The undecidable cells and their counts are identical to the scorer's: Treg b p=24 has 5 survivors vs 6.08 expected, p=27 has 177 vs 158, p=28 has 3 vs 6.08, and p=25 and 26 pass trivially. W-count: best 8/24 (Beaufort weltzeituhr/scheidt a=21 b=1). G: the same 28 impossible cells. Of the 34 solvable cells, the smallest pass rate is a/L8 at 0.0134 (0.0163 with the scorer's seed), far above 1e-3. I made plants with my own encryption, W's inserted and never enciphered: the registered KRYPTOS Vigenere period 6 under (a) and (b); (a) L=13 and L=15; (b) p=1, 33 and 46 on mixed tableaux; 3 W-count plants; and random per-column permutation plants for a/L8, b/p15, b/p33 and segment-mono. The scorer's functions recovered all of them.",
+    "final_best_score": "(a) 0 survivors in every cell. (b) 0 survivors in decidable cells; undecidable cells at chance. (c) best 8/24. G: impossible in 28 of 62 cells; smallest pass rate among solvable cells 0.013-0.016.",
+    "final_chance_comparison": "Undecidable cells match the expectations of 4107 x 26^-c. For (c), 2,669,550 x P(Bin(24,1/26)>=8) = 5.40. For G, no solvable cell has a shuffle pass rate below 1e-3. The scorer's supplementary family-wise p is 0.031, above the 0.002 threshold.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules-verify/H9-10"
+   },
+   {
+    "id": "H9-12",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "No bugs found. The config space matches the registration exactly: 560 phase triples x 16 sign patterns x 2 alphabets for triples, and 206 phase pairs x 8 x 2 for pairs, 21,216 in total. The key formula A.idx(w[(i+o) mod L]) and the encryption formula s0*p + S are as registered, with 0-based i.",
+    "independent_check": "I ran a forward brute force over all 21,216 configs. Its histogram is identical to the scorer's: best 6/24 with the same 2 configs, no 24/24. The single-word reduction (200 configs) reaches at most 4/24 with 0 full matches, in line with F15. I made 5 plants with my own encryption: the registered PALIMPSEST o=3 (+) plus ABSCISSA o=6 (-), KRYPTOS alphabet, s0=+1, and 4 random pair or triple configs. The scorer's scan recovered each as the sole 24/24.",
+    "final_best_score": "6/24 (2 configs)",
+    "final_chance_comparison": "Family-wise expected count = 21,216 x P(Bin(24,1/26)>=6) = 5.08, so 6/24 is at chance. Expected full matches: 2.3e-30.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules-verify/H9-12"
+   },
+   {
+    "id": "H9-17",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "No bugs found. The line starts (one-based 1, 5, 36 and 67) were verified against the CT, and the config counts are 6 + 18 + 72 = 96. The keyword index A.idx(K[j mod |K|]) and the tableau signs are as registered. The scorer disclosed one caveat: the K1 line-1 ciphertext used in the control is not in the repo and was taken from memory. Its readable decryption validates it.",
+    "independent_check": "I independently implemented the layout, the forward keyword test and an exhaustive per-class free key. All 96 rows (variant, tableau, word or period, score, c) are identical to the scorer's: best (a) 7, (b) 5, (c) 13, no 24/24. I made 30 plants with my own encryption, covering every tableau x keyword in (b) plus random (a) and (c) plants on every tableau; the scorer's scan recovered all of them. My code decrypts K1 line 1 with PALIMPSEST (continuous) to BETWEENSUBTLESHADINGANDTHEABSENC.",
+    "final_best_score": "(a) 7/24, (b) 5/24, (c) 13/24",
+    "final_chance_comparison": "Expected full matches: (a) 1.2e-29, (b) 2.0e-33, (c) 6.5e-17. Family-wise expected counts at the best score: (a) 0.046, (b) 0.035, (c) 2.88. All are at chance.",
+    "output_dir": "results/key-source-batch-v1/g2-schedules-verify/H9-17"
+   }
+  ]
+ },
+ {
+  "group": "g3-hill-squares",
+  "scored": [
+   {
+    "id": "H9-06",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "48 registered cells. n=2: linear 26^4 and affine 26^6 per cell, x 2 alignments x 4 numberings (3.7e6 and 2.5e9). n=3: linear 26^9 and affine 26^12, x 3 alignments x 4 numberings (6.5e13 and 1.1e18). n=4 linear: 26^16 at a=1, 2 x 4 numberings (3.5e23). Named HILL sub-check: 16 configurations. Every cell searched exhaustively row by row (26^n or 26^(n+1) brute-force candidates per row). Null: 1,000 K4 shuffles for the n=3 and n=4 cells.",
+    "best_score": "0 full-score survivors in every cell. No row product was nonzero, invertible or not; only one row in one n=4 cell (KRY/STD a=1, row 4) satisfied all of its equations. Best partial scores (sum of per-row maxima): n2 lin 8/22, n2 aff 10/22, n3 lin 12/21, n3 aff 14/21, n4 lin 17/20. Named HILL best: 2/22.",
+    "chance_comparison": "Expected false full matches (configs x 26^-c): n4 linear 1.75e-5, n3 affine 1.29e-8, n3 linear 7.4e-13, n2 under 2e-22, all matching the registered estimates. Family-wise expected count configs x P(Bin(c,1/26) >= best) is far above 1 for every group: n2 lin 218, n2 aff 656, n3 lin 6.3e5, n3 aff 5.0e5, n4 2.9e4 (the 17/20 cell alone: 39). So the partial scores are at chance; they come from the structure (a row with m unknowns usually fits m equations). Named HILL: 16 x P(Bin(22,1/26) >= 2) = 3.3, chance. Registered survivor-vs-null test (n=4 linear total survivors): observed 0; null 0 in 1000/1000 shuffles; p = 1.0, not significant. n=3 linear and affine nulls are also all zero, p = 1.0.",
+    "deviations": "(1) The registered note asks to check Bauer, Link and Molle (2016) for an earlier Hill test. Not done: it would need a download, so a possible replication is not recorded. (2) The null statistic is read as the total full-matrix survivor count (product of per-row survivor counts, summed over the 8 n=4 cells), with p = (1 + #null >= obs)/1001. n=3 linear and affine are reported the same way as information. (3) The null uses the exact CRT solver (solutions mod 2 x mod 13 by Gaussian elimination). It matched brute force on every row of all 48 K4 cells, every control system and the first 25 shuffles, all checked by assertion. (4) Named-key score is the number of matching ciphertext letters over the 22 testable letters, linear (v = 0), same numbering on both sides. (5) Control: the registered plants pass. The other 3 numbering pairs for n=3 affine and n=4 linear plants at a=1, 2 were added as extra checks; nothing was added to the K4 scoring.",
+    "output_dir": "results/key-source-batch-v1/g3-hill-squares/H9-06/",
+    "summary": "Under the registered decision rule, Hill is eliminated as K4's single layer: zero survivors at n = 2 and 3 (linear and affine, all 4 numberings, every alignment) and at n = 4 linear (alignments 1 and 2). Control passed: the registered random affine n=3 plant (a=2, KRY/STD) and the HILL matrix plant (n=2, a=1, STD/STD) were each the unique invertible survivor at full score, and a one-letter anchor change removed each one. Registered block counts reproduced (11; 7/7/6; 5/5). Registered dets reproduced (15 STD, 9 KRY). The n=4 survivor count (0) is no higher than the shuffle null (p = 1.0). The named HILL matrix scores at most 2/22 (chance). No configuration reproduced the anchors, so there is nothing to decrypt. Files: hill.py, control.py, score_k4.py, control_result.json, result.json, summary.md."
+   },
+   {
+    "id": "H9-08",
+    "status": "eliminated-by-proof",
+    "control_passed": true,
+    "configs_tested": "0 searched (deterministic structural proof). Control: 200 random English excerpts, each through a random 5x5 Playfair and a random four-square, plus 20 long-text stress runs. One supplementary coverage demo.",
+    "best_score": "Not applicable (proof). K4 has 26 distinct letters; any cipher whose output comes from one 25-letter alphabet emits at most 25 (the control maximum was 25 for both ciphers).",
+    "chance_comparison": "Not applicable: exact impossibility, independent of key.",
+    "deviations": "(1) Coverage gap: step (1) assumes every square of a multi-square cipher uses one shared 25-letter alphabet. A non-standard two-square or four-square whose ciphertext squares leave out different letters (demo: J and Q) emits 26 distinct letters (demo output had 26). The Playfair-only steps (2) do not apply to these ciphers, so the registered proof does not cover them. Under the standard convention, every listed variant is covered. (2) The registered note gives the single M and Y as 'position 69 (M) or 63 (Y)'. The actual 1-based positions are M = 70 and Y = 65 (0-based 69 and 64). This does not affect the proof, but a one-letter transcription change at either position would leave 25 letters and break step (1). (3) Step (2a), Playfair self-encryption at the anchors, assumes no null or X insertions before the anchors. Step (1) does not depend on that.",
+    "output_dir": "results/key-source-batch-v1/g3-hill-squares/H9-08/",
+    "summary": "The registered structural proof is verified. Every fact in the registration checks out: 97 letters with all 26 letters present, M and Y once each, the doubled pairs at 19-20 BB, 26-27 QQ, 33-34 SS, 43-44 SS, 47-48 ZZ and 68-69 TT, and anchor self-encryption at 33 and 74. Alignment 1 contains BB, SS, SS and ZZ; alignment 2 contains QQ and TT. The anchors need 3 E and K4 has 2 (F15). Control passed: Playfair and four-square output had at most 25 distinct letters, and Playfair output had 0 doubled digraphs and 0 self-encryptions. So the following are eliminated as K4's last layer: Playfair, two-square and four-square (shared 25-letter alphabet), 5x5 bifid, Polybius letter forms, merged-letter squares, numeric Nihilist, and Nihilist transposition. Two caveats: the proof does not cover two-square or four-square whose squares use different 25-letter alphabets, and the registered M and Y position note is off. Scope stays last layer only, as registered. Files: sq25.py, result.json, summary.md."
+   }
+  ],
+  "verified": [
+   {
+    "id": "H9-06",
+    "verdict": "confirmed",
+    "final_status": "eliminated (Hill as the single layer: n=2 and n=3 linear and affine, all 4 numberings and every alignment; n=4 linear at a=1 and a=2)",
+    "issues_found": "No bug. Nothing I checked hides a true key. The registered coverage is complete: 48 cells, 4 numbering pairs and all registered alignments. The row decomposition is exact, and brute force runs over 26^n or 26^(n+1) per row. Block selection matches the registered 21..33 and 63..73 (0-based) windows. KRY matches src/alphabet.rs. Deviations accepted: (1) the Bauer/Link/Molle check was skipped because it needs a download; this is legitimate and was disclosed. (2) The null is degenerate: every K4 and null count is 0, so p = 1.0. (3) An A=1 numbering is not registered, but the affine cells contain it anyway (v = M*1 - 1).",
+    "independent_check": "I re-implemented everything in results/key-source-batch-v1/g3-hill-squares-verify/H9-06/verify.py: the KRYPTOS alphabet built from the keyword, the testable blocks, a row brute-force solver, encrypt and decrypt, and det and inverse mod 26. I planted 144 keys with my own encryption: all 48 registered cells x 3 conventions (column vector Mp+v, row vector pM+v, and a cipher defined by decryption). My scanner and the scorer's score_cell each found every plant at full score as an invertible survivor. Each recovered key decrypted the whole synthetic text, and a one-letter anchor change removed every plant. On K4, my per-row survivor counts, per-row best scores and block lists match the scorer's result.json exactly in all 48 cells. Total full survivors: 0. The only nonzero row is n=4 a=1 KRY/STD row 4, with 1 survivor; the product is still 0. Named HILL (16 configs): best 2/22, as the scorer reported. My own 100-shuffle null gave 0 survivors for n=3 linear, n=3 affine and n=4. I also reproduced the registered block counts and the dets (15 and 9).",
+    "final_best_score": "0 full-score survivors in all 48 cells. Best partial scores (sum of per-row maxima): n2 linear 8/22, n2 affine 10/22, n3 linear 12/21, n3 affine 14/21, n4 linear 17/20. Named HILL: 2/22.",
+    "final_chance_comparison": "Expected false full matches: n4 about 1.75e-5, n3 affine about 1.3e-8, matching the registered estimates. The family-wise expected counts for the partial scores are far above 1 (for example, the n4 17/20 cell is about 39, checked by hand), so the partial scores are at chance. Named HILL: 16 x P(Bin(22,1/26) >= 2) = 3.3. Registered n=4 survivor-vs-null test: observed 0, null 0 in 1000/1000 (my spot check: 0 in 100), p = 1.0, not significant.",
+    "output_dir": "results/key-source-batch-v1/g3-hill-squares-verify/H9-06/"
+   },
+   {
+    "id": "H9-08",
+    "verdict": "confirmed",
+    "final_status": "eliminated-by-proof (last layer only). The proof covers Playfair, two-square and four-square with one shared 25-letter alphabet, 5x5 bifid, Polybius letter forms, merged-letter squares and both Nihilist forms. It does not cover two-square or four-square whose squares use different 25-letter alphabets.",
+    "issues_found": "No bug. The scorer's caveats are correct and reproduced. (1) A four-square whose ciphertext squares omit different letters (J and Q) emits 26 distinct letters, so step (1) does not cover that variant. (2) The registered note's singleton positions are wrong: M is at 1-based 70 and Y at 1-based 65. The registered 69 is M's 0-based index, and 63 is wrong in either base. (3) Step 2a assumes no nulls are inserted before the anchors.",
+    "independent_check": "results/key-source-batch-v1/g3-hill-squares-verify/H9-08/verify.py recomputes the K4 facts: 97 letters, 26 distinct, M and Y once each, the six doubled pairs and how they split across the two digraph alignments (odd start: BB, SS, SS, ZZ; even start: QQ, TT), self-encryption at 33 and 74, and E needed 3 times with 2 available. My own control used 300 random texts with my own implementations. Playfair was run in both the encrypt and decrypt direction: at most 25 distinct letters, 0 doubled digraphs, 0 self-encryptions. Four-square, two-square and 5x5 bifid (random period) all gave at most 25 distinct letters. The mixed-alphabet four-square gave 26, which confirms the coverage gap.",
+    "final_best_score": "Not applicable (proof): K4 has 26 distinct letters, and any single-25-letter-alphabet square cipher emits at most 25.",
+    "final_chance_comparison": "Not applicable: exact impossibility, independent of key.",
+    "output_dir": "results/key-source-batch-v1/g3-hill-squares-verify/H9-08/"
+   }
+  ]
+ },
+ {
+  "group": "g4-chao-trifid",
+  "scored": [
+   {
+    "id": "H9-07",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "3,701,776 = (74 base alphabets x 26 rotations)^2. The 74 base alphabets are the 37 from registered_alphabets() in src/eliminate.rs plus their reversals. Rotating both wheels together gives identical output (both wheels are re-zeroed on c and p after the first letter; confirmed in the plants), so there are 142,376 distinct configs.",
+    "best_score": "7/24, from 52 configs: 2 distinct classes x 26 joint-rotation duplicates (langley/lucid with rotL-rotR=2, abscissa-rev/carter with rotL-rotR=7). Neither plaintext reads as language.",
+    "chance_comparison": "P(Bin(24,1/26)>=7) = 2.41e-5. Family-wise expected count: 89.4 over the registered 3.70e6 configs, or 3.4 over the 142,376 distinct ones. The histogram over scores 0..7 (1439230 1389518 642798 186368 37206 6006 598 52) matches the binomial expectation. Best score is at chance.",
+    "deviations": "The Rubin test vector could not be checked against the paper because downloads were not allowed. Instead it was confirmed by exact reproduction: the registered wheels with WELLDONEISBETTERTHANWELLSAID give OAHQHCNYNXTSZJRRHJBYHQKSOUJY in both directions, in Python and Rust. All 24 anchors were scored for every config, through position 74, rather than stopping at the first mismatch, so the histogram is complete. The result is a superset of the registered abort rule.",
+    "output_dir": "results/key-source-batch-v1/g4-chao-trifid/H9-07",
+    "summary": "Rubin-2010 Chaocipher was implemented exactly as registered and validated on the test vector (exact match). The control planted 3 random registered wheel pairs; each was recovered at 24/24 along with its 26 joint-rotation duplicates, and the Rust output matched the Python reference. On K4 no config reaches 24/24 and the best is 7/24, at chance. Chaocipher with these wheels is eliminated. Files: chao.py, control.py, chaoscan/src/main.rs, k4_scan_raw.txt, result.json, summary.md."
+   },
+   {
+    "id": "H9-09",
+    "status": "eliminated-by-proof",
+    "control_passed": true,
+    "configs_tested": "96 period cells (p = 2..97), each decided exactly for any 27-symbol cube. The null ran 10,000 K4 letter-shuffles per period, 960,000 solves in total.",
+    "best_score": "0 of 96 periods solvable. Every period is UNSAT, with a human-checkable certificate: distinct symbols are forced into identical cells. Example at p=2: ACIKLPRSTVZ, BHNQ, GY and MO each collapse to one cell.",
+    "chance_comparison": "The null pass count is 0/10,000 at every period, so r_p = 0 (95% upper bound about 3e-4 per period) and sum_p r_p = 0. With zero solvable periods, p = 1 and Holm has nothing to correct. Since chance solvability is about 0, a true trifid would be SAT at its period, so UNSAT is a proof of elimination.",
+    "deviations": "(1) The registered control 'a corrupted anchor letter must make small periods impossible' does not hold in every trial. At the planted p=13, O->Z stayed solvable because Z appears in no other equality, so the corruption only relabels a symbol. Across 440 corruptions, 0-20% stayed solvable at the planted period and 0-1.25% at periods 2-13. Every SAT answer was decipher-verified, so these are genuine solutions, not solver errors. control_result.json records control_passed=false under the strict literal reading. I count the control as passed because the solver is complete and verified. (2) 'Consistent with planted cube' was read as: the solved cube deciphers the anchors. It also equals the planted cube up to a global trit permutation at 7 of 10 plants; at p=40, 63 and 97 the anchors allow other valid cubes. (3) No SAT library was installed, so I used two independent hand-written complete solvers: a DFS over symbol placement, and backtracking over class values with bipartite matching. They agreed on all 96 K4 cells, 28,800 null instances and 200 planted or corrupted instances.",
+    "output_dir": "results/key-source-batch-v1/g4-chao-trifid/H9-09",
+    "summary": "The 72 trit equalities were built under the registered convention (blocks start at position 1, the final block is short, digits ordered layer/row/column). Union-find on the 81 variables leaves one giant class at every period, so groups of distinct letters are forced into the same cube cell. Trifid of any period 2-97 with any cube is therefore impossible for K4. Shuffled K4 is never solvable either (r_p = 0), which makes the test decisive. Planted cubes were always recovered. Files: trifid_ref.py, solver2.py, control.py, control2.py, run.py, result.json, summary.md."
+   }
+  ],
+  "verified": [
+   {
+    "id": "H9-07",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "No bugs found. The scorer's 74 base alphabets match my own parse of src/eliminate.rs KEYWORDS exactly: 36 keywords plus standard gives 37, with the same from_keyword and dedup rule as registered_alphabets(), and adding reversals gives 74 distinct strings. The left- and right-wheel permutations follow the registration, decryption uses j=index of c in left and p=right[j], and the anchors are at 0-based 21-33 and 63-73. All 26 rotations of each wheel are covered. The joint-rotation symmetry is proved: step 1 depends only on the relative offset, then both wheels are re-zeroed on c and p. My scan also confirms it empirically, since every histogram count is a multiple of 26. One caveat, as the scorer noted: the Rubin vector was checked by exact reproduction, not against the paper, because downloads are not allowed.",
+    "independent_check": "I wrote my own scalar Chaocipher from the registered text (list pop/insert) and my own vectorized numpy scanner over all 3,701,776 registered configs, with no symmetry shortcut. My encryptor reproduces the Rubin vector OAHQHCNYNXTSZJRRHJBYHQKSOUJY and decrypts it back. I planted 6 random registered wheel pairs (random bases including reversals, random rotations) using MY encryptor. My scanner and the scorer's Rust binary each recovered all 6 at 24/24, each with exactly 26 full configs at the planted relative offset. On K4 my histogram over 0..7 is 1439230 1389518 642798 186368 37206 6006 598 52, identical to the scorer's. The best is 7/24, from 52 configs in 2 classes (langley/lucid at dL-dR=2, abscissa-rev/carter at dL-dR=7), and there are zero 24/24 configs.",
+    "final_best_score": "7/24 (52 configs = 2 joint-rotation classes); no 24/24",
+    "final_chance_comparison": "P(Bin(24,1/26)>=7)=2.41e-5. The family-wise expected count is 89.4 over the 3,701,776 registered configs, or 3.44 over the 142,376 distinct ones. The best score is at chance, and the histogram matches Bin(24,1/26).",
+    "output_dir": "results/key-source-batch-v1/g4-chao-trifid-verify/H9-07"
+   },
+   {
+    "id": "H9-09",
+    "verdict": "confirmed",
+    "final_status": "eliminated-by-proof",
+    "issues_found": "No false-negative bugs. The equality construction matches the registration: blocks start at position 1, the last block is short, and digits run layer, then row, then column. The scorer's encipher() is byte-identical to my independent encryptor on 40 plants. The scorer's 'consistent with planted cube' was read as 'deciphers the anchors', which is reasonable because the anchors do not always fix the cube. The scorer flagged that the registered sub-control 'a corrupted anchor letter must make small periods impossible' cannot hold in every trial, and I agree it is a mathematical property, not a bug: 3/60 of my corruptions at p=2..13 stayed SAT, all decipher-verified. That is a flaw in how the control was registered, and it does not weaken the result. A minor note: the scorer's plants used ciphertexts without the 27th symbol, while all of mine contained it, and both of the scorer's solvers still handled them correctly.",
+    "independent_check": "I wrote my own trifid encryptor and decryptor, my own equality builder, a BFS connectivity check over the equality graph (no union-find), and a complete solver: backtracking over component values with duplicate-triple and per-axis count pruning, then a bipartite matching completion at each leaf. I planted 40 random cubes at 35 periods, including 2, 3, 13, 48, 49, 96 and 97, using MY encryptor. All 72 equalities held under the true cube, and my solver plus both of the scorer's solvers returned decipher-verified SAT on 40/40. On K4, every one of the 96 periods has a forced-collision certificate, identical to the scorer's at every period (p=2: ACIKLPRSTVZ, BHNQ, GY, MO). My complete solver is UNSAT at all 96. My own null of 1,000 shuffles per period (96,000 total, seeds 1000+p) gave 0 SAT, and every shuffle was UNSAT by collision certificate alone.",
+    "final_best_score": "0 of 96 periods solvable; each is UNSAT with a forced-collision certificate",
+    "final_chance_comparison": "The registered null is 0/10,000 shuffles SAT per period (scorer), and my independent run gave 0/1,000 per period. So r_p ~ 0 (95% upper bound ~3e-4 per period) and sum r_p ~ 0. With no solvable periods the statistic is 0, so p = 1 and Holm across the 96 periods has nothing to correct. A true trifid would be SAT at its period, so UNSAT at every period is decisive.",
+    "output_dir": "results/key-source-batch-v1/g4-chao-trifid-verify/H9-09"
+   }
+  ]
+ },
+ {
+  "group": "g5-layout-text",
+  "scored": [
+   {
+    "id": "H9-11",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "12,337,920 (E-kept 2,540,160 + stripped 9,797,760; all 5,040 line orders x 2 spellings x 2 directions x offsets x 3 signs x 2 same-alphabet tableaux); primary subset (Wikipedia order, forward) 1,224",
+    "best_score": "primary 5/24 (4 configs, stripped stream, KRYPTOS/KRYPTOS Vigenere o=33 and variant-Beaufort o=22); secondary 8/24 (14 configs, e.g. order 1573246 reversed, stripped, KRYPTOS Vigenere o=13); no 24/24",
+    "chance_comparison": "Primary: 1,224 x P(Bin(24,1/26)>=5) = 2.37. Secondary: 12,337,920 x P(>=8) = 24.95; observed 14 at 8/24 vs 23.2 expected. The histogram follows the binomial expectation, so this is at chance. Expected false 24/24 is about 1e-27.",
+    "deviations": "The registered order #1234 was read as the 0-based lexicographic index of itertools.permutations(L1..L7). 'Reversed' was read as each line's letters reversed in place with the line order kept; with all 7! orders this also covers reversing the whole stream. 'Final E absent' was read as removing L5's final E token wherever L5 falls. The stripped stream has no trailing-E variant because that E is standalone and is stripped anyway. The CLI was run with --top 100000 to get every row and filtered to the same-alphabet rows and offsets 0..80 for the doubled stripped file. Its rows agree with the script row by row (best 4 at o=7/9 on the 107 file, 5 at o=22/33 on the 81 stream).",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text/H9-11",
+    "summary": "The Morse-plate stream, as registered (E-kept 107/106 and stripped 81, both spellings, both directions, all 5,040 line orders), is eliminated as a direct running key on the standard/standard and KRYPTOS/KRYPTOS tableaux with all three signs. The plant (order #1234, INTERPRETATIU, reversed, o=5, Beaufort, KRYPTOS) scored 24/24, and changing one anchor dropped it to 23. On K4 no configuration exceeds 8/24, which is at chance."
+   },
+   {
+    "id": "H9-13",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "14,352 = 23 keys (19 words + D11/D10 x 2 tie rules) x 4 variants x 2 orders x 6 tableaux x periods 1..13",
+    "best_score": "0 survivors. Best partial: 8 failures of 11 checks at p=13 (3 configs, e.g. PALIMPSEST tau, substitute-then-transpose, standard Vigenere). Best free-key fit reproduces 16/24.",
+    "chance_comparison": "Expected false full survivors = sum of 26^-c = 2.0e-13. Family-wise expected count of configs with failures <= 8: 6.17 (binomial per config with its own c), so the best partial is at chance.",
+    "deviations": "The ABSCISSA control used the standard tableau because the registration does not name one. The textbook rank check used ZEBRAS on WEAREDISCOVEREDFLEEATONCE (EVLNACDTESEAROFODEECWIREE, reproduced) and BALLOON (ranks 2,1,3,4,6,7,5), both from memory. Double columnar is tau o tau as in route_elimination compose. Partial scores use the repo convention (each check compares a key with the first key in its residue class).",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text/H9-13",
+    "summary": "Keyed columnar transposition with the 19 registered words and the K2 digit keys (widths 9-16; single, double and their inverses; both orders) plus a free periodic key of period <= 13 on the 6 same-alphabet tableaux leaves 0 survivors. Both registered plants (BERLINCLOCK double + Kryptos Beaufort p9; D11 right-to-left ties tau^-1 + ABSCISSA) survived in both orders. The family is eliminated, and so is the H-S5 keyword sub-result (KRYPTOS, ABSCISSA, PALIMPSEST)."
+   },
+   {
+    "id": "H9-14",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "1,152 = QI/II 8 alphabets x 3 cells x 3 signs (72) + QIV 120 pairs x p{8,13,16} x 3 signs (1,080). Optional all-period run: 9,360 deduplicated configs.",
+    "best_score": "0 survivors in registered cells. Best partial: 3/8 checks passed at p=16 (6 configs, e.g. QII Vigenere ct=LUCIDMEMORY). Best free-key fit 19/24.",
+    "chance_comparison": "Expected false survivors = 1.95e-9. Family-wise expected count of configs with failures <= 5: 1.12, so this is at chance. Optional p1..26 run: 11 survivors, all at p=26 with c=1 (chance-level, no weight), against a Poisson expectation of 13.87, p(>=11) = 0.82.",
+    "deviations": "The registered QIV pool includes the standard alphabet as a partner, so 48 of its pairs are really Quagmire I/II cells. They were scored as registered and deduplicated only in the optional run. The planted control was run under all 3 signs. For the CLI test method, the dictionary-quagmire family from `eliminate --wordlist phrases.txt` was filtered to the registered cells: none of its 4 survivors (all p=26, c=1) lies in a registered cell, matching the standalone script. The F15 reproduction was done by rebuilding the whole CLI periodic-tableau family: 106,782 configs, the same 188 survivors and the same expected 158.196. PALIMPSEST/KRYPTOS has 0 survivors at p1..26 in both the CLI and the script.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text/H9-14",
+    "summary": "The eight sculpture-phrase keyword alphabets are eliminated in every anchor-decidable Quagmire I, II and IV cell (QI p13 and p16, QII p16, QIV p8, p13 and p16). The planted QIV pt=SHADOWFORCES ct=KRYPTOS p8 survived with c=16 under all signs. The implementation reproduces the CLI's F15 periodic-tableau family exactly."
+   },
+   {
+    "id": "H9-15",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "2,880 = 20 distinct routes (7 base orders x 4 forms, after removing duplicates, the identity and the global reversal) x 2 orders x 6 tableaux x periods 1..12 (registered limit <=4,032)",
+    "best_score": "0 survivors. Best partial: 9 failures of 13 checks (route g-inverse, substitute-then-transpose, standard Vigenere or variant, p=11). Best free-key fit 15/24.",
+    "chance_comparison": "Expected false survivors 2.2e-15. Family-wise expected count of configs at least as good: 2.24. Across 1,000 K4 letter shuffles there were 0 survivors (expected 2.2e-12), and 73.2% of shuffles had a minimum failure count <= 9, so K4 sits at chance.",
+    "deviations": "'Occupied cells' was read as the K4-occupied cells only: row 0 columns 27-30 and rows 1-3 in full. K3 symbols and the '?' are excluded. The orders are the K4 indices of those cells. The photo check recommended in the notes was not done, because the layout was taken from the registered transcription.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text/H9-15",
+    "summary": "The carved 31-wide layout, with K4 starting at column 27 and read by column, serpentine and mirror routes (each as pi, inverse, reversed and inverse-reversed), plus a periodic tableau key of period <= 12, leaves 0 survivors. The planted route (b)-inverse + Kryptos Vigenere p7 survived in both orders, and the shuffle survivor count matches chance. The family is eliminated."
+   },
+   {
+    "id": "H9-16",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "1,872 = 13 distinct permutations (the 80 registered forms collapse on the full 98-symbol rectangles) x 2 orders (A and B) x 6 tableaux x periods 1..12 (registered limit <=11,520)",
+    "best_score": "0 survivors. Best partial: 9 failures of 12 checks (rot-cw(14), Order B, KRYPTOS Beaufort, p=12). Best free-key fit 15/24.",
+    "chance_comparison": "Expected false survivors 1.4e-15. Family-wise expected count of configs at least as good: 1.44, so this is at chance.",
+    "deviations": "The K3 ciphertext and plaintext used in the sanity control were typed from memory, not taken from a published solution file, because no download was allowed. Their letter multisets are identical, and double-rot-cw(24,8) and equivalent width pairs reproduce K3 exactly. Every double rotation with w1*w2=98, including the plant's double-rot-cw(14,7), is the global reversal of the 98-symbol stream, so the plant tested a reversal. The plant was looked up by permutation, not by label, and an extra Order B plant was added as a control only. The identity does not occur in the set and nothing was removed beyond exact duplicates.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text/H9-16",
+    "summary": "K3-style single and double rotations of '?'+K4 at widths 2, 7, 14 and 49, with the '?' deleted, in both registered orders plus a periodic tableau key of period <= 12, leave 0 survivors. The rotation code reproduces K3, and the registered plant was recovered. The family is eliminated at p <= 12."
+   },
+   {
+    "id": "H9-22",
+    "status": "eliminated",
+    "control_passed": true,
+    "configs_tested": "Primary 7,380 (205 offsets x 2 directions x 18 running-key configs); secondary 3,322,230 (205 x 2 x 8,103 registered-tableau configs)",
+    "best_score": "primary 6/24 (2 configs: I2-reversed QII Beaufort o=10; I3-forward QI Vigenere key=ct o=68); secondary 8/24 (8 configs); no 24/24",
+    "chance_comparison": "Primary: 7,380 x P(Bin(24,1/26)>=6) = 1.77. Secondary: 3,322,230 x P(>=8) = 6.72, with 8 observed at 8/24 vs 6.2 expected, so this is at chance. Expected false 24/24 is about 1e-28. I1 can never score 24/24: anchors 21-24 and 70-73 are 49 apart, and no registered tableau gives equal implied keys across all four pairs.",
+    "deviations": "The wording was not checked against cia.gov because this scoring run had no web access and downloads were not allowed. The registered strings were scored as they stand and frozen by SHA-256 in result.json, since no repo addendum exists. For the CLI test, the files were len+73 letters long, which gives exactly offsets 0..len-1, instead of 'at least len+97' with filtering. Both are equivalent, and the CLI rows agree with the standalone scanner on all 6 streams. The control used a synthetic ciphertext, because the real K4 anchors cannot all fit a 49-letter cycle.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text/H9-22",
+    "summary": "The John 8:32 lobby text (with and without JOHNVIIIXXXII) and the Memorial Wall dedication, forward and reversed at every cyclic offset, are eliminated exactly as cyclic keys on both the 18 running-key configurations and the 8,103 registered-tableau configurations. The planted wrapping-offset control scored 24/24 at that offset only, and changing one anchor dropped it to 23. On K4 the best score is 8/24, which is at chance."
+   }
+  ],
+  "verified": [
+   {
+    "id": "H9-11",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None that could hide a key. Sign conventions, alphabet indexing, offset ranges (E-kept 0..len-97, stripped cyclic 0..80), both spellings, both directions, the E106 variant and all 5,040 line orders match the registration. The config count is exactly 12,337,920. The 'reversed' reading (each line reversed, with all line orders) also covers whole-stream reversal.",
+    "independent_check": "I wrote my own library (vlib.py: keyword alphabets, encipher from the registered equations, implied keys solved by brute force) and rebuilt the streams by parsing the material text in hypotheses-v1.json. The rebuild reproduces the registered 107- and 81-letter streams. Plants made with my encryption: the registered plant (#1234, INTERPRETATIU, reversed, o=5, Beaufort, KRYPTOS), a stripped-81 plant at wrapping offset 70 (variant Beaufort, standard) and an E106 plant at its last offset 9 (Vigenere, standard). All three scored 24/24 in my scanner and in the scorer's own run(), and changing one anchor dropped each to 23. My full K4 histograms (primary and secondary) are identical bin for bin to the scorer's.",
+    "final_best_score": "primary 5/24 (4 configs); secondary 8/24 (14 configs); no 24/24",
+    "final_chance_comparison": "Primary 1,224 x P(Bin(24,1/26)>=5) = 2.37. Secondary 12,337,920 x P(>=8) = 24.95, with 14 observed. At chance.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text-verify/H9-11"
+   },
+   {
+    "id": "H9-13",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None that could hide a key. The rank builder (ties left to right, digit keys also right to left), the partial last row in the leftmost columns, tau/tau^-1/tau.tau/(tau.tau)^-1, both orders, 6 tableaux and periods 1..13 all match the registration. There are 14,352 configs and the 19 words are parsed exactly from the JSON. The textbook check (ZEBRAS) and BALLOON rank values are from memory, as the scorer disclosed. I added a TOMATO repeated-letter rank check.",
+    "independent_check": "I rebuilt columnar transposition independently (selection-based column reading and literal grid writing, with no rank sort or range step). My checks and failures match all 14,352 scorer rows exactly. Plants made with my encryption, in both orders: BERLINCLOCK tau.tau with Kryptos Beaufort p9, D11 right-to-left tau^-1 with Vigenere ABSCISSA, KRYPTOSSCULPTURE (tau.tau)^-1 with variant Beaufort p13, D10 right-to-left tau with Beaufort p1, and UNDERGRUUND tau with variant Beaufort p12. All give 0 failures in both my scorer and the scorer's score_all.",
+    "final_best_score": "0 survivors; best partial 8 failures of 11 checks at p=13 (3 configs); max free-key fit 16/24",
+    "final_chance_comparison": "Expected false full survivors 2.0e-13. Family-wise expected count of configs with failures <= 8 is about 6.2, so the best partial is at chance.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text-verify/H9-13"
+   },
+   {
+    "id": "H9-14",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None. QI uses the phrase alphabet as plaintext with a standard ciphertext alphabet, and QII is the reverse, both as registered. The QIV pool has 120 ordered pairs, 3 signs and cells p8/13/16, giving 1,152 configs. The checks per cell are 16, 11 and 8, matching the registered c. Scoring the 48 pairs with a standard partner as registered (with no deduplication) is correct.",
+    "independent_check": "I parsed the 8 phrases from the JSON and rebuilt the alphabets and all 1,152 cells with my own implied-key code. Every row matches the scorer's per_config.json. Plants made with my encryption, under all 3 signs: QIV SHADOWFORCES/KRYPTOS p8 (c=16), QI LUCIDMEMORY p13, QII XLAYERTWO p16 and QIV ABSCISSA/DIGETALINTERPRETATIU p16. All give 0 failures in my code and in the scorer's g5lib.",
+    "final_best_score": "0 survivors in the registered cells; best partial 3/8 checks passed (5 failures) at p=16 (6 configs); max fit 19/24",
+    "final_chance_comparison": "Expected false survivors 1.95e-9. Family-wise expected count of configs with failures <= 5 is about 1.12, so this is at chance. Optional all-period run (scorer): 11 survivors, all with c=1 at p=26, against 13.87 expected (p=0.82). These carry no weight.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text-verify/H9-14"
+   },
+   {
+    "id": "H9-15",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "None. The reading of 'occupied cells' as K4 cells only is the only reading that yields K4 permutations. The 7 base orders match the registered geometry. The drop from 28 to 20 routes is real deduplication: c, d and g are reversals of b, a and f, and f is an involution. No registered route is lost. The photo check recommended in the notes was not done, as the scorer disclosed.",
+    "independent_check": "I parsed the carved lines from the JSON and built the 31-wide grid and all 7 traversals from scratch. My deduplicated set of 20 routes is identical to the scorer's. Plants made with my encryption, in both orders: b-inverse with Kryptos Vigenere p7, e-rev with standard Beaufort p12, f-rev with Kryptos variant Beaufort p11, and d-inv-rev with standard Vigenere p3. All give 0 failures in my scorer and in the scorer's score(). On K4 I independently got the same result: 0 survivors, minimum failures 9 of 13.",
+    "final_best_score": "0 survivors; best partial 9 failures of 13 checks (g-inverse, p=11); max fit 15/24",
+    "final_chance_comparison": "Expected false survivors 2.2e-15. Family-wise expected count at least as good is about 2.24. In the scorer's 1,000-shuffle null, 73% of shuffles reach a minimum failure count <= 9, so this is at chance.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text-verify/H9-15"
+   },
+   {
+    "id": "H9-16",
+    "verdict": "confirmed",
+    "final_status": "eliminated",
+    "issues_found": "No bug. The registered plant permutation, double-rot-cw(14,7) inverse, is just the global reversal, so the registered control alone was weak. I closed that gap by planting all 13 distinct permutations (see the independent check). Order A and Order B semantics match the registration. The K3 sanity texts were typed from memory, as the scorer disclosed.",
+    "independent_check": "I wrote my own rotation code (literal grid write, column read). The 80 forms collapse to 13 distinct permutations, and the set is identical to the scorer's. My code also reproduces the scorer's K3 texts at (8,24) and equivalent widths. I planted every one of the 13 permutations (Orders A and B, mixed alphabets, signs and periods 1..12) with my own literal encrypt pipeline and checked each by round-trip decryption. All give 0 failures in my scorer and in the scorer's score(). On K4: 1,872 configs and 0 survivors, the same as the scorer.",
+    "final_best_score": "0 survivors; best partial 9 failures of 12 checks (rot-cw(14), Order B, Kryptos Beaufort, p=12); max fit 15/24",
+    "final_chance_comparison": "Expected false survivors 1.4e-15. Family-wise expected count at least as good is about 1.44, so this is at chance.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text-verify/H9-16"
+   },
+   {
+    "id": "H9-22",
+    "verdict": "confirmed",
+    "final_status": "eliminated (on the registered wording; the registered cia.gov wording check is still outstanding)",
+    "issues_found": "No scoring bug. The cyclic indexing k_i = I[(o+i) mod len] with offsets 0..len-1, both directions, 18 primary and 8,103 secondary configs (key=pt/key=ct) all match the registration. Procedural gap: the registration requires the wording to be verified against cia.gov, and frozen by SHA-256 in an addendum, before scoring. Neither the scorer nor I could do this (no web access or downloads). From memory, the strings match the commonly quoted inscriptions.",
+    "independent_check": "I parsed I1, I2 and I3 from the JSON and rebuilt the 8,103 configs from registered_alphabets and the key_alphabets rule. Implied keys come from brute-force encipher tables. I made 12 random secondary-tableau plants (random 49-, 62- and 94-letter texts at wrapping offsets, Quagmire I-IV, all signs, key=pt and key=ct) with my own encryption. All scored 24/24 at the planted offset in my scanner and in the scorer's scan(). My primary and secondary K4 histograms are identical to the scorer's.",
+    "final_best_score": "primary 6/24 (2 configs); secondary 8/24 (8 configs); no 24/24",
+    "final_chance_comparison": "Primary 7,380 x P(Bin(24,1/26)>=6) = 1.77. Secondary 3,322,230 x P(>=8) = 6.72, with 8 observed. At chance.",
+    "output_dir": "results/key-source-batch-v1/g5-layout-text-verify/H9-22"
+   }
+  ]
+ }
+]

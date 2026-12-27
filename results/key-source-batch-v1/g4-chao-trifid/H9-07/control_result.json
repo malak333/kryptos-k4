@@ -1,0 +1,69 @@
+{
+ "vector_python_enc": true,
+ "vector_python_dec": true,
+ "vector_rust_full_lines": [
+  "FULL rubinL 0 rubinR 0 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 1 rubinR 1 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 2 rubinR 2 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 3 rubinR 3 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 4 rubinR 4 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 5 rubinR 5 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 6 rubinR 6 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 7 rubinR 7 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 8 rubinR 8 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 9 rubinR 9 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 10 rubinR 10 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 11 rubinR 11 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 12 rubinR 12 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 13 rubinR 13 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 14 rubinR 14 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 15 rubinR 15 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 16 rubinR 16 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 17 rubinR 17 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 18 rubinR 18 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 19 rubinR 19 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 20 rubinR 20 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 21 rubinR 21 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 22 rubinR 22 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 23 rubinR 23 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 24 rubinR 24 WELLDONEISBETTERTHANWELLSAID",
+  "FULL rubinL 25 rubinR 25 WELLDONEISBETTERTHANWELLSAID"
+ ],
+ "vector_rust_ok": true,
+ "plants": [
+  {
+   "left": "langley-rev",
+   "rotL": 4,
+   "right": "digetal",
+   "rotR": 9,
+   "ct": "SOWIZBUNNSMGQRWYXXJRWVXVYTYMTEBINRAUAMSSWAZEYLJZBUNJKSLQXSCWBCXTFNPVDXMDUXIGWPDFIEZDEONJEKNICJDKY",
+   "recovered_at_24": true,
+   "n_full_configs": 26,
+   "full_configs_all_joint_rotations_of_plant": true,
+   "rust_plaintext_matches": true
+  },
+  {
+   "left": "tutankhamun-rev",
+   "rotL": 11,
+   "right": "giza",
+   "rotR": 22,
+   "ct": "KKTYPAGSLWTRTASWYCYIAYHIHBEIOANUSFQDQGVAUJTMXXKPZOYHVMCJJCBHAVMLKBTMEAXFTOJPQKINRFWLLXLFQVUAOENHQ",
+   "recovered_at_24": true,
+   "n_full_configs": 26,
+   "full_configs_all_joint_rotations_of_plant": true,
+   "rust_plaintext_matches": true
+  },
+  {
+   "left": "kryptos-rev",
+   "rotL": 14,
+   "right": "abscissa",
+   "rotR": 1,
+   "ct": "XGCYRHVIBBHVORQJABCKUMUYQDESCTUIJXFIPFCXPOKIWNDEFEAZQLFLVMRGLPNUWEOAKEYIKBBFPJMDTSYBGRLJCWKNZZFXZ",
+   "recovered_at_24": true,
+   "n_full_configs": 26,
+   "full_configs_all_joint_rotations_of_plant": true,
+   "rust_plaintext_matches": true
+  }
+ ],
+ "rust_vs_python_k4_crosscheck": true
+}

@@ -1,0 +1,374 @@
+{
+ "k4_hist": [
+  331244,
+  313988,
+  143840,
+  43218,
+  9604,
+  1536,
+  196,
+  18,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "k4_best": 8,
+ "k4_best_cfgs": [
+  [
+   "standard",
+   "standard",
+   25,
+   4,
+   12,
+   2
+  ],
+  [
+   "standard",
+   "standard",
+   25,
+   4,
+   25,
+   15
+  ],
+  [
+   "standard",
+   "kryptos",
+   11,
+   11,
+   3,
+   4
+  ],
+  [
+   "standard",
+   "kryptos",
+   11,
+   11,
+   16,
+   17
+  ]
+ ],
+ "k4_full": [],
+ "fw_expected_at_best": 1.7063155069659035,
+ "plants": [
+  {
+   "form": "forward",
+   "plant": [
+    "standard",
+    "standard",
+    1,
+    6,
+    14,
+    15
+   ],
+   "scorer_n_full": 2,
+   "verifier_n_full": 2,
+   "scorer_full": [
+    [
+     "standard",
+     "standard",
+     1,
+     6,
+     1,
+     2
+    ],
+    [
+     "standard",
+     "standard",
+     1,
+     6,
+     14,
+     15
+    ]
+   ],
+   "verifier_full": [
+    [
+     "standard",
+     "standard",
+     1,
+     6,
+     1,
+     2
+    ],
+    [
+     "standard",
+     "standard",
+     1,
+     6,
+     14,
+     15
+    ]
+   ],
+   "plant_in_scorer_full": true,
+   "all_scorer_full_decrypt_plant": true
+  },
+  {
+   "form": "forward",
+   "plant": [
+    "standard",
+    "kryptos",
+    1,
+    7,
+    13,
+    23
+   ],
+   "scorer_n_full": 2,
+   "verifier_n_full": 2,
+   "scorer_full": [
+    [
+     "standard",
+     "kryptos",
+     1,
+     7,
+     0,
+     10
+    ],
+    [
+     "standard",
+     "kryptos",
+     1,
+     7,
+     13,
+     23
+    ]
+   ],
+   "verifier_full": [
+    [
+     "standard",
+     "kryptos",
+     1,
+     7,
+     0,
+     10
+    ],
+    [
+     "standard",
+     "kryptos",
+     1,
+     7,
+     13,
+     23
+    ]
+   ],
+   "plant_in_scorer_full": true,
+   "all_scorer_full_decrypt_plant": true
+  },
+  {
+   "form": "forward",
+   "plant": [
+    "kryptos",
+    "standard",
+    17,
+    21,
+    17,
+    19
+   ],
+   "scorer_n_full": 2,
+   "verifier_n_full": 2,
+   "scorer_full": [
+    [
+     "kryptos",
+     "standard",
+     17,
+     21,
+     4,
+     6
+    ],
+    [
+     "kryptos",
+     "standard",
+     17,
+     21,
+     17,
+     19
+    ]
+   ],
+   "verifier_full": [
+    [
+     "kryptos",
+     "standard",
+     17,
+     21,
+     4,
+     6
+    ],
+    [
+     "kryptos",
+     "standard",
+     17,
+     21,
+     17,
+     19
+    ]
+   ],
+   "plant_in_scorer_full": true,
+   "all_scorer_full_decrypt_plant": true
+  },
+  {
+   "form": "forward",
+   "plant": [
+    "standard",
+    "standard",
+    15,
+    8,
+    21,
+    24
+   ],
+   "scorer_n_full": 2,
+   "verifier_n_full": 2,
+   "scorer_full": [
+    [
+     "standard",
+     "standard",
+     15,
+     8,
+     8,
+     11
+    ],
+    [
+     "standard",
+     "standard",
+     15,
+     8,
+     21,
+     24
+    ]
+   ],
+   "verifier_full": [
+    [
+     "standard",
+     "standard",
+     15,
+     8,
+     8,
+     11
+    ],
+    [
+     "standard",
+     "standard",
+     15,
+     8,
+     21,
+     24
+    ]
+   ],
+   "plant_in_scorer_full": true,
+   "all_scorer_full_decrypt_plant": true
+  },
+  {
+   "form": "decipher-form",
+   "plant": [
+    "kryptos",
+    "kryptos",
+    19,
+    9,
+    22,
+    15
+   ],
+   "scorer_n_full": 2,
+   "verifier_n_full": 2,
+   "scorer_full": [
+    [
+     "kryptos",
+     "kryptos",
+     11,
+     5,
+     5,
+     4
+    ],
+    [
+     "kryptos",
+     "kryptos",
+     11,
+     5,
+     18,
+     17
+    ]
+   ],
+   "verifier_full": [
+    [
+     "kryptos",
+     "kryptos",
+     11,
+     5,
+     5,
+     4
+    ],
+    [
+     "kryptos",
+     "kryptos",
+     11,
+     5,
+     18,
+     17
+    ]
+   ],
+   "plant_in_scorer_full": true,
+   "all_scorer_full_decrypt_plant": true
+  },
+  {
+   "form": "one-based-i",
+   "plant": [
+    "kryptos",
+    "kryptos",
+    19,
+    8,
+    2,
+    24
+   ],
+   "scorer_n_full": 2,
+   "verifier_n_full": 2,
+   "scorer_full": [
+    [
+     "kryptos",
+     "kryptos",
+     19,
+     8,
+     11,
+     11
+    ],
+    [
+     "kryptos",
+     "kryptos",
+     19,
+     8,
+     24,
+     24
+    ]
+   ],
+   "verifier_full": [
+    [
+     "kryptos",
+     "kryptos",
+     19,
+     8,
+     11,
+     11
+    ],
+    [
+     "kryptos",
+     "kryptos",
+     19,
+     8,
+     24,
+     24
+    ]
+   ],
+   "plant_in_scorer_full": true,
+   "all_scorer_full_decrypt_plant": true
+  }
+ ]
+}

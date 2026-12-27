@@ -1,0 +1,73 @@
+{
+ "plant": {
+  "alphabet": "kryptos",
+  "words": [
+   "PALIMPSEST",
+   "ABSCISSA"
+  ],
+  "phases": [
+   3,
+   6
+  ],
+  "s0": 1,
+  "signs": [
+   1,
+   -1
+  ]
+ },
+ "recovered_at_24": true,
+ "n_full": 1,
+ "full_score_configs": [
+  {
+   "alphabet": "kryptos",
+   "words": [
+    "PALIMPSEST",
+    "ABSCISSA"
+   ],
+   "phases": [
+    3,
+    6
+   ],
+   "s0": 1,
+   "signs": [
+    1,
+    -1
+   ],
+   "score": 24,
+   "decrypts_identically": true,
+   "same_keystream_97": true
+  }
+ ],
+ "plant_histogram": [
+  8417,
+  7743,
+  3681,
+  1048,
+  272,
+  39,
+  14,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1
+ ],
+ "single_word_plant": {
+  "plant": "KRYPTOS phase 2 standard s0=-1 s=+1",
+  "recovered": true,
+  "n_full": 1
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "n_keywords_in_repo": 36,
+ "n_registered_alphabets": 37,
+ "n_base": 74,
+ "n_distinct_base_strings": 74,
+ "scorer_alphabets_identical": true,
+ "rubin_enc": "OAHQHCNYNXTSZJRRHJBYHQKSOUJY",
+ "rubin_enc_ok": true,
+ "rubin_dec_ok": true,
+ "plants": [
+  {
+   "left": "iqlusion-rev",
+   "rotL": 16,
+   "right": "abscissa-rev",
+   "rotR": 2,
+   "my_scanner_full": true,
+   "my_n_full": 26,
+   "scorer_rust_full": true,
+   "scorer_n_full": 26,
+   "scorer_full_all_same_relative_offset": true
+  },
+  {
+   "left": "memory-rev",
+   "rotL": 15,
+   "right": "alexanderplatz-rev",
+   "rotR": 3,
+   "my_scanner_full": true,
+   "my_n_full": 26,
+   "scorer_rust_full": true,
+   "scorer_n_full": 26,
+   "scorer_full_all_same_relative_offset": true
+  },
+  {
+   "left": "undergruund-rev",
+   "rotL": 18,
+   "right": "lucid",
+   "rotR": 21,
+   "my_scanner_full": true,
+   "my_n_full": 26,
+   "scorer_rust_full": true,
+   "scorer_n_full": 26,
+   "scorer_full_all_same_relative_offset": true
+  },
+  {
+   "left": "urania-rev",
+   "rotL": 6,
+   "right": "langley-rev",
+   "rotR": 20,
+   "my_scanner_full": true,
+   "my_n_full": 26,
+   "scorer_rust_full": true,
+   "scorer_n_full": 26,
+   "scorer_full_all_same_relative_offset": true
+  },
+  {
+   "left": "mengenlehreuhr-rev",
+   "rotL": 25,
+   "right": "abscissa-rev",
+   "rotR": 15,
+   "my_scanner_full": true,
+   "my_n_full": 26,
+   "scorer_rust_full": true,
+   "scorer_n_full": 26,
+   "scorer_full_all_same_relative_offset": true
+  },
+  {
+   "left": "shadow-rev",
+   "rotL": 23,
+   "right": "layertwo",
+   "rotR": 18,
+   "my_scanner_full": true,
+   "my_n_full": 26,
+   "scorer_rust_full": true,
+   "scorer_n_full": 26,
+   "scorer_full_all_same_relative_offset": true
+  }
+ ],
+ "control_passed": true
+}
+{
+ "n_keywords_in_repo": 36,
+ "n_registered_alphabets": 37,
+ "n_base": 74,
+ "n_distinct_base_strings": 74,
+ "scorer_alphabets_identical": true,
+ "rubin_enc": "OAHQHCNYNXTSZJRRHJBYHQKSOUJY",
+ "rubin_enc_ok": true,
+ "rubin_dec_ok": true,
+ "control_passed": true,
+ "k4_configs": 3701776,
+ "k4_hist": [
+  1439230,
+  1389518,
+  642798,
+  186368,
+  37206,
+  6006,
+  598,
+  52,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "k4_best": 7,
+ "k4_n_best": 52,
+ "k4_best_classes": [
+  [
+   "abscissa-rev",
+   "carter",
+   7,
+   "TQHTRGAIDDIDASEJZLLMCEMLXNXSTVIWWHQKVNHCWLVKIJMDQMWTKNOJAKDUOCKBEAVCNGSTCB"
+  ],
+  [
+   "langley",
+   "lucid",
+   2,
+   "MAMSXSQFLSCWRICZHPJKJBOUAJKJTVEBSFGLPSICHTZHGDUMYDJNPZOQSQHMNLMWTRLGNCZYMO"
+  ]
+ ],
+ "k4_full": [],
+ "P_bin_ge_best": 2.4144647598856852e-05,
+ "FWE_registered": 89.37807700990592,
+ "FWE_distinct": 3.437618346534843,
+ "hist_matches_scorer": true,
+ "elapsed_s": 449.69471502304077
+}

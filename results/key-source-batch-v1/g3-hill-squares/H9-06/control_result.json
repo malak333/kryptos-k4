@@ -1,0 +1,301 @@
+{
+ "checks": [
+  {
+   "label": "affine n3 a2 KRY/STD (registered)",
+   "n": 3,
+   "a": 2,
+   "Np": "KRY",
+   "Nc": "STD",
+   "affine": true,
+   "M": [
+    [
+     25,
+     22,
+     3
+    ],
+    [
+     2,
+     18,
+     11
+    ],
+    [
+     3,
+     7,
+     25
+    ]
+   ],
+   "v": [
+    8,
+    13,
+    8
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 18,
+   "testable_letters": 18,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  },
+  {
+   "label": "affine n3 a2 STD/STD (supplementary)",
+   "n": 3,
+   "a": 2,
+   "Np": "STD",
+   "Nc": "STD",
+   "affine": true,
+   "M": [
+    [
+     18,
+     22,
+     3
+    ],
+    [
+     25,
+     7,
+     24
+    ],
+    [
+     7,
+     2,
+     14
+    ]
+   ],
+   "v": [
+    4,
+    1,
+    12
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 18,
+   "testable_letters": 18,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  },
+  {
+   "label": "affine n3 a2 STD/KRY (supplementary)",
+   "n": 3,
+   "a": 2,
+   "Np": "STD",
+   "Nc": "KRY",
+   "affine": true,
+   "M": [
+    [
+     17,
+     12,
+     3
+    ],
+    [
+     11,
+     13,
+     12
+    ],
+    [
+     18,
+     25,
+     14
+    ]
+   ],
+   "v": [
+    14,
+    4,
+    18
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 18,
+   "testable_letters": 18,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  },
+  {
+   "label": "affine n3 a2 KRY/KRY (supplementary)",
+   "n": 3,
+   "a": 2,
+   "Np": "KRY",
+   "Nc": "KRY",
+   "affine": true,
+   "M": [
+    [
+     25,
+     5,
+     22
+    ],
+    [
+     7,
+     10,
+     22
+    ],
+    [
+     16,
+     11,
+     7
+    ]
+   ],
+   "v": [
+    25,
+    22,
+    6
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 18,
+   "testable_letters": 18,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  },
+  {
+   "label": "HILL n2 a1 STD/STD (registered)",
+   "n": 2,
+   "a": 1,
+   "Np": "STD",
+   "Nc": "STD",
+   "affine": false,
+   "M": [
+    [
+     7,
+     8
+    ],
+    [
+     11,
+     11
+    ]
+   ],
+   "v": [
+    0,
+    0
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 22,
+   "testable_letters": 22,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  },
+  {
+   "label": "linear n4 a1 KRY/KRY (supplementary)",
+   "n": 4,
+   "a": 1,
+   "Np": "KRY",
+   "Nc": "KRY",
+   "affine": false,
+   "M": [
+    [
+     1,
+     18,
+     25,
+     18
+    ],
+    [
+     17,
+     18,
+     10,
+     15
+    ],
+    [
+     25,
+     0,
+     15,
+     3
+    ],
+    [
+     9,
+     7,
+     14,
+     13
+    ]
+   ],
+   "v": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 20,
+   "testable_letters": 20,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  },
+  {
+   "label": "linear n4 a2 KRY/KRY (supplementary)",
+   "n": 4,
+   "a": 2,
+   "Np": "KRY",
+   "Nc": "KRY",
+   "affine": false,
+   "M": [
+    [
+     15,
+     8,
+     2,
+     14
+    ],
+    [
+     21,
+     11,
+     17,
+     14
+    ],
+    [
+     6,
+     2,
+     7,
+     3
+    ],
+    [
+     5,
+     23,
+     15,
+     17
+    ]
+   ],
+   "v": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plant_rows_all_survive": true,
+   "plant_in_full_product": true,
+   "best_full_score": 20,
+   "testable_letters": 20,
+   "survivors_product": 1,
+   "invertible_survivors": 1,
+   "after_anchor_change_plant_survives": false,
+   "after_anchor_change_survivors_product": 0,
+   "passed": true
+  }
+ ],
+ "block_counts": {
+  "n2a0": 11,
+  "n2a1": 11,
+  "n3a0": 7,
+  "n3a1": 7,
+  "n3a2": 6,
+  "n4a1": 5,
+  "n4a2": 5,
+  "n4a0": 4,
+  "n4a3": 4
+ },
+ "all_passed": true
+}

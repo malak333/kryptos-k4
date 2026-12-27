@@ -1,0 +1,127 @@
+[
+ {
+  "plant": {
+   "N_p": "kryptos",
+   "N_c": "kryptos",
+   "alpha": 15,
+   "a": 19,
+   "b": 11,
+   "d": 6
+  },
+  "recovered": true,
+  "n_full": 2,
+  "others": [
+   {
+    "N_p": "kryptos",
+    "N_c": "kryptos",
+    "alpha": 15,
+    "a": 19,
+    "b": 24,
+    "d": 19
+   }
+  ],
+  "others_decrypt_identically": [
+   true
+  ]
+ },
+ {
+  "plant": {
+   "N_p": "standard",
+   "N_c": "standard",
+   "alpha": 17,
+   "a": 15,
+   "b": 11,
+   "d": 0
+  },
+  "recovered": true,
+  "n_full": 2,
+  "others": [
+   {
+    "N_p": "standard",
+    "N_c": "standard",
+    "alpha": 17,
+    "a": 15,
+    "b": 24,
+    "d": 13
+   }
+  ],
+  "others_decrypt_identically": [
+   true
+  ]
+ },
+ {
+  "plant": {
+   "N_p": "kryptos",
+   "N_c": "standard",
+   "alpha": 23,
+   "a": 3,
+   "b": 7,
+   "d": 17
+  },
+  "recovered": true,
+  "n_full": 2,
+  "others": [
+   {
+    "N_p": "kryptos",
+    "N_c": "standard",
+    "alpha": 23,
+    "a": 3,
+    "b": 20,
+    "d": 4
+   }
+  ],
+  "others_decrypt_identically": [
+   true
+  ]
+ },
+ {
+  "plant": {
+   "N_p": "standard",
+   "N_c": "standard",
+   "alpha": 25,
+   "a": 19,
+   "b": 3,
+   "d": 15
+  },
+  "recovered": true,
+  "n_full": 2,
+  "others": [
+   {
+    "N_p": "standard",
+    "N_c": "standard",
+    "alpha": 25,
+    "a": 19,
+    "b": 16,
+    "d": 2
+   }
+  ],
+  "others_decrypt_identically": [
+   true
+  ]
+ },
+ {
+  "plant": {
+   "N_p": "kryptos",
+   "N_c": "kryptos",
+   "alpha": 17,
+   "a": 10,
+   "b": 15,
+   "d": 13
+  },
+  "recovered": true,
+  "n_full": 2,
+  "others": [
+   {
+    "N_p": "kryptos",
+    "N_c": "kryptos",
+    "alpha": 17,
+    "a": 10,
+    "b": 2,
+    "d": 0
+   }
+  ],
+  "others_decrypt_identically": [
+   true
+  ]
+ }
+]

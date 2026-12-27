@@ -507,3 +507,19 @@ Two tiers. (1) Exact-match hypotheses (H9-01..07, 10-13, 15-19, 21, 22 and the d
 - **L6: keyword-ordered columnar width > 8 with a periodic tableau.** Merged into H9-13. The word list is widened to a closed rule (every registered or CSV word of length >= 9) instead of an ad hoc 13 words.
 - **HILL-1 n=4 affine and n>=5 (sub-cases).** Not decisive. At every alignment, the testable blocks give no more equations per row than unknowns, so the anchors cannot decide. Only n=4 linear at alignments 1 and 2 is kept, as a survivor-vs-null count in H9-06.
 - **H-S6 cells at periods 19, 20, 23, 24, 26 and Quagmire III Beaufort 23/26.** Not decisive: c = 24 - distinct residues <= 5, so chance survivors are expected. Dropped from H9-14, which keeps only the solvable cells with c >= 8.
+
+## Addendum (2026-12-27, after scoring): H9-22 wording check
+
+The registration asked for the inscription wording to be checked on cia.gov
+and frozen by SHA-256 before scoring. That step was missed, and the check was
+done after scoring. The cia.gov pages `legacy/headquarters/bible-quote-carving/`
+and `legacy/headquarters/cia-memorial-wall/` (read 2026-12-27) give wording
+whose letters match I1 and I3 exactly:
+
+| Text | Letters | SHA-256 of the A–Z letters |
+| --- | ---: | --- |
+| I1 (John 8:32) | 49 | `1aa209b7a2aa18099980a53f0606f33d9d5414ad8aa48c2c73a17ba185aa291f` |
+| I3 (Memorial Wall) | 94 | `f1b8412604f6d4ed84a6fd5a369b833c21121d6057e910885b2e7b359497ca92` |
+
+I2 is I1 plus the registered `JOHNVIIIXXXII`; the lobby carving gives the
+citation as "John 8:32". The H9-22 result is unchanged.

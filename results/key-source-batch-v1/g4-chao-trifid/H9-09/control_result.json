@@ -1,0 +1,117 @@
+{
+ "plants": [
+  {
+   "planted_period": 2,
+   "planted_sat": true,
+   "nodes": 21,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 32,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 3,
+   "planted_sat": true,
+   "nodes": 32,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 65,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 5,
+   "planted_sat": true,
+   "nodes": 22,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 21,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 7,
+   "planted_sat": true,
+   "nodes": 23,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 68,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 11,
+   "planted_sat": true,
+   "nodes": 24,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 29,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 13,
+   "planted_sat": true,
+   "nodes": 22,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 26,
+   "corrupted_planted_period_solvable": true,
+   "corrupted_periods_2_13_solvable": [
+    13
+   ]
+  },
+  {
+   "planted_period": 26,
+   "planted_sat": true,
+   "nodes": 23,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": true,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 25,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 40,
+   "planted_sat": true,
+   "nodes": 23,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": false,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 25,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 63,
+   "planted_sat": true,
+   "nodes": 20,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": false,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 28,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  },
+  {
+   "planted_period": 97,
+   "planted_sat": true,
+   "nodes": 26,
+   "solution_verifies_by_decipher": true,
+   "solution_equals_planted_on_anchor_letters_up_to_global_trit_perm": false,
+   "other_periods_solvable": [],
+   "corrupted_anchor_pos0": 65,
+   "corrupted_planted_period_solvable": false,
+   "corrupted_periods_2_13_solvable": []
+  }
+ ],
+ "control_passed": false
+}

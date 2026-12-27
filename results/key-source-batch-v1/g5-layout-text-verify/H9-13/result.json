@@ -1,0 +1,211 @@
+{
+ "textbook": true,
+ "TOMATO_ranks": [
+  5,
+  3,
+  2,
+  1,
+  6,
+  4
+ ],
+ "plants": [
+  {
+   "plant": [
+    "BERLINCLOCK",
+    "ltr",
+    "tau.tau",
+    "substitute-then-transpose",
+    "KRYPTOS",
+    "beau",
+    9
+   ],
+   "mine_fail": 0,
+   "mine_checks": 15,
+   "scorer_fail": 0,
+   "scorer_checks": 15
+  },
+  {
+   "plant": [
+    "BERLINCLOCK",
+    "ltr",
+    "tau.tau",
+    "transpose-then-substitute",
+    "KRYPTOS",
+    "beau",
+    9
+   ],
+   "mine_fail": 0,
+   "mine_checks": 16,
+   "scorer_fail": 0,
+   "scorer_checks": 16
+  },
+  {
+   "plant": [
+    "D11",
+    "rtl",
+    "tau^-1",
+    "substitute-then-transpose",
+    "ABCDEFG",
+    "vig",
+    8
+   ],
+   "mine_fail": 0,
+   "mine_checks": 16,
+   "scorer_fail": 0,
+   "scorer_checks": 16
+  },
+  {
+   "plant": [
+    "D11",
+    "rtl",
+    "tau^-1",
+    "transpose-then-substitute",
+    "ABCDEFG",
+    "vig",
+    8
+   ],
+   "mine_fail": 0,
+   "mine_checks": 16,
+   "scorer_fail": 0,
+   "scorer_checks": 16
+  },
+  {
+   "plant": [
+    "KRYPTOSSCULPTURE",
+    "ltr",
+    "(tau.tau)^-1",
+    "substitute-then-transpose",
+    "KRYPTOS",
+    "var",
+    13
+   ],
+   "mine_fail": 0,
+   "mine_checks": 11,
+   "scorer_fail": 0,
+   "scorer_checks": 11
+  },
+  {
+   "plant": [
+    "KRYPTOSSCULPTURE",
+    "ltr",
+    "(tau.tau)^-1",
+    "transpose-then-substitute",
+    "KRYPTOS",
+    "var",
+    13
+   ],
+   "mine_fail": 0,
+   "mine_checks": 15,
+   "scorer_fail": 0,
+   "scorer_checks": 15
+  },
+  {
+   "plant": [
+    "D10",
+    "rtl",
+    "tau",
+    "substitute-then-transpose",
+    "ABCDEFG",
+    "beau",
+    1
+   ],
+   "mine_fail": 0,
+   "mine_checks": 23,
+   "scorer_fail": 0,
+   "scorer_checks": 23
+  },
+  {
+   "plant": [
+    "D10",
+    "rtl",
+    "tau",
+    "transpose-then-substitute",
+    "ABCDEFG",
+    "beau",
+    1
+   ],
+   "mine_fail": 0,
+   "mine_checks": 23,
+   "scorer_fail": 0,
+   "scorer_checks": 23
+  },
+  {
+   "plant": [
+    "UNDERGRUUND",
+    "ltr",
+    "tau",
+    "substitute-then-transpose",
+    "ABCDEFG",
+    "var",
+    12
+   ],
+   "mine_fail": 0,
+   "mine_checks": 12,
+   "scorer_fail": 0,
+   "scorer_checks": 12
+  },
+  {
+   "plant": [
+    "UNDERGRUUND",
+    "ltr",
+    "tau",
+    "transpose-then-substitute",
+    "ABCDEFG",
+    "var",
+    12
+   ],
+   "mine_fail": 0,
+   "mine_checks": 12,
+   "scorer_fail": 0,
+   "scorer_checks": 12
+  }
+ ],
+ "k4": {
+  "configs": 14352,
+  "survivors": [],
+  "min_failures": 8,
+  "n_best": 3,
+  "best": [
+   {
+    "key": "PALIMPSEST",
+    "ties": "ltr",
+    "variant": "tau",
+    "order": "substitute-then-transpose",
+    "alpha": "ABCDEFG",
+    "sign": "vig",
+    "period": 13,
+    "checks": 11,
+    "failures": 8,
+    "best_fit": 16
+   },
+   {
+    "key": "PALIMPSEST",
+    "ties": "ltr",
+    "variant": "tau",
+    "order": "substitute-then-transpose",
+    "alpha": "ABCDEFG",
+    "sign": "var",
+    "period": 13,
+    "checks": 11,
+    "failures": 8,
+    "best_fit": 16
+   },
+   {
+    "key": "D11",
+    "ties": "ltr",
+    "variant": "tau.tau",
+    "order": "transpose-then-substitute",
+    "alpha": "KRYPTOS",
+    "sign": "beau",
+    "period": 13,
+    "checks": 11,
+    "failures": 8,
+    "best_fit": 16
+   }
+  ],
+  "max_best_fit": 16,
+  "rows_agree_with_scorer": true,
+  "n_agree": 14352,
+  "expected_false_full": 2.033543619278245e-13
+ }
+}

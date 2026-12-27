@@ -1,0 +1,392 @@
+{
+ "streams_sha256": {
+  "E107": "4e5cdb46745c46223347d3a4c88366360759913df4df244d46cf5b7804b02801",
+  "S81": "96dcb4c7e9bfe341cf8d439ead8d6ffcb59bffb8a185d934c7b080d7b08d7f92"
+ },
+ "stream_E107": "EEVIRTUALLYEEEEEEEINVISIBLEDIGETALEEEINTERPRETATITEESHADOWEEFORCESEEEEELUCIDEEEMEMORYETISYOURPOSITIONESOSRQ",
+ "stream_S81": "VIRTUALLYINVISIBLEDIGETALINTERPRETATITSHADOWFORCESLUCIDMEMORYTISYOURPOSITIONSOSRQ",
+ "control_cli_reproduction": {
+  "cli_107_same_alpha_best": 4,
+  "cli_107_at": [
+   [
+    7,
+    "quagmire-iii vigenere pt=kryptos ct=kryptos key=pt"
+   ],
+   [
+    9,
+    "quagmire-iii variant-beaufort pt=kryptos ct=kryptos key=pt"
+   ]
+  ],
+  "cli_107_rows": 66,
+  "mine_107_best": 4,
+  "mine_107_at": [
+   [
+    7,
+    "quagmire-iii vigenere pt=kryptos ct=kryptos key=pt"
+   ],
+   [
+    9,
+    "quagmire-iii variant-beaufort pt=kryptos ct=kryptos key=pt"
+   ]
+  ],
+  "cli_81x2_same_alpha_best": 5,
+  "cli_81_at": [
+   [
+    22,
+    "quagmire-iii variant-beaufort pt=kryptos ct=kryptos key=pt"
+   ],
+   [
+    33,
+    "quagmire-iii vigenere pt=kryptos ct=kryptos key=pt"
+   ]
+  ],
+  "cli_81_rows": 486,
+  "mine_81_best": 5,
+  "mine_81_at": [
+   [
+    22,
+    "quagmire-iii variant-beaufort pt=kryptos ct=kryptos key=pt"
+   ],
+   [
+    33,
+    "quagmire-iii vigenere pt=kryptos ct=kryptos key=pt"
+   ]
+  ],
+  "all_rows_agree_107": true,
+  "all_rows_agree_81": true,
+  "cli_107_all18_best": 4,
+  "cli_81x2_all18_best": 5,
+  "cli_107_configs": 612,
+  "cli_81x2_configs": 1602
+ },
+ "control_plant": {
+  "order_1234": [
+   "L2",
+   "L6",
+   "L3",
+   "L4",
+   "L7",
+   "L1",
+   "L5"
+  ],
+  "stream": "UITATERPRETNIEEELATEGIDSOSEEEEESECROFEEWODAHSEEEYROMEMEEEDICULQRELBISIVNIEEEEEEEYLLAUTRIVEEENOITISOPRUOYSIT",
+  "planted_found_24": true,
+  "full_score_configs_on_synthetic": [
+   {
+    "order_index": 1234,
+    "order": "2634715",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "E-kept-107",
+    "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    "offset": 5,
+    "matches": 24
+   },
+   {
+    "order_index": 1234,
+    "order": "2634715",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "E-kept-106",
+    "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    "offset": 5,
+    "matches": 24
+   },
+   {
+    "order_index": 1234,
+    "order": "2634715",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "E-kept-107",
+    "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    "offset": 5,
+    "matches": 24
+   },
+   {
+    "order_index": 1234,
+    "order": "2634715",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "E-kept-106",
+    "tableau": "quagmire-iii beaufort pt=kryptos ct=kryptos",
+    "offset": 5,
+    "matches": 24
+   }
+  ],
+  "one_anchor_changed_score": 23
+ },
+ "note_primary": "primary subset computed separately below with direction=forward only",
+ "primary_wiki_order_forward": {
+  "configs": 1224,
+  "histogram": [
+   480,
+   479,
+   203,
+   46,
+   12,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 5,
+  "best_configs": [
+   {
+    "order_index": 0,
+    "spelling": "INTERPRETATIT",
+    "direction": "forward",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 33,
+    "matches": 5
+   },
+   {
+    "order_index": 0,
+    "spelling": "INTERPRETATIT",
+    "direction": "forward",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii variant-beaufort pt=kryptos ct=kryptos",
+    "offset": 22,
+    "matches": 5
+   },
+   {
+    "order_index": 0,
+    "spelling": "INTERPRETATIU",
+    "direction": "forward",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 33,
+    "matches": 5
+   },
+   {
+    "order_index": 0,
+    "spelling": "INTERPRETATIU",
+    "direction": "forward",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii variant-beaufort pt=kryptos ct=kryptos",
+    "offset": 22,
+    "matches": 5
+   }
+  ],
+  "familywise_expected_at_best": 2.3711194600889947
+ },
+ "secondary_all_orders": {
+  "configs": 12337920,
+  "histogram": [
+   5032982,
+   4684044,
+   1960025,
+   538117,
+   103961,
+   16923,
+   1726,
+   128,
+   14,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 8,
+  "best_configs": [
+   {
+    "order_index": 462,
+    "order": "1573246",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 13,
+    "matches": 8
+   },
+   {
+    "order_index": 462,
+    "order": "1573246",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 13,
+    "matches": 8
+   },
+   {
+    "order_index": 1035,
+    "order": "2461573",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 47,
+    "matches": 8
+   },
+   {
+    "order_index": 1035,
+    "order": "2461573",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 47,
+    "matches": 8
+   },
+   {
+    "order_index": 1596,
+    "order": "3246157",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 59,
+    "matches": 8
+   },
+   {
+    "order_index": 1596,
+    "order": "3246157",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 59,
+    "matches": 8
+   },
+   {
+    "order_index": 2657,
+    "order": "4615732",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 27,
+    "matches": 8
+   },
+   {
+    "order_index": 2657,
+    "order": "4615732",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 27,
+    "matches": 8
+   },
+   {
+    "order_index": 3537,
+    "order": "5732461",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 76,
+    "matches": 8
+   },
+   {
+    "order_index": 3537,
+    "order": "5732461",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 76,
+    "matches": 8
+   },
+   {
+    "order_index": 3692,
+    "order": "6157324",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 16,
+    "matches": 8
+   },
+   {
+    "order_index": 3692,
+    "order": "6157324",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 16,
+    "matches": 8
+   },
+   {
+    "order_index": 4594,
+    "order": "7324615",
+    "spelling": "INTERPRETATIT",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 61,
+    "matches": 8
+   },
+   {
+    "order_index": 4594,
+    "order": "7324615",
+    "spelling": "INTERPRETATIU",
+    "direction": "reversed",
+    "variant": "stripped-81",
+    "tableau": "quagmire-iii vigenere pt=kryptos ct=kryptos",
+    "offset": 61,
+    "matches": 8
+   }
+  ],
+  "n_best_listed": 14,
+  "full_score_configs": [],
+  "familywise_expected_at_best": 24.953990550211415,
+  "expected_histogram_binomial": [
+   4813287.540739843,
+   4620756.03911025,
+   2125547.7779907146,
+   623494.0148772763,
+   130933.74312422803,
+   20949.398899876487,
+   2653.590527317688,
+   272.94073995267655,
+   23.199962895977507,
+   1.6497751392695112,
+   0.09898650835617069,
+   0.00503931315267778,
+   0.00021837023661603719,
+   8.062901044284451e-06,
+   2.53405461391797e-07,
+   6.75747897044792e-09,
+   1.5204327683507823e-10,
+   2.8619910933661777e-12,
+   4.451986145236277e-14,
+   5.623561446614245e-16,
+   5.623561446614245e-18,
+   4.284618245039425e-20,
+   2.337064497294232e-22,
+   8.128919990588633e-25,
+   1.3548199984314388e-27
+  ]
+ }
+}

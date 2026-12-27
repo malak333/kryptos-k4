@@ -1,0 +1,3 @@
+control_passed True
+k4 sat periods [] certs True True
+null total sat 0 min cert 1000

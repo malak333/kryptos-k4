@@ -1,0 +1,200 @@
+[
+ {
+  "planted_period": 2,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   2,
+   480
+  ]
+ },
+ {
+  "planted_period": 3,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   3
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   3
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   6,
+   480
+  ]
+ },
+ {
+  "planted_period": 4,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   3
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   5,
+   480
+  ]
+ },
+ {
+  "planted_period": 5,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   2,
+   480
+  ]
+ },
+ {
+  "planted_period": 7,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   0,
+   480
+  ]
+ },
+ {
+  "planted_period": 11,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   4
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   1
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   5,
+   480
+  ]
+ },
+ {
+  "planted_period": 13,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   4
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   4,
+   480
+  ]
+ },
+ {
+  "planted_period": 26,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   0,
+   480
+  ]
+ },
+ {
+  "planted_period": 40,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   1
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   0,
+   480
+  ]
+ },
+ {
+  "planted_period": 63,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   0
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   0,
+   480
+  ]
+ },
+ {
+  "planted_period": 97,
+  "planted_cube_satisfies_anchors": true,
+  "solver_sat": true,
+  "solver_solution_verifies": true,
+  "corrupt_random_letter_trials_solvable_at_planted_period": [
+   20,
+   2
+  ],
+  "corrupt_to_anchor_letter_trials_solvable_at_planted_period": [
+   20,
+   1
+  ],
+  "corrupted_runs_solvable_at_periods_2_13": [
+   0,
+   480
+  ]
+ }
+]

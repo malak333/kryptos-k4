@@ -33,6 +33,11 @@ archive-discovered, or private plaintext.
   is a direct running key, and no registered tableau implies an
   English-looking key at the anchors, so a key taken from any English text
   cannot fit them.
+- **A preregistered batch of 18 specific key sources fails.** Numeric
+  constants and sequences, progressive and Alberti stepped keys, Hill,
+  Chaocipher, trifid, 25-letter squares, and sculpture-text and layout keys
+  reproduce the anchors nowhere (F23,
+  [results/key-source-batch-v1](results/key-source-batch-v1/summary.md)).
 - **Every statistical lane so far is negative.** One source-backed observation
   (six web-page row-boundary positions) was scored against 86 lanes, and none
   survived. See [docs/negative-results.md](docs/negative-results.md).

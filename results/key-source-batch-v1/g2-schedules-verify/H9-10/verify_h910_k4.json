@@ -1,0 +1,1509 @@
+{
+ "cells": [
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 1,
+   "c": 23,
+   "n": 6,
+   "expected": 1.7130271533232845e-32,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 1,
+   "c": 23,
+   "n": 4107,
+   "expected": 1.1725670864497883e-29,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 2,
+   "c": 22,
+   "n": 6,
+   "expected": 4.45387059864054e-31,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 2,
+   "c": 22,
+   "n": 4107,
+   "expected": 3.0486744247694495e-28,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 3,
+   "c": 21,
+   "n": 6,
+   "expected": 1.1580063556465404e-29,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 3,
+   "c": 21,
+   "n": 4107,
+   "expected": 7.92655350440057e-27,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 4,
+   "c": 20,
+   "n": 6,
+   "expected": 3.010816524681005e-28,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 4,
+   "c": 20,
+   "n": 4107,
+   "expected": 2.0609039111441478e-25,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 5,
+   "c": 19,
+   "n": 6,
+   "expected": 7.828122964170613e-27,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 5,
+   "c": 19,
+   "n": 4107,
+   "expected": 5.358350168974784e-24,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 6,
+   "c": 18,
+   "n": 6,
+   "expected": 2.0353119706843596e-25,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 6,
+   "c": 18,
+   "n": 4107,
+   "expected": 1.3931710439334441e-22,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 7,
+   "c": 17,
+   "n": 6,
+   "expected": 5.291811123779334e-24,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 7,
+   "c": 17,
+   "n": 4107,
+   "expected": 3.6222447142269544e-21,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 8,
+   "c": 16,
+   "n": 6,
+   "expected": 1.3758708921826269e-22,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 8,
+   "c": 16,
+   "n": 4107,
+   "expected": 9.417836256990082e-20,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 9,
+   "c": 15,
+   "n": 6,
+   "expected": 3.57726431967483e-21,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 9,
+   "c": 15,
+   "n": 4107,
+   "expected": 2.4486374268174212e-18,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 10,
+   "c": 14,
+   "n": 6,
+   "expected": 9.300887231154557e-20,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 10,
+   "c": 14,
+   "n": 4107,
+   "expected": 6.366457309725295e-17,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 11,
+   "c": 13,
+   "n": 6,
+   "expected": 2.4182306801001853e-18,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 11,
+   "c": 13,
+   "n": 4107,
+   "expected": 1.6552789005285768e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 12,
+   "c": 12,
+   "n": 6,
+   "expected": 6.28739976826048e-17,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 12,
+   "c": 12,
+   "n": 4107,
+   "expected": 4.3037251413742993e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 13,
+   "c": 11,
+   "n": 6,
+   "expected": 1.6347239397477252e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 13,
+   "c": 11,
+   "n": 4107,
+   "expected": 1.1189685367573178e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 14,
+   "c": 10,
+   "n": 6,
+   "expected": 4.2502822433440854e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 14,
+   "c": 10,
+   "n": 4107,
+   "expected": 2.9093181955690266e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "T6",
+   "period": 15,
+   "c": 9,
+   "n": 6,
+   "expected": 1.105073383269462e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "a",
+   "set": "Treg",
+   "period": 15,
+   "c": 9,
+   "n": 4107,
+   "expected": 7.564227308479469e-10,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 1,
+   "c": 23,
+   "n": 6,
+   "expected": 1.7130271533232845e-32,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 1,
+   "c": 23,
+   "n": 4107,
+   "expected": 1.1725670864497883e-29,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 2,
+   "c": 22,
+   "n": 6,
+   "expected": 4.45387059864054e-31,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 2,
+   "c": 22,
+   "n": 4107,
+   "expected": 3.0486744247694495e-28,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 3,
+   "c": 21,
+   "n": 6,
+   "expected": 1.1580063556465404e-29,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 3,
+   "c": 21,
+   "n": 4107,
+   "expected": 7.92655350440057e-27,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 4,
+   "c": 20,
+   "n": 6,
+   "expected": 3.010816524681005e-28,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 4,
+   "c": 20,
+   "n": 4107,
+   "expected": 2.0609039111441478e-25,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 5,
+   "c": 19,
+   "n": 6,
+   "expected": 7.828122964170613e-27,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 5,
+   "c": 19,
+   "n": 4107,
+   "expected": 5.358350168974784e-24,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 6,
+   "c": 18,
+   "n": 6,
+   "expected": 2.0353119706843596e-25,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 6,
+   "c": 18,
+   "n": 4107,
+   "expected": 1.3931710439334441e-22,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 7,
+   "c": 17,
+   "n": 6,
+   "expected": 5.291811123779334e-24,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 7,
+   "c": 17,
+   "n": 4107,
+   "expected": 3.6222447142269544e-21,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 8,
+   "c": 16,
+   "n": 6,
+   "expected": 1.3758708921826269e-22,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 8,
+   "c": 16,
+   "n": 4107,
+   "expected": 9.417836256990082e-20,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 9,
+   "c": 15,
+   "n": 6,
+   "expected": 3.57726431967483e-21,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 9,
+   "c": 15,
+   "n": 4107,
+   "expected": 2.4486374268174212e-18,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 10,
+   "c": 14,
+   "n": 6,
+   "expected": 9.300887231154557e-20,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 10,
+   "c": 14,
+   "n": 4107,
+   "expected": 6.366457309725295e-17,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 11,
+   "c": 13,
+   "n": 6,
+   "expected": 2.4182306801001853e-18,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 11,
+   "c": 13,
+   "n": 4107,
+   "expected": 1.6552789005285768e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 12,
+   "c": 12,
+   "n": 6,
+   "expected": 6.28739976826048e-17,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 12,
+   "c": 12,
+   "n": 4107,
+   "expected": 4.3037251413742993e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 13,
+   "c": 11,
+   "n": 6,
+   "expected": 1.6347239397477252e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 13,
+   "c": 11,
+   "n": 4107,
+   "expected": 1.1189685367573178e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 14,
+   "c": 10,
+   "n": 6,
+   "expected": 4.2502822433440854e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 14,
+   "c": 10,
+   "n": 4107,
+   "expected": 2.9093181955690266e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 15,
+   "c": 9,
+   "n": 6,
+   "expected": 1.105073383269462e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 15,
+   "c": 9,
+   "n": 4107,
+   "expected": 7.564227308479469e-10,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 16,
+   "c": 8,
+   "n": 6,
+   "expected": 2.8731907965006018e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 16,
+   "c": 8,
+   "n": 4107,
+   "expected": 1.966699100204662e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 17,
+   "c": 8,
+   "n": 6,
+   "expected": 2.8731907965006018e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 17,
+   "c": 8,
+   "n": 4107,
+   "expected": 1.966699100204662e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 18,
+   "c": 10,
+   "n": 6,
+   "expected": 4.2502822433440854e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 18,
+   "c": 10,
+   "n": 4107,
+   "expected": 2.9093181955690266e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 19,
+   "c": 11,
+   "n": 6,
+   "expected": 1.6347239397477252e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 19,
+   "c": 11,
+   "n": 4107,
+   "expected": 1.1189685367573178e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 20,
+   "c": 10,
+   "n": 6,
+   "expected": 4.2502822433440854e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 20,
+   "c": 10,
+   "n": 4107,
+   "expected": 2.9093181955690266e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 21,
+   "c": 8,
+   "n": 6,
+   "expected": 2.8731907965006018e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 21,
+   "c": 8,
+   "n": 4107,
+   "expected": 1.966699100204662e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 22,
+   "c": 6,
+   "n": 6,
+   "expected": 1.9422769784344066e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 22,
+   "c": 6,
+   "n": 4107,
+   "expected": 1.3294885917383514e-05,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 23,
+   "c": 4,
+   "n": 6,
+   "expected": 1.312979237421659e-05,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 23,
+   "c": 4,
+   "n": 4107,
+   "expected": 0.008987342880151256,
+   "decidable": false,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 24,
+   "c": 2,
+   "n": 6,
+   "expected": 0.008875739644970414,
+   "decidable": false,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 24,
+   "c": 2,
+   "n": 4107,
+   "expected": 6.075443786982248,
+   "decidable": false,
+   "survivors": 5
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 25,
+   "c": 0,
+   "n": 6,
+   "expected": 6.0,
+   "decidable": false,
+   "survivors": 6
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 25,
+   "c": 0,
+   "n": 4107,
+   "expected": 4107.0,
+   "decidable": false,
+   "survivors": 4107
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 26,
+   "c": 0,
+   "n": 6,
+   "expected": 6.0,
+   "decidable": false,
+   "survivors": 6
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 26,
+   "c": 0,
+   "n": 4107,
+   "expected": 4107.0,
+   "decidable": false,
+   "survivors": 4107
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 27,
+   "c": 1,
+   "n": 6,
+   "expected": 0.23076923076923078,
+   "decidable": false,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 27,
+   "c": 1,
+   "n": 4107,
+   "expected": 157.96153846153848,
+   "decidable": false,
+   "survivors": 177
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 28,
+   "c": 2,
+   "n": 6,
+   "expected": 0.008875739644970414,
+   "decidable": false,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 28,
+   "c": 2,
+   "n": 4107,
+   "expected": 6.075443786982248,
+   "decidable": false,
+   "survivors": 3
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 29,
+   "c": 3,
+   "n": 6,
+   "expected": 0.0003413746017296313,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 29,
+   "c": 3,
+   "n": 4107,
+   "expected": 0.23367091488393263,
+   "decidable": false,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 30,
+   "c": 4,
+   "n": 6,
+   "expected": 1.312979237421659e-05,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 30,
+   "c": 4,
+   "n": 4107,
+   "expected": 0.008987342880151256,
+   "decidable": false,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 31,
+   "c": 5,
+   "n": 6,
+   "expected": 5.049920143929458e-07,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 31,
+   "c": 5,
+   "n": 4107,
+   "expected": 0.0003456670338519713,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 32,
+   "c": 6,
+   "n": 6,
+   "expected": 1.9422769784344066e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 32,
+   "c": 6,
+   "n": 4107,
+   "expected": 1.3294885917383514e-05,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 33,
+   "c": 7,
+   "n": 6,
+   "expected": 7.470296070901564e-10,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 33,
+   "c": 7,
+   "n": 4107,
+   "expected": 5.113417660532121e-07,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 34,
+   "c": 8,
+   "n": 6,
+   "expected": 2.8731907965006018e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 34,
+   "c": 8,
+   "n": 4107,
+   "expected": 1.966699100204662e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 35,
+   "c": 9,
+   "n": 6,
+   "expected": 1.105073383269462e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 35,
+   "c": 9,
+   "n": 4107,
+   "expected": 7.564227308479469e-10,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 36,
+   "c": 10,
+   "n": 6,
+   "expected": 4.2502822433440854e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 36,
+   "c": 10,
+   "n": 4107,
+   "expected": 2.9093181955690266e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 37,
+   "c": 11,
+   "n": 6,
+   "expected": 1.6347239397477252e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 37,
+   "c": 11,
+   "n": 4107,
+   "expected": 1.1189685367573178e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 38,
+   "c": 11,
+   "n": 6,
+   "expected": 1.6347239397477252e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 38,
+   "c": 11,
+   "n": 4107,
+   "expected": 1.1189685367573178e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 39,
+   "c": 11,
+   "n": 6,
+   "expected": 1.6347239397477252e-15,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 39,
+   "c": 11,
+   "n": 4107,
+   "expected": 1.1189685367573178e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 40,
+   "c": 10,
+   "n": 6,
+   "expected": 4.2502822433440854e-14,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 40,
+   "c": 10,
+   "n": 4107,
+   "expected": 2.9093181955690266e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 41,
+   "c": 9,
+   "n": 6,
+   "expected": 1.105073383269462e-12,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 41,
+   "c": 9,
+   "n": 4107,
+   "expected": 7.564227308479469e-10,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 42,
+   "c": 8,
+   "n": 6,
+   "expected": 2.8731907965006018e-11,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 42,
+   "c": 8,
+   "n": 4107,
+   "expected": 1.966699100204662e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 43,
+   "c": 7,
+   "n": 6,
+   "expected": 7.470296070901564e-10,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 43,
+   "c": 7,
+   "n": 4107,
+   "expected": 5.113417660532121e-07,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 44,
+   "c": 6,
+   "n": 6,
+   "expected": 1.9422769784344066e-08,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 44,
+   "c": 6,
+   "n": 4107,
+   "expected": 1.3294885917383514e-05,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 45,
+   "c": 5,
+   "n": 6,
+   "expected": 5.049920143929458e-07,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 45,
+   "c": 5,
+   "n": 4107,
+   "expected": 0.0003456670338519713,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "T6",
+   "period": 46,
+   "c": 4,
+   "n": 6,
+   "expected": 1.312979237421659e-05,
+   "decidable": true,
+   "survivors": 0
+  },
+  {
+   "variant": "b",
+   "set": "Treg",
+   "period": 46,
+   "c": 4,
+   "n": 4107,
+   "expected": 0.008987342880151256,
+   "decidable": false,
+   "survivors": 0
+  }
+ ],
+ "wcount": {
+  "configs": 2669550,
+  "hist": [
+   1035846,
+   1004139,
+   464705,
+   133572,
+   26970,
+   3885,
+   402,
+   30,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 8,
+  "n_best": 1,
+  "full": [],
+  "fw_expected": 5.399283304910138
+ },
+ "G": {
+  "a/L1": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "a/L2": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "a/L3": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "a/L4": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "a/L5": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "a/L6": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0101
+  },
+  "a/L7": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0003
+  },
+  "a/L8": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0134
+  },
+  "a/L9": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "a/L10": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0185
+  },
+  "a/L11": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0201
+  },
+  "a/L12": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0241
+  },
+  "a/L13": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0239
+  },
+  "a/L14": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0252
+  },
+  "a/L15": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0261
+  },
+  "b/p1": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "b/p2": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "b/p3": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "b/p4": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "b/p5": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "b/p6": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0095
+  },
+  "b/p7": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0003
+  },
+  "b/p8": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0004
+  },
+  "b/p9": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  },
+  "b/p10": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0009
+  },
+  "b/p11": {
+   "k4": true,
+   "shuffle_pass_rate": 0.5549
+  },
+  "b/p12": {
+   "k4": true,
+   "shuffle_pass_rate": 0.6029
+  },
+  "b/p13": {
+   "k4": false,
+   "shuffle_pass_rate": 0.6534
+  },
+  "b/p14": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0256
+  },
+  "b/p15": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7084
+  },
+  "b/p16": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7418
+  },
+  "b/p17": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7356
+  },
+  "b/p18": {
+   "k4": true,
+   "shuffle_pass_rate": 0.6748
+  },
+  "b/p19": {
+   "k4": true,
+   "shuffle_pass_rate": 0.6534
+  },
+  "b/p20": {
+   "k4": false,
+   "shuffle_pass_rate": 0.001
+  },
+  "b/p21": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0281
+  },
+  "b/p22": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7893
+  },
+  "b/p23": {
+   "k4": true,
+   "shuffle_pass_rate": 0.8571
+  },
+  "b/p24": {
+   "k4": true,
+   "shuffle_pass_rate": 0.9292
+  },
+  "b/p25": {
+   "k4": true,
+   "shuffle_pass_rate": 1.0
+  },
+  "b/p26": {
+   "k4": true,
+   "shuffle_pass_rate": 1.0
+  },
+  "b/p27": {
+   "k4": true,
+   "shuffle_pass_rate": 0.9656
+  },
+  "b/p28": {
+   "k4": true,
+   "shuffle_pass_rate": 0.9229
+  },
+  "b/p29": {
+   "k4": true,
+   "shuffle_pass_rate": 0.8899
+  },
+  "b/p30": {
+   "k4": true,
+   "shuffle_pass_rate": 0.857
+  },
+  "b/p31": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0298
+  },
+  "b/p32": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7987
+  },
+  "b/p33": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7591
+  },
+  "b/p34": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7356
+  },
+  "b/p35": {
+   "k4": true,
+   "shuffle_pass_rate": 0.0261
+  },
+  "b/p36": {
+   "k4": true,
+   "shuffle_pass_rate": 0.6748
+  },
+  "b/p37": {
+   "k4": true,
+   "shuffle_pass_rate": 0.6557
+  },
+  "b/p38": {
+   "k4": true,
+   "shuffle_pass_rate": 0.6534
+  },
+  "b/p39": {
+   "k4": false,
+   "shuffle_pass_rate": 0.6534
+  },
+  "b/p40": {
+   "k4": false,
+   "shuffle_pass_rate": 0.001
+  },
+  "b/p41": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7049
+  },
+  "b/p42": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0281
+  },
+  "b/p43": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7668
+  },
+  "b/p44": {
+   "k4": true,
+   "shuffle_pass_rate": 0.7893
+  },
+  "b/p45": {
+   "k4": true,
+   "shuffle_pass_rate": 0.8233
+  },
+  "b/p46": {
+   "k4": true,
+   "shuffle_pass_rate": 0.8571
+  },
+  "c/segment-mono": {
+   "k4": false,
+   "shuffle_pass_rate": 0.0
+  }
+ },
+ "decidable_cells_with_survivors": 0
+}

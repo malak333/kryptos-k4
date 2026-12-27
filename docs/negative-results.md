@@ -245,6 +245,37 @@ text is eliminated for the 37 registered alphabets.
 Limits: registered alphabets only; a key that is itself enciphered, non-English,
 or transposed is not covered.
 
+## Key-source batch v1 (F23)
+
+Preregistration: `experiments/key-source-batch/preregistration.md`, committed
+before scoring. Results: `results/key-source-batch-v1/summary.md`.
+
+Twenty-two specific hypotheses were registered; the 18 that need no download
+were scored. Each scorer recovered planted keys at 24/24 first, and an
+independent verifier re-implemented every check. None reproduces all 24
+anchor letters, and every best partial score is at chance.
+
+- **Numeric running keys.** The digits of pi, e, sqrt 2 and phi in four
+  groupings and base 26 (2.4 million configurations, best 8/24 against 4.85
+  expected), and nine integer sequences (best 7/24).
+- **Progressive and stepped keys.** Progressive periodic keys with any primer
+  of length 2–20 are impossible (exact). Stepped Alberti-disk keys on all
+  4,107 registered tableaux (3.1 billion configurations, best 11/24 against
+  1.34 expected), affine-polynomial keys, summed K1–K3 keyword keys,
+  line-restart keys, and W-delimited schedules in every decidable cell.
+- **Other families.** Hill n = 2 and 3, linear and affine, and n = 4 linear
+  as a single layer; Chaocipher with registered keyword wheels; trifid with
+  any cube at periods 2–97 (exact). Playfair, 5×5 bifid, Polybius and other
+  25-letter squares sharing one alphabet are impossible because K4 uses all
+  26 letters.
+- **Sculpture and layout.** Morse-plate and CIA-inscription keys; keyed
+  columnar at widths 9–16; sculpture-phrase Quagmire alphabets; the carved
+  panel layout; K3-style rotations of `?` plus K4.
+
+Limits: two- and four-square with two different squares, and Hill combined
+with a transposition, are not covered. H9-18 to H9-21 need downloaded corpora
+and are registered but not yet scored.
+
 ## Lessons
 
 1. One six-position observation cannot support dozens of models. Adding

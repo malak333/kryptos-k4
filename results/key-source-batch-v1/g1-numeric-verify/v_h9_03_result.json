@@ -1,0 +1,1041 @@
+{
+ "c_of_L": {
+  "2": 22,
+  "3": 21,
+  "4": 20,
+  "5": 19,
+  "6": 18,
+  "7": 17,
+  "8": 16,
+  "9": 15,
+  "10": 14,
+  "11": 13,
+  "12": 12,
+  "13": 11,
+  "14": 11,
+  "15": 9,
+  "16": 8,
+  "17": 7,
+  "18": 7,
+  "19": 9,
+  "20": 11
+ },
+ "c_of_L_matches_registered": true,
+ "expected_false_consistent": {
+  "mod26": 1.5250062384726345e-07,
+  "digit_phase0": 1.3969809641640001e-14
+ },
+ "A_k4": {
+  "mod26_any_phase": 0,
+  "mod26_phase0": 0,
+  "digit_phase0": 0,
+  "digit_any_phase": 0,
+  "digit_any_phase_P2phased": 0,
+  "phase_absorption_mismatch_mod26": 0
+ },
+ "A_k4_cells": {
+  "mod26_any_phase": [],
+  "mod26_phase0": [],
+  "digit_phase0": [],
+  "digit_any_phase": [],
+  "digit_any_phase_P2phased": []
+ },
+ "regression_s0_consistent_cells": 0,
+ "B": {
+  "configs": 78000,
+  "hist": [
+   30510,
+   29173,
+   13300,
+   3983,
+   884,
+   131,
+   18,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "best": 7,
+  "hits": [
+   [
+    "M1",
+    6,
+    23,
+    "P1",
+    [
+     "STD",
+     "STD",
+     "var"
+    ]
+   ]
+  ],
+  "hist_equals_scorer": true,
+  "familywise_expected": 1.8832825127108344
+ },
+ "generic_plants": [
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "vig"
+   ],
+   "L": 18,
+   "s": 18,
+   "rule": "P1",
+   "digit": false,
+   "phi": 15,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "var"
+   ],
+   "L": 18,
+   "s": 3,
+   "rule": "P2",
+   "digit": false,
+   "phi": 6,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "beau"
+   ],
+   "L": 6,
+   "s": 12,
+   "rule": "P1",
+   "digit": true,
+   "phi": 4,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "vig"
+   ],
+   "L": 16,
+   "s": 8,
+   "rule": "P2",
+   "digit": true,
+   "phi": 11,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "var"
+   ],
+   "L": 17,
+   "s": 18,
+   "rule": "P1",
+   "digit": false,
+   "phi": 8,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "beau"
+   ],
+   "L": 4,
+   "s": 24,
+   "rule": "P2",
+   "digit": false,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "vig"
+   ],
+   "L": 6,
+   "s": 10,
+   "rule": "P1",
+   "digit": true,
+   "phi": 5,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "var"
+   ],
+   "L": 9,
+   "s": 2,
+   "rule": "P2",
+   "digit": true,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "beau"
+   ],
+   "L": 16,
+   "s": 2,
+   "rule": "P1",
+   "digit": false,
+   "phi": 1,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "vig"
+   ],
+   "L": 9,
+   "s": 1,
+   "rule": "P2",
+   "digit": false,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "var"
+   ],
+   "L": 14,
+   "s": 5,
+   "rule": "P1",
+   "digit": true,
+   "phi": 0,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "beau"
+   ],
+   "L": 6,
+   "s": 8,
+   "rule": "P2",
+   "digit": true,
+   "phi": 5,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "vig"
+   ],
+   "L": 18,
+   "s": 12,
+   "rule": "P1",
+   "digit": false,
+   "phi": 11,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "var"
+   ],
+   "L": 19,
+   "s": 19,
+   "rule": "P2",
+   "digit": false,
+   "phi": 9,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "beau"
+   ],
+   "L": 15,
+   "s": 18,
+   "rule": "P1",
+   "digit": true,
+   "phi": 9,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "vig"
+   ],
+   "L": 4,
+   "s": 15,
+   "rule": "P2",
+   "digit": true,
+   "phi": 2,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "var"
+   ],
+   "L": 2,
+   "s": 20,
+   "rule": "P1",
+   "digit": false,
+   "phi": 1,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "beau"
+   ],
+   "L": 5,
+   "s": 17,
+   "rule": "P2",
+   "digit": false,
+   "phi": 1,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "vig"
+   ],
+   "L": 18,
+   "s": 4,
+   "rule": "P1",
+   "digit": true,
+   "phi": 2,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "var"
+   ],
+   "L": 17,
+   "s": 14,
+   "rule": "P2",
+   "digit": true,
+   "phi": 1,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "beau"
+   ],
+   "L": 14,
+   "s": 17,
+   "rule": "P1",
+   "digit": false,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "vig"
+   ],
+   "L": 2,
+   "s": 16,
+   "rule": "P2",
+   "digit": false,
+   "phi": 0,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "var"
+   ],
+   "L": 16,
+   "s": 16,
+   "rule": "P1",
+   "digit": true,
+   "phi": 7,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "beau"
+   ],
+   "L": 16,
+   "s": 21,
+   "rule": "P2",
+   "digit": true,
+   "phi": 6,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "vig"
+   ],
+   "L": 12,
+   "s": 10,
+   "rule": "P1",
+   "digit": false,
+   "phi": 0,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "var"
+   ],
+   "L": 11,
+   "s": 10,
+   "rule": "P2",
+   "digit": false,
+   "phi": 2,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "beau"
+   ],
+   "L": 19,
+   "s": 15,
+   "rule": "P1",
+   "digit": true,
+   "phi": 10,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "vig"
+   ],
+   "L": 15,
+   "s": 3,
+   "rule": "P2",
+   "digit": true,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "var"
+   ],
+   "L": 16,
+   "s": 11,
+   "rule": "P1",
+   "digit": false,
+   "phi": 4,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "beau"
+   ],
+   "L": 9,
+   "s": 6,
+   "rule": "P2",
+   "digit": false,
+   "phi": 4,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "vig"
+   ],
+   "L": 15,
+   "s": 4,
+   "rule": "P1",
+   "digit": true,
+   "phi": 8,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "var"
+   ],
+   "L": 6,
+   "s": 16,
+   "rule": "P2",
+   "digit": true,
+   "phi": 4,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "beau"
+   ],
+   "L": 20,
+   "s": 24,
+   "rule": "P1",
+   "digit": false,
+   "phi": 11,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "vig"
+   ],
+   "L": 9,
+   "s": 22,
+   "rule": "P2",
+   "digit": false,
+   "phi": 2,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "var"
+   ],
+   "L": 13,
+   "s": 18,
+   "rule": "P1",
+   "digit": true,
+   "phi": 11,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "beau"
+   ],
+   "L": 16,
+   "s": 25,
+   "rule": "P2",
+   "digit": true,
+   "phi": 5,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "vig"
+   ],
+   "L": 14,
+   "s": 20,
+   "rule": "P1",
+   "digit": false,
+   "phi": 10,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "var"
+   ],
+   "L": 12,
+   "s": 24,
+   "rule": "P2",
+   "digit": false,
+   "phi": 0,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "STD",
+    "beau"
+   ],
+   "L": 10,
+   "s": 2,
+   "rule": "P1",
+   "digit": true,
+   "phi": 2,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "vig"
+   ],
+   "L": 9,
+   "s": 15,
+   "rule": "P2",
+   "digit": true,
+   "phi": 1,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "var"
+   ],
+   "L": 17,
+   "s": 22,
+   "rule": "P1",
+   "digit": false,
+   "phi": 0,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "STD",
+    "KRY",
+    "beau"
+   ],
+   "L": 5,
+   "s": 4,
+   "rule": "P2",
+   "digit": false,
+   "phi": 4,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "vig"
+   ],
+   "L": 4,
+   "s": 21,
+   "rule": "P1",
+   "digit": true,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "var"
+   ],
+   "L": 7,
+   "s": 21,
+   "rule": "P2",
+   "digit": true,
+   "phi": 4,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "STD",
+    "beau"
+   ],
+   "L": 14,
+   "s": 1,
+   "rule": "P1",
+   "digit": false,
+   "phi": 11,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "vig"
+   ],
+   "L": 11,
+   "s": 24,
+   "rule": "P2",
+   "digit": false,
+   "phi": 7,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": false
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "var"
+   ],
+   "L": 17,
+   "s": 16,
+   "rule": "P1",
+   "digit": true,
+   "phi": 3,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": false,
+   "scorer_digit_phase_extended": true
+  },
+  {
+   "tab": [
+    "KRY",
+    "KRY",
+    "beau"
+   ],
+   "L": 2,
+   "s": 6,
+   "rule": "P2",
+   "digit": true,
+   "phi": 0,
+   "my_consistent": true,
+   "my_primer_recovered": true,
+   "scorer_consistent": true,
+   "scorer_digit_registered_phase0_reading": true,
+   "scorer_digit_phase_extended": true
+  }
+ ],
+ "specific_plants": [
+  {
+   "plant": [
+    "M1",
+    "P1",
+    3,
+    7,
+    [
+     "KRY",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "ABSCISSA/std",
+    "P1",
+    2,
+    7,
+    [
+     "KRY",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "ABSCISSA/kry",
+    "P1",
+    2,
+    7,
+    [
+     "KRY",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "M2",
+    "P2",
+    6,
+    25,
+    [
+     "STD",
+     "KRY",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "PALIMPSEST/kry",
+    "P2",
+    9,
+    1,
+    [
+     "KRY",
+     "STD",
+     "vig"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "ILOE/std",
+    "P1",
+    3,
+    13,
+    [
+     "STD",
+     "STD",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "M7",
+    "P1",
+    1,
+    24,
+    [
+     "KRY",
+     "STD",
+     "var"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  },
+  {
+   "plant": [
+    "M6",
+    "P2",
+    7,
+    11,
+    [
+     "STD",
+     "KRY",
+     "beau"
+    ]
+   ],
+   "my_score": 24,
+   "scorer_found_24": true,
+   "n_hits": 1
+  }
+ ],
+ "all_controls_pass": true,
+ "digit_plants_failing_registered_phase0_digit_test": 10,
+ "digit_plants_total": 24
+}

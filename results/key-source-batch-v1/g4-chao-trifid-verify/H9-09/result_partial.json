@@ -1,0 +1,1440 @@
+{
+ "plants": [
+  {
+   "p": 2,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 3,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 4,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 5,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 7,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 13,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 24,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 25,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 33,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 34,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 48,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 49,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 50,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 64,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 74,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 96,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 97,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 39,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 5,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 47,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 19,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 28,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 48,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 69,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 7,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 80,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 16,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 86,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 42,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 54,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 65,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 77,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 87,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 20,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 86,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 67,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 9,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 15,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 20,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  },
+  {
+   "p": 14,
+   "ct_has_27th": true,
+   "equalities_hold_under_true_cube": true,
+   "my_solver_sat_verified": true,
+   "scorer_solver1_sat_verified": true,
+   "scorer_solver2_sat": true,
+   "scorer_encipher_matches_mine": true,
+   "n_collisions_true": 0
+  }
+ ],
+ "control_passed": true,
+ "k4": [
+  {
+   "p": 2,
+   "collisions": [
+    "ACIKLPRSTVZ",
+    "BHNQ",
+    "GY",
+    "MO"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 3,
+   "collisions": [
+    "ACEFGHIKLMNOPQRSTVZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 4,
+   "collisions": [
+    "ACEFGHIKLMNOPQRSTVYZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 5,
+   "collisions": [
+    "EFHKLNOPQRSTVZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 6,
+   "collisions": [
+    "ABEFGHLNOPQRSTV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 7,
+   "collisions": [
+    "ABCEFGHKLNOPQRSTVZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 8,
+   "collisions": [
+    "ACEGHKMOPQRSTVY",
+    "BN"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 9,
+   "collisions": [
+    "ABCEKLMNPRTVWZ",
+    "FOQS"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 10,
+   "collisions": [
+    "ACEFGHKLNOPQRSTVWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 11,
+   "collisions": [
+    "ABCEFGKLNOPQRSTW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 12,
+   "collisions": [
+    "ABCEFGHLMNOPQRSTV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 13,
+   "collisions": [
+    "AEHIKLNOPQRSTVW",
+    "FZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 14,
+   "collisions": [
+    "ABCEFHILMNQRSTYZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 15,
+   "collisions": [
+    "AI",
+    "BCEFGHKLNORSTV",
+    "JP"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 16,
+   "collisions": [
+    "ABCDEGKNOPRSTVWY",
+    "FL"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 17,
+   "collisions": [
+    "ABCDGIKLMNOQRSTW",
+    "FHPV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 18,
+   "collisions": [
+    "ABCEFHIKLMNOPQRSTWYZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 19,
+   "collisions": [
+    "ABCEFHIKLNOPQRSTVW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 20,
+   "collisions": [
+    "ABDEFHLNORTW",
+    "GP"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 21,
+   "collisions": [
+    "ABCEFKLNPQRSTVZ",
+    "OWX"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 22,
+   "collisions": [
+    "AEGLNOQRSTW",
+    "CJ",
+    "HI"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 23,
+   "collisions": [
+    "ABCEGIKLMNOQRSTV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 24,
+   "collisions": [
+    "ABCDEFHJLMNOQRSTV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 25,
+   "collisions": [
+    "ACDEHIKLNOPQRSTVY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 26,
+   "collisions": [
+    "ACEGHIKLOPQRSTW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 27,
+   "collisions": [
+    "ACDEFGIKLNOQRSTWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 28,
+   "collisions": [
+    "ABCEFGHIKLMNOPQRSTWXZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 29,
+   "collisions": [
+    "ABCFGJKLNOPRST"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 30,
+   "collisions": [
+    "ABCDEFGHIJKLNOPRST"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 31,
+   "collisions": [
+    "BDEGHIKLNORSTW",
+    "PY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 32,
+   "collisions": [
+    "ABDGHKLNORSTUY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 33,
+   "collisions": [
+    "ABCEFGHKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 34,
+   "collisions": [
+    "ABEFGHKLMNOSTU",
+    "RW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 35,
+   "collisions": [
+    "ABCEFGHKLNOSTUXZ",
+    "IW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 36,
+   "collisions": [
+    "ABCEFGHIKLMNORSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 37,
+   "collisions": [
+    "ABCEFGHKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 38,
+   "collisions": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 39,
+   "collisions": [
+    "ABCEFGHIKLNORSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 40,
+   "collisions": [
+    "AEGHLNORTUW",
+    "BIS"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 41,
+   "collisions": [
+    "ABDEGHLNORTUW",
+    "FSV",
+    "IJ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 42,
+   "collisions": [
+    "AB",
+    "CEN",
+    "FV",
+    "GHJKQRTW",
+    "OUX"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 43,
+   "collisions": [
+    "AEGHLNOQSTUVW",
+    "JK"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 44,
+   "collisions": [
+    "AEGHKLNOQRSTUV",
+    "CJ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 45,
+   "collisions": [
+    "ABCDEGHIJKLNOQRSTUV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 46,
+   "collisions": [
+    "ADEGHIJKLNOQRSTUV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 47,
+   "collisions": [
+    "BEGHIJKLQRST",
+    "DOU"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 48,
+   "collisions": [
+    "ACDEFGHJLOQRTU",
+    "NV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 49,
+   "collisions": [
+    "AEHIJKLOQRSTUZ",
+    "DG"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 50,
+   "collisions": [
+    "ACEFHKLOPQRSTUV",
+    "IN"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 51,
+   "collisions": [
+    "ACEFGHIKLNOPQRSTUV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 52,
+   "collisions": [
+    "ACEFGHIKLNOPQRSTUW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 53,
+   "collisions": [
+    "ACEGHIKLNOPQRSTUW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 54,
+   "collisions": [
+    "ACEGHIKLNOPQRTUW",
+    "SZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 55,
+   "collisions": [
+    "ACEGHKLNOPQRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 56,
+   "collisions": [
+    "ABCEFGHIKLNOPQRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 57,
+   "collisions": [
+    "ABCEFGHIKLNOPQRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 58,
+   "collisions": [
+    "ABCEGHKLNOPRSTUWZ",
+    "FI"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 59,
+   "collisions": [
+    "ABCEGHKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 60,
+   "collisions": [
+    "ABCDEFGHIKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 61,
+   "collisions": [
+    "ABCDEGHIJKLNOPRSTUWY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 62,
+   "collisions": [
+    "ADEGHIJKLNORSTU",
+    "PY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 63,
+   "collisions": [
+    "ADEGHJKLNORSTU",
+    "CP"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 64,
+   "collisions": [
+    "AEGHJKLNORSTUY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 65,
+   "collisions": [
+    "ACEGHJKLNORSTUV"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 66,
+   "collisions": [
+    "ACEGHJKLNORSTUZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 67,
+   "collisions": [
+    "ACDEGHIKLNORSTUVZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 68,
+   "collisions": [
+    "ADEGHIKLMNORSTU"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 69,
+   "collisions": [
+    "ADEGHIKLNORSTUX",
+    "BF",
+    "CMZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 70,
+   "collisions": [
+    "ABCEFGHIKLORSTUXZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 71,
+   "collisions": [
+    "ABCDEFGHIKLMNORSTUZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 72,
+   "collisions": [
+    "ACFGHIKLNORSTUZ",
+    "DW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 73,
+   "collisions": [
+    "ACEFGHILNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 74,
+   "collisions": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 75,
+   "collisions": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 76,
+   "collisions": [
+    "ABCEFGHIKLNOPRSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 77,
+   "collisions": [
+    "ACEFGHIKLNORSTUWZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 78,
+   "collisions": [
+    "ABEGIKLNOSTUWZ",
+    "CR"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 79,
+   "collisions": [
+    "ABCDEFGHIKLNORSTUW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 80,
+   "collisions": [
+    "ABEFGHILNORSTUW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 81,
+   "collisions": [
+    "ABEFGHLNORSTUWY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 82,
+   "collisions": [
+    "BP",
+    "DR",
+    "GJLNOSTUW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 83,
+   "collisions": [
+    "AP",
+    "EGHOQRSTUWY"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 84,
+   "collisions": [
+    "CR",
+    "ELP",
+    "GKX",
+    "JW",
+    "NV",
+    "OU",
+    "QT"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 85,
+   "collisions": [
+    "AHLQSTY",
+    "GR",
+    "OU"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 86,
+   "collisions": [
+    "AEGHLNOPQRTUV",
+    "IX",
+    "JK",
+    "SW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 87,
+   "collisions": [
+    "ACEGHIJKLNOPQRSTUVW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 88,
+   "collisions": [
+    "AEGHKLMNOQRSTUV",
+    "CJ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 89,
+   "collisions": [
+    "AMV",
+    "BF",
+    "CDEGHIJKLNOQRSTU"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 90,
+   "collisions": [
+    "ACR",
+    "BEJSTZ",
+    "DGIOU",
+    "FLM",
+    "KQ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 91,
+   "collisions": [
+    "ABCEFGHIJKLOQRSTUZ"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 92,
+   "collisions": [
+    "CKR",
+    "DGILN",
+    "EM",
+    "FH",
+    "JTZ",
+    "OSU"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 93,
+   "collisions": [
+    "BDEGIJKLNOSTUZ",
+    "CR",
+    "MP"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 94,
+   "collisions": [
+    "BEFGHIKLNPRSTZ",
+    "COU"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 95,
+   "collisions": [
+    "ADEGIJLOPU",
+    "BQ",
+    "CKR"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 96,
+   "collisions": [
+    "ABCDEFGHIJKLNOPQRSTUW"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  },
+  {
+   "p": 97,
+   "collisions": [
+    "ACEGHIKLOPQRSTUW",
+    "BF"
+   ],
+   "my_solver_sat": false,
+   "solve_s": 0.0,
+   "scorer_cert_same": true,
+   "scorer_sat": false
+  }
+ ],
+ "k4_sat_periods": [],
+ "k4_all_have_collision_cert": true,
+ "k4_cert_agree_with_scorer": true
+}

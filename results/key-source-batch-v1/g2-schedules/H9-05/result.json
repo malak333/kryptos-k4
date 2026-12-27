@@ -1,0 +1,79 @@
+{
+ "hypothesis": "H9-05",
+ "configs_tested": 843648,
+ "best_score": 8,
+ "n_configs_at_best": 4,
+ "histogram": {
+  "0": 331244,
+  "1": 313988,
+  "2": 143840,
+  "3": 43218,
+  "4": 9604,
+  "5": 1536,
+  "6": 196,
+  "7": 18,
+  "8": 4,
+  "9": 0,
+  "10": 0,
+  "11": 0,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0
+ },
+ "familywise_expected_at_best": 1.7063155069659035,
+ "full_score_configs": [],
+ "best_configs": [
+  {
+   "N_p": "standard",
+   "N_c": "standard",
+   "alpha": 25,
+   "a": 4,
+   "b": 12,
+   "d": 2,
+   "score": 8
+  },
+  {
+   "N_p": "standard",
+   "N_c": "standard",
+   "alpha": 25,
+   "a": 4,
+   "b": 25,
+   "d": 15,
+   "score": 8
+  },
+  {
+   "N_p": "standard",
+   "N_c": "kryptos",
+   "alpha": 11,
+   "a": 11,
+   "b": 3,
+   "d": 4,
+   "score": 8
+  },
+  {
+   "N_p": "standard",
+   "N_c": "kryptos",
+   "alpha": 11,
+   "a": 11,
+   "b": 16,
+   "d": 17,
+   "score": 8
+  }
+ ],
+ "check_alpha1_d0_same_numbering_survivors": [],
+ "check_period26_vigenere_consistent_independent": {
+  "standard": false,
+  "kryptos": false
+ },
+ "check_bean_violations": []
+}

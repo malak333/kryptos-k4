@@ -1,0 +1,134 @@
+[
+ {
+  "plant": "registered (a) KRYPTOS Vig p6",
+  "tableau": "vigenere pt=kryptos ct=kryptos",
+  "variant": "a",
+  "period": 6,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "vigenere pt=kryptos ct=kryptos",
+   "variant-beaufort pt=kryptos ct=kryptos"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "registered (b) KRYPTOS Vig p6",
+  "tableau": "vigenere pt=kryptos ct=kryptos",
+  "variant": "b",
+  "period": 6,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "vigenere pt=kryptos ct=kryptos",
+   "variant-beaufort pt=kryptos ct=kryptos"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "(a) L=15 mixed",
+  "tableau": "vigenere pt=northeast ct=northeast",
+  "variant": "a",
+  "period": 15,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "vigenere pt=northeast ct=northeast",
+   "variant-beaufort pt=northeast ct=northeast"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "(a) L=13 beaufort",
+  "tableau": "beaufort pt=enigma ct=standard",
+  "variant": "a",
+  "period": 13,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "beaufort pt=enigma ct=standard"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "(b) p=46 mixed",
+  "tableau": "beaufort pt=mengenlehreuhr ct=giza",
+  "variant": "b",
+  "period": 46,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "beaufort pt=mengenlehreuhr ct=giza"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "(b) p=33 variant",
+  "tableau": "variant-beaufort pt=standard ct=kryptos",
+  "variant": "b",
+  "period": 33,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "vigenere pt=standard ct=kryptos",
+   "variant-beaufort pt=standard ct=kryptos"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "(b) p=1",
+  "tableau": "beaufort pt=abscissa ct=tutankhamun",
+  "variant": "b",
+  "period": 1,
+  "scorer_survives": true,
+  "scorer_survivors": [
+   "beaufort pt=abscissa ct=tutankhamun"
+  ],
+  "verifier_survives": true,
+  "scorer_G_cell_solvable": true
+ },
+ {
+  "plant": "(c) W-count",
+  "tableau": "variant-beaufort pt=tutankhamun ct=worldclock",
+  "a": 17,
+  "b": 21,
+  "scorer_found": true,
+  "verifier_found": true
+ },
+ {
+  "plant": "(c) W-count",
+  "tableau": "beaufort pt=eastnortheast ct=pyramid",
+  "a": 12,
+  "b": 8,
+  "scorer_found": true,
+  "verifier_found": true
+ },
+ {
+  "plant": "(c) W-count",
+  "tableau": "variant-beaufort pt=clock ct=urania",
+  "a": 14,
+  "b": 3,
+  "scorer_found": true,
+  "verifier_found": true
+ },
+ {
+  "plant": "G (a) L=8",
+  "scorer_solvable": true,
+  "verifier_solvable": true
+ },
+ {
+  "plant": "G (b) p=33",
+  "scorer_solvable": true,
+  "verifier_solvable": true
+ },
+ {
+  "plant": "G (b) p=15",
+  "scorer_solvable": true,
+  "verifier_solvable": true
+ },
+ {
+  "plant": "G (c) segment-mono",
+  "scorer_solvable": true,
+  "verifier_solvable": true
+ }
+]
