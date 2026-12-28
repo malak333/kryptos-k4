@@ -1,0 +1,22 @@
+# H10-04 verifier: exact commands (run from this directory)
+export CARGO_TARGET_DIR=/private/tmp/claude-501/s/975650578455/scratchpad/v1004target
+(cd v1004 && cargo build --release --offline)
+B=$CARGO_TARGET_DIR/release/v1004
+shasum -a 256 ../../../experiments/structural-batch-v2/preregistration.md      # d563c1f8...a5b matches
+$B control > control.jsonl                                    # planted controls a-e, 100 trials per cell x sign (d via CRT solver, others generic)
+SOLVER=crt     $B autokey 0 2000000000 > autokey_k4_crt.jsonl         # K4, all 21 rows x 96 lags, CRT solver, end-to-end re-encryption of every a-d witness
+SOLVER=generic $B autokey 0 10000000   > autokey_k4_generic.jsonl     # K4, second (plain Z26 GAC + Hall matching) solver
+NOSYM=1 SOLVER=crt $B autokey 0 2000000000 > autokey_k4_crt_nosym.jsonl   # K4 without symmetry breaking
+SOLVER=crt $B autokey 200 2000000000 > autokey_null_crt.jsonl         # my 200 shuffles (splitmix64), all cells
+SOLVER=generic CELLSEL=a,b,c,e-a,e-b,e-c $B autokey 200 10000000 > autokey_null_generic.jsonl
+NOSYM=1 SOLVER=crt CELLSEL=d $B autokey 20 2000000000 > autokey_null_d_nosym_20.jsonl
+SHUFFLE_FILE=../H10-04/shuffled_ciphertexts.json SOLVER=crt $B autokey 200 2000000000 > autokey_null_crt_analystshuffles.jsonl
+$B dump 200 > my_shuffles.json
+python3 py_ab_check.py ../H10-04/shuffled_ciphertexts.json > py_ab_check.json       # pure-Python a,b,e-a,e-b
+python3 py_ab_check.py my_shuffles.json > py_ab_check_myshuffles.json
+python3 lagfmt.py autokey_k4_crt.jsonl                        # readable per-lag table
+$B selfkey 0   > selfkey_k4.jsonl                              # cell f, K4, reading A (pi=order) and B (pi=inverse(order)), per variant
+$B selfkey 200 > selfkey.jsonl                                 # cell f, K4 + my 200 shuffles (reading A)
+SHUFFLE_FILE=../H10-04/shuffled_ciphertexts.json $B selfkey 200 > selfkey_analystshuffles.jsonl
+$B selfkey-control 20 > selfkey_control.jsonl                  # cell f planted control
+# scratch_v0/: partial outputs from an earlier, weaker version of the generic solver (stopped; not used).

@@ -1134,7 +1134,7 @@ pub fn run_elimination(options: EliminationOptions) -> EliminationReport {
         ));
     }
     EliminationReport {
-        structural: structural_facts(48),
+        structural: structural_facts(96),
         alphabets: alphabets
             .iter()
             .map(|a| format!("{}={}", a.label, a.symbols()))
@@ -1619,6 +1619,33 @@ mod tests {
             );
         }
         assert!(!facts.periodic_substitution_impossible_periods.contains(&8));
+    }
+
+    #[test]
+    fn k4_structural_periods_through_96() {
+        // Period 50: zero-based 21 (E->F) and 71 (O->F) share a column. From 53
+        // on, no two anchors share a column, so nothing above 52 is testable.
+        let facts = structural_facts(96);
+        assert_eq!(
+            facts.periodic_substitution_impossible_periods,
+            vec![
+                1, 2, 3, 4, 5, 6, 7, 9, 10, 14, 15, 17, 21, 25, 34, 42, 43, 45, 50
+            ]
+        );
+        assert_eq!(
+            facts.quagmire_i_any_alphabet_impossible_periods,
+            vec![
+                1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 20, 21, 22, 25, 34, 36, 37,
+                40, 42, 43, 44, 45, 50
+            ]
+        );
+        assert_eq!(
+            facts.quagmire_ii_any_alphabet_impossible_periods,
+            vec![
+                1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 21, 22, 25, 34, 35, 36,
+                41, 42, 43, 44, 45, 50
+            ]
+        );
     }
 
     #[test]

@@ -1,0 +1,8 @@
+structural_facts(96).periodic_substitution_impossible_periods = [1, 2, 3, 4, 5, 6, 7, 9, 10, 14, 15, 17, 21, 25, 34, 42, 43, 45, 50]
+structural_facts(96).quagmire_i_any_alphabet_impossible_periods = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 20, 21, 22, 25, 34, 36, 37, 40, 42, 43, 44, 45, 50]
+structural_facts(96).quagmire_ii_any_alphabet_impossible_periods = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 21, 22, 25, 34, 35, 36, 41, 42, 43, 44, 45, 50]
+search_quagmire I vig: impossible=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 20, 21, 22, 25, 34, 36, 37, 40, 42, 43, 44, 45, 50] undecided=[]
+search_quagmire I beau: impossible=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 20, 21, 22, 25, 34, 36, 37, 40, 42, 43, 44, 45, 50] undecided=[]
+search_quagmire II vig: impossible=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 21, 22, 25, 34, 35, 36, 41, 42, 43, 44, 45, 50] undecided=[]
+search_quagmire II beau: impossible=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 21, 22, 25, 34, 35, 36, 41, 42, 43, 44, 45, 50] undecided=[]
+search_quagmire III vig at periods the self-encryption rule leaves open: 27:Possible(0 nodes), 28:Possible(0 nodes), 29:Possible(0 nodes), 30:Possible(3 nodes), 41:Possible(13 nodes)

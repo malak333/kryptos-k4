@@ -1,0 +1,1 @@
+./target/release/a0-verify null 2000000 96  0.82s user 0.00s system 11% cpu 7.239 total

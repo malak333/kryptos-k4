@@ -1,0 +1,1 @@
+python3 run_ts.py 200 > ts_log.txt 2>&1  6.16s user 0.03s system 28% cpu 21.927 total

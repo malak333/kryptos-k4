@@ -39,6 +39,11 @@ archive-discovered, or private plaintext.
   routes combined with running keys, German prose, and acrostics reproduce
   the anchors nowhere (F23,
   [results/key-source-batch-v1](results/key-source-batch-v1/summary.md)).
+- **Arbitrary alphabets do not rescue Gromark, ciphertext autokey or
+  two-square.** Each is impossible with any mixed alphabet in the tested
+  bounds. Most period eliminations assume one key phase across the two anchor
+  runs; with an unknown shift they hold only up to about period 12 (F24,
+  [results/structural-batch-v2](results/structural-batch-v2/summary.md)).
 - **Every statistical lane so far is negative.** One source-backed observation
   (six web-page row-boundary positions) was scored against 86 lanes, and none
   survived. See [docs/negative-results.md](docs/negative-results.md).

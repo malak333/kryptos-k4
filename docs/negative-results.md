@@ -147,10 +147,13 @@ Facts from the anchors alone:
 - **Bean's equality.** Positions 28 and 66 both encrypt `R` to `P`, so any
   position-keyed tableau cipher has equal keys there.
 - **No periodic substitution, with any alphabets, fits at periods** 1–7, 9,
-  10, 14, 15, 17, 21, 25, 34, 42, 43, or 45.
+  10, 14, 15, 17, 21, 25, 34, 42, 43, 45, or 50. Period 50 (one-based 22
+  `E`→`F` and 72 `O`→`F` share a column) was missed until the F24 audit,
+  because the check stopped at 48. From 53 on, no two anchors share a column.
 - **No Quagmire I with any plaintext alphabet fits at periods** 1–12, 14, 15,
   17, 18, 20–22, or 25, and **no Quagmire II with any ciphertext alphabet** at
-  1–15, 17, 18, 21, 22, or 25. This is exact: each anchor is a difference
+  1–15, 17, 18, 21, 22, or 25. Past 26, Quagmire I is also impossible at 34,
+  36, 37, 40, 42–45, and 50, and Quagmire II at 34–36, 41–45, and 50 (F24). This is exact: each anchor is a difference
   constraint between an unknown alphabet position and an unknown key column.
   Passing that test is necessary only, but the exact search below confirms
   every passing period is solvable. Both pass at period 19, which 1.5–2.1% of ciphertext shuffles also do. A
@@ -280,6 +283,61 @@ anchor letters, and every best partial score is at chance.
 Limits: two- and four-square with two different squares, and Hill combined
 with a transposition, are not covered. H9-19 (the German 1989 travel
 regulation) is not scored, because its registered source needs a login.
+
+## Structural batch v2 (F24)
+
+Preregistration: `experiments/structural-batch-v2/preregistration.md`, frozen
+by SHA-256 before scoring. Results: `results/structural-batch-v2/summary.md`.
+
+An audit (A0) and six structural hypotheses (H10-01 to H10-06) were scored.
+Each scorer ran planted controls first, and an independent verifier
+re-implemented every item from the preregistration alone. No result is
+evidence for any method: no fit count exceeds its ciphertext-shuffle null.
+
+- **Audit.** No bug that could eliminate a correct configuration;
+  `cargo test --locked` passes. General periodic substitution is also
+  impossible at period 50 (see above). The self-encryption rule alone decides
+  every impossible Quagmire III Vigenère or variant cell, periods 1–96.
+- **Gromark with any alphabet.** Classic Gromark and two variants with one
+  free mixed alphabet are impossible for every sign, for a mod-10 key with
+  primer length 2–8 and a mod-26 key with primer length 2–6 (exact). With two
+  free alphabets, it is impossible only up to primer 3 (mod 10) or 4 (mod
+  26). Above that, the anchors cannot decide it, and fit counts are at chance
+  (p 0.80–0.87).
+- **Ciphertext autokey with any alphabet.** Impossible at lags 1–68 with a
+  free key alphabet, 1–69 in Quagmire I style, 1–36 (Vigenère, Beaufort) or
+  1–31 (variant) in Quagmire II style, and 1–36, 1–31 or 1–40 by sign with one
+  shared alphabet. K4 used as its own running key under the 18,849 routes:
+  0 fits in 152.7 million configurations, best 9/24, at chance.
+- **Two- and four-square.** Two-square with both squares free is impossible
+  in every reading, and so is four-square with standard plaintext squares,
+  both from the `EASTNORTHEAST` run alone. Four-square with all four squares
+  free is impossible only when both runs pair from odd positions; the other
+  alignments are solvable.
+- **Linear-recurrence keys.** Arbitrary coefficients, order 1–7, on the 4,107
+  registered tableaux: impossible except order 7 affine within each run
+  (9 tableaux fit, 4.84 expected, p = 0.090).
+- **Key relations.** No relation type in the anchor-implied keys exceeds the
+  null (smallest family-wise adjusted p 0.43). Under two free alphabets the
+  anchors force exactly two linear relations on any key: Bean's
+  `k[27] = k[65]` and `k[23] + k[33] ≡ k[28] + k[32] (mod 26)` (zero-based).
+- **Single key phase.** Every period elimination above assumes the two
+  anchor runs share one key phase. If letters were inserted into or deleted
+  from the ciphertext between the runs, or the key paused, the
+  `BERLINCLOCK` phase is unknown. Allowing any shift, the impossibilities
+  survive only for general periodic substitution at 1–5, 7, 9; Quagmire I/II
+  at 1–12; Quagmire III at 1–11 (Vigenère, variant) or 1–12 (Beaufort); and
+  Quagmire IV at 1–7, 9. Standard and Kryptos Vigenère, Beaufort and variant
+  Beaufort still fail at every shift, periods 1–26. The period-19 survival
+  (F19) belongs to one alignment of the two runs, not to period 19. Nulls
+  added to the plaintext and enciphered in place do not shift a key indexed
+  by ciphertext position, so this caveat covers ciphertext changes and
+  paused keys only.
+
+Limits and flaws: four-square with four free squares and two-alphabet Gromark
+at longer primers stay open. With 200 shuffles, the preregistered p < 0.002
+threshold was unreachable (smallest possible p 0.005), and the shuffle RNG
+was not fixed across scorers; no result came near the threshold.
 
 ## Lessons
 

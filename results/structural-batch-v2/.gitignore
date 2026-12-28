@@ -1,0 +1,9 @@
+# Rust build output.
+target/
+# Intermediates over 1 MB, not committed. Each item's scripts regenerate them.
+/H10-01/linear_k4_null200.json
+/H10-03/raw/null_cheap.json
+/H10-03/raw/null_d_b1e5.json
+/H10-03-verify/raw/null_d_fc_1e5.tsv
+/H10-06/null_extended_stats.npy
+/H10-06/tableaux_relations.jsonl

@@ -1320,7 +1320,7 @@ fn findings_json_is_parseable_and_non_promotional() {
         ids,
         [
             "F1", "F2", "F3", "F4", "F5", "F6", "F13", "F14", "F15", "F16", "F17", "F18", "F19",
-            "F20", "F21", "F22", "F23"
+            "F20", "F21", "F22", "F23", "F24"
         ]
     );
     assert!(json.as_array().unwrap().iter().any(|finding| {

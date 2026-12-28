@@ -1,0 +1,376 @@
+{
+ "FS-std-IJ": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 200
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 200
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 200
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 200
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 200
+  }
+ },
+ "FS-std-noQ": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 200
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 200
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 200
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 200
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 200
+  }
+ },
+ "FS-free": {
+  "G0": {
+   "solvable": 140,
+   "undecided": 20,
+   "impossible": 40
+  },
+  "G1": {
+   "impossible": 70,
+   "solvable": 123,
+   "undecided": 7
+  },
+  "R00": {
+   "solvable": 142,
+   "undecided": 20,
+   "impossible": 38
+  },
+  "R01": {
+   "solvable": 147,
+   "impossible": 44,
+   "undecided": 9
+  },
+  "R10": {
+   "undecided": 20,
+   "impossible": 49,
+   "solvable": 131
+  },
+  "R11": {
+   "impossible": 67,
+   "solvable": 126,
+   "undecided": 7
+  }
+ },
+ "TS-V-nat-T": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 200
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 200
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 199,
+   "undecided": 1
+  }
+ },
+ "TS-V-nat-S": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 200
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00'": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R01'": {
+   "impossible": 200
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 199,
+   "undecided": 1
+  }
+ },
+ "TS-V-rev-T": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 200
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 200
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 200
+  }
+ },
+ "TS-V-rev-S": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 200
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 200
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 200
+  }
+ },
+ "TS-H-nat-T": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 200
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 200
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 199,
+   "undecided": 1
+  }
+ },
+ "TS-H-nat-S": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 200
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R00'": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R01'": {
+   "impossible": 200
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 199,
+   "undecided": 1
+  }
+ },
+ "TS-H-rev-T": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 200
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 200
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 199,
+   "undecided": 1
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 200
+  }
+ },
+ "TS-H-rev-S": {
+  "G0": {
+   "impossible": 200
+  },
+  "G1": {
+   "impossible": 200
+  },
+  "R00": {
+   "impossible": 200
+  },
+  "R01": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R10": {
+   "impossible": 200
+  },
+  "R11": {
+   "impossible": 200
+  },
+  "R00'": {
+   "impossible": 200
+  },
+  "R01'": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R10'": {
+   "impossible": 200
+  },
+  "R11'": {
+   "impossible": 200
+  }
+ }
+}

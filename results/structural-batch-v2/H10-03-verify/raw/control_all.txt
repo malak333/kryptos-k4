@@ -1,0 +1,73 @@
+# DFS solver (vsolver) control, 100 trials x 4 kinds, p in 1..26, budget 2e7
+III-B planted: impossible (BAD): 0/100
+III-B planted: solvable: 100/100
+III-B random ct p<=12: impossible: 43/43
+III-B random ct p<=12: undecided: 0/43
+III-B random ct p>12: impossible: 36/57
+III-B random ct p>12: undecided: 2/57
+III-V planted: impossible (BAD): 0/100
+III-V planted: solvable: 100/100
+III-V random ct p<=12: impossible: 45/46
+III-V random ct p<=12: undecided: 0/46
+III-V random ct p>12: impossible: 34/54
+III-V random ct p>12: undecided: 1/54
+IV-B planted: impossible (BAD): 0/100
+IV-B planted: solvable: 100/100
+IV-B random ct p<=12: impossible: 42/49
+IV-B random ct p<=12: undecided: 0/49
+IV-B random ct p>12: impossible: 16/51
+IV-B random ct p>12: undecided: 0/51
+IV-V planted: impossible (BAD): 0/100
+IV-V planted: solvable: 100/100
+IV-V random ct p<=12: impossible: 40/44
+IV-V random ct p<=12: undecided: 0/44
+IV-V random ct p>12: impossible: 23/56
+IV-V random ct p>12: undecided: 0/56
+# FC solver (uf FC=1) control, 200 trials x 4 kinds, p in 1..26, budget 1e7
+III-B planted impossible (BAD): 0/200
+III-B planted solvable+verified: 200/200
+III-B random-ct p<=12 impossible: 80/84
+III-B random-ct p<=12 undecided: 0/84
+III-B random-ct p>12 impossible: 75/116
+III-B random-ct p>12 undecided: 0/116
+III-V planted impossible (BAD): 0/200
+III-V planted solvable+verified: 200/200
+III-V random-ct p<=12 impossible: 86/89
+III-V random-ct p<=12 undecided: 0/89
+III-V random-ct p>12 impossible: 73/111
+III-V random-ct p>12 undecided: 0/111
+IV-B planted impossible (BAD): 0/200
+IV-B planted solvable+verified: 200/200
+IV-B random-ct p<=12 impossible: 76/84
+IV-B random-ct p<=12 undecided: 0/84
+IV-B random-ct p>12 impossible: 48/116
+IV-B random-ct p>12 undecided: 0/116
+IV-V planted impossible (BAD): 0/200
+IV-V planted solvable+verified: 200/200
+IV-V random-ct p<=12 impossible: 79/89
+IV-V random-ct p<=12 undecided: 1/89
+IV-V random-ct p>12 impossible: 42/111
+IV-V random-ct p>12 undecided: 0/111
+# a-c control (python control_abc.py 1000)
+a planted accepted: 1000/1000
+a random other tableau rejected: 19796/19800
+a wrong shift rejected (same tableau): 931/933
+b planted accepted: 1000/1000
+b random ct rejected p<=12: 409/473
+b random ct rejected p>12: 214/517
+c QI random ct rejected p<=12: 473/473
+c QI random ct rejected p>12: 331/517
+c QI sign0 planted accepted (exact): 1000/1000
+c QI sign0 planted accepted (uf): 1000/1000
+c QI sign1 planted accepted (exact): 1000/1000
+c QI sign1 planted accepted (uf): 1000/1000
+c QI sign2 planted accepted (exact): 1000/1000
+c QI sign2 planted accepted (uf): 1000/1000
+c QII random ct rejected p<=12: 460/473
+c QII random ct rejected p>12: 304/517
+c QII sign0 planted accepted (exact): 1000/1000
+c QII sign0 planted accepted (uf): 1000/1000
+c QII sign1 planted accepted (exact): 1000/1000
+c QII sign1 planted accepted (uf): 1000/1000
+c QII sign2 planted accepted (exact): 1000/1000
+c QII sign2 planted accepted (uf): 1000/1000

@@ -1,0 +1,28 @@
+# H10-01 adversarial verification: exact commands (run from this directory)
+# Prereg hash check (matches preregistration.sha256)
+shasum -a 256 /Users/michaelnobile/Antigravity/Ciphers/experiments/structural-batch-v2/preregistration.md
+# -> d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b
+
+# Build (standalone crate; written from the prereg text before reading the analyst's code)
+cd vgromark && CARGO_TARGET_DIR=/private/tmp/claude-501/s/975650578455/scratchpad/vtarget cargo build --release --offline && cd ..
+B=/private/tmp/claude-501/s/975650578455/scratchpad/vtarget/release/vgromark
+# (the `shuffles` subcommand was added later and built to scratchpad/vtarget2; same code otherwise)
+
+$B structure > structure_k4.txt                 # anchor graphs, cycle ranks for K4 and 200 shuffles
+THREADS=10 $B k4 > k4_full.tsv                  # brute force over every window, all 12 classes, all 12 (m,L) cells
+THREADS=10 $B control > control.tsv             # planted control: 432 planted configs (3 per class x cell), 20,000 random windows each
+$B crosscheck > crosscheck.txt                  # fast G3/G4 solver vs naive CSP on K4 + shuffles 1..10
+$B allcyc > allcyc_k4.txt                       # K4: every cycle-filter-passing stream re-decided by the naive CSP
+$B shuffles > shuffles_s1-200.txt               # shuffled ciphertexts (ChaCha8Rng::seed_from_u64(seed) + SliceRandom::shuffle, rand 0.9.4)
+THREADS=8 $B null 1 200 6 4 1ff > null_G123_small_s1-200.tsv   # G1-G3, m=10 L<=6, m=26 L<=4, 200 seeds
+THREADS=8 $B null 1 200 6 4 200 > null_G4vig_small_s1-200.tsv  # G4 (vigenere; signs proven equivalent), same cells
+./run_large.sh     # G1-G3 large cells (m=10 L=7,8; m=26 L=5,6) for seeds 2 51 72 81 115 160 190 1 3 -> null_G123_large_spot.tsv
+./run_g4large.sh   # G4 large cells, all 39 seeds with cycle rank >= 2 -> null_G4vig_large_rank23.tsv
+./run_close.sh     # G4 large cells, seeds 179 and 181 (analyst-sampled, closest to K4) -> null_G4vig_close_seeds.tsv
+
+# Analysis
+python3 scripts/cycle_rank.py                    # K4 cycle rank (pure Python)
+python3 scripts/compare_null.py null_G123_small_s1-200.tsv null_G4vig_small_s1-200.tsv null_G123_large_spot.tsv null_G4vig_large_rank23.tsv null_G4vig_close_seeds.tsv
+python3 scripts/g4_null_stats.py null_G4vig_small_s1-200.tsv
+python3 scripts/g4_large_p.py                    # p-value bounds for G4 large cells
+python3 scripts/make_result.py                   # assemble result.json

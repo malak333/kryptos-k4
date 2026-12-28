@@ -7,6 +7,25 @@ Routine runs that repeat an earlier result do not get an entry.
 The earlier long-form log (96 entries, 2026-05-20 through 2026-06-01) is
 `experiments/PROGRESS_LOG.md` at git tag `pre-slimdown`.
 
+## 2026-12-28: Structural batch v2 (F24)
+
+- Preregistered an audit (A0) and six structural hypotheses (H10-01 to
+  H10-06) in `experiments/structural-batch-v2/`, frozen by SHA-256 before
+  scoring. Each was scored with planted controls, then re-implemented by an
+  independent verifier. Results are in `results/structural-batch-v2/`.
+- Audit: no false-elimination bug. Periodic substitution is also impossible
+  at period 50, missed because `eliminate` checked only to 48; it now checks
+  to 96.
+- New exact eliminations: Gromark with any mixed alphabet, ciphertext
+  autokey with any alphabet, two-square, and four-square with standard
+  plaintext squares. Recurrence keys of order 1–7 on registered tableaux are
+  dead except one cell at chance.
+- Most period eliminations assume one key phase across the two anchor runs.
+  With an unknown shift, they hold only up to about period 12. The F19
+  period-19 survivor is one alignment of the runs.
+- Nothing is evidence for a method. The preregistered threshold could not be
+  reached with 200 shuffles; a v3 should use at least 1,000 and name the RNG.
+
 ## 2026-12-27: Key-source batch v1 (F23)
 
 - Preregistered 22 specific hypotheses (H9-01 to H9-22) in

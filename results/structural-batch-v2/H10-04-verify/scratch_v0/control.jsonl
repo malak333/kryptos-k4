@@ -1,0 +1,9 @@
+{"cell":"a","sign":"vigenere","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":95,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"a","sign":"beaufort","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":95,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"a","sign":"variant-beaufort","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":96,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"b","sign":"vigenere","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":93,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"b","sign":"beaufort","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":96,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"b","sign":"variant-beaufort","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":97,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"c","sign":"vigenere","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":86,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"c","sign":"beaufort","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":82,"random_ct_rejected_low_lag":100,"low_lag_trials":100}
+{"cell":"c","sign":"variant-beaufort","planted_accepted":100,"planted_undecided":0,"trials":100,"random_ct_rejected_same_lag":75,"random_ct_rejected_low_lag":100,"low_lag_trials":100}

@@ -1,0 +1,1325 @@
+{
+ "id": "H10-01-verify",
+ "verifier_dir": "/Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-01-verify/",
+ "prereg_sha256_ok": true,
+ "k4_exhaustive": {
+  "m=10 L=2 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G3 vigenere": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G3 beaufort": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G3 variant": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G4 vigenere": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G4 beaufort": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=2 G4 variant": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G3 vigenere": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G3 beaufort": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G3 variant": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G4 vigenere": {
+   "cycle_pass": 8,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G4 beaufort": {
+   "cycle_pass": 8,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=3 G4 variant": {
+   "cycle_pass": 8,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G3 vigenere": {
+   "cycle_pass": 10,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G3 beaufort": {
+   "cycle_pass": 2,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G3 variant": {
+   "cycle_pass": 10,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=4 G4 vigenere": {
+   "cycle_pass": 62,
+   "collision_pass": 3,
+   "fit": 3,
+   "undecided": 0,
+   "fit_hash": "bc1db38597d4e07a"
+  },
+  "m=10 L=4 G4 beaufort": {
+   "cycle_pass": 62,
+   "collision_pass": 3,
+   "fit": 3,
+   "undecided": 0,
+   "fit_hash": "bc1db38597d4e07a"
+  },
+  "m=10 L=4 G4 variant": {
+   "cycle_pass": 62,
+   "collision_pass": 3,
+   "fit": 3,
+   "undecided": 0,
+   "fit_hash": "bc1db38597d4e07a"
+  },
+  "m=10 L=5 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G3 vigenere": {
+   "cycle_pass": 4,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G3 beaufort": {
+   "cycle_pass": 17,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G3 variant": {
+   "cycle_pass": 4,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=5 G4 vigenere": {
+   "cycle_pass": 670,
+   "collision_pass": 39,
+   "fit": 39,
+   "undecided": 0,
+   "fit_hash": "69732e4e81683cc9"
+  },
+  "m=10 L=5 G4 beaufort": {
+   "cycle_pass": 670,
+   "collision_pass": 39,
+   "fit": 39,
+   "undecided": 0,
+   "fit_hash": "69732e4e81683cc9"
+  },
+  "m=10 L=5 G4 variant": {
+   "cycle_pass": 670,
+   "collision_pass": 39,
+   "fit": 39,
+   "undecided": 0,
+   "fit_hash": "69732e4e81683cc9"
+  },
+  "m=10 L=6 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G3 vigenere": {
+   "cycle_pass": 55,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G3 beaufort": {
+   "cycle_pass": 127,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G3 variant": {
+   "cycle_pass": 55,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=6 G4 vigenere": {
+   "cycle_pass": 6700,
+   "collision_pass": 412,
+   "fit": 412,
+   "undecided": 0,
+   "fit_hash": "5859b0b3eb25df44"
+  },
+  "m=10 L=6 G4 beaufort": {
+   "cycle_pass": 6700,
+   "collision_pass": 412,
+   "fit": 412,
+   "undecided": 0,
+   "fit_hash": "5859b0b3eb25df44"
+  },
+  "m=10 L=6 G4 variant": {
+   "cycle_pass": 6700,
+   "collision_pass": 412,
+   "fit": 412,
+   "undecided": 0,
+   "fit_hash": "5859b0b3eb25df44"
+  },
+  "m=10 L=7 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G3 vigenere": {
+   "cycle_pass": 550,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G3 beaufort": {
+   "cycle_pass": 1341,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G3 variant": {
+   "cycle_pass": 550,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=7 G4 vigenere": {
+   "cycle_pass": 67000,
+   "collision_pass": 3834,
+   "fit": 3834,
+   "undecided": 0,
+   "fit_hash": "ee1dc40b3a867d72"
+  },
+  "m=10 L=7 G4 beaufort": {
+   "cycle_pass": 67000,
+   "collision_pass": 3834,
+   "fit": 3834,
+   "undecided": 0,
+   "fit_hash": "ee1dc40b3a867d72"
+  },
+  "m=10 L=7 G4 variant": {
+   "cycle_pass": 67000,
+   "collision_pass": 3834,
+   "fit": 3834,
+   "undecided": 0,
+   "fit_hash": "ee1dc40b3a867d72"
+  },
+  "m=10 L=8 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G3 vigenere": {
+   "cycle_pass": 5500,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G3 beaufort": {
+   "cycle_pass": 12520,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G3 variant": {
+   "cycle_pass": 5500,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=10 L=8 G4 vigenere": {
+   "cycle_pass": 670000,
+   "collision_pass": 41178,
+   "fit": 41178,
+   "undecided": 0,
+   "fit_hash": "e0f3b7c91b6f37c8"
+  },
+  "m=10 L=8 G4 beaufort": {
+   "cycle_pass": 670000,
+   "collision_pass": 41178,
+   "fit": 41178,
+   "undecided": 0,
+   "fit_hash": "e0f3b7c91b6f37c8"
+  },
+  "m=10 L=8 G4 variant": {
+   "cycle_pass": 670000,
+   "collision_pass": 41178,
+   "fit": 41178,
+   "undecided": 0,
+   "fit_hash": "e0f3b7c91b6f37c8"
+  },
+  "m=26 L=2 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G3 vigenere": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G3 beaufort": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G3 variant": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G4 vigenere": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G4 beaufort": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=2 G4 variant": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G3 vigenere": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G3 beaufort": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G3 variant": {
+   "cycle_pass": 1,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G4 vigenere": {
+   "cycle_pass": 26,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G4 beaufort": {
+   "cycle_pass": 26,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=3 G4 variant": {
+   "cycle_pass": 26,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G3 vigenere": {
+   "cycle_pass": 4,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G3 beaufort": {
+   "cycle_pass": 52,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G3 variant": {
+   "cycle_pass": 4,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G4 vigenere": {
+   "cycle_pass": 676,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G4 beaufort": {
+   "cycle_pass": 676,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=4 G4 variant": {
+   "cycle_pass": 676,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G3 vigenere": {
+   "cycle_pass": 26,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G3 beaufort": {
+   "cycle_pass": 338,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G3 variant": {
+   "cycle_pass": 26,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=5 G4 vigenere": {
+   "cycle_pass": 17576,
+   "collision_pass": 4860,
+   "fit": 4860,
+   "undecided": 0,
+   "fit_hash": "4b52dbefe53e9fed"
+  },
+  "m=26 L=5 G4 beaufort": {
+   "cycle_pass": 17576,
+   "collision_pass": 4860,
+   "fit": 4860,
+   "undecided": 0,
+   "fit_hash": "4b52dbefe53e9fed"
+  },
+  "m=26 L=5 G4 variant": {
+   "cycle_pass": 17576,
+   "collision_pass": 4860,
+   "fit": 4860,
+   "undecided": 0,
+   "fit_hash": "4b52dbefe53e9fed"
+  },
+  "m=26 L=6 G1 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G1 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G1 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G2 vigenere": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G2 beaufort": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G2 variant": {
+   "cycle_pass": 0,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G3 vigenere": {
+   "cycle_pass": 676,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G3 beaufort": {
+   "cycle_pass": 8788,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G3 variant": {
+   "cycle_pass": 676,
+   "collision_pass": 0,
+   "fit": 0,
+   "undecided": 0,
+   "fit_hash": "cbf29ce484222325"
+  },
+  "m=26 L=6 G4 vigenere": {
+   "cycle_pass": 456976,
+   "collision_pass": 137952,
+   "fit": 137952,
+   "undecided": 0,
+   "fit_hash": "f51330a38b90030d"
+  },
+  "m=26 L=6 G4 beaufort": {
+   "cycle_pass": 456976,
+   "collision_pass": 137952,
+   "fit": 137952,
+   "undecided": 0,
+   "fit_hash": "f51330a38b90030d"
+  },
+  "m=26 L=6 G4 variant": {
+   "cycle_pass": 456976,
+   "collision_pass": 137952,
+   "fit": 137952,
+   "undecided": 0,
+   "fit_hash": "f51330a38b90030d"
+  }
+ },
+ "equivalences_identical_fit_sets_k4": [
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true",
+  "EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true"
+ ],
+ "control": "PLANTED ACCEPTED 432/432; full-enumeration contains planted 96/96",
+ "crosscheck": "shuffle10: agree=15816 disagree=0 naive_undecided=24 fits_among_tested=930",
+ "allcyc_naive_recheck": "61,279 cycle-passing K4 streams (all G3 cells, G4 cells with <=1e6 windows) re-decided by a naive CSP: 0 disagreements, 0 undecided",
+ "g4_cycle_rank_k4": 2,
+ "g4_cycle_rank_shuffles": {
+  "0": 76,
+  "1": 85,
+  "2": 34,
+  "3": 5
+ },
+ "g4_null_small": {
+  "m=10 L=2": {
+   "n": 200,
+   "k4": 0,
+   "median": 0.0,
+   "solvable": 30,
+   "ge_k4": 200,
+   "by_rank": {
+    "0": [
+     76,
+     0.0,
+     76
+    ],
+    "1": [
+     85,
+     0,
+     85
+    ],
+    "2": [
+     34,
+     0.0,
+     34
+    ],
+    "3": [
+     5,
+     0,
+     5
+    ]
+   }
+  },
+  "m=10 L=3": {
+   "n": 200,
+   "k4": 0,
+   "median": 2.0,
+   "solvable": 115,
+   "ge_k4": 200,
+   "by_rank": {
+    "0": [
+     76,
+     30.5,
+     76
+    ],
+    "1": [
+     85,
+     0,
+     85
+    ],
+    "2": [
+     34,
+     0.0,
+     34
+    ],
+    "3": [
+     5,
+     0,
+     5
+    ]
+   }
+  },
+  "m=10 L=4": {
+   "n": 200,
+   "k4": 3,
+   "median": 30.5,
+   "solvable": 179,
+   "ge_k4": 161,
+   "by_rank": {
+    "0": [
+     76,
+     266.5,
+     76
+    ],
+    "1": [
+     85,
+     15,
+     71
+    ],
+    "2": [
+     34,
+     2.0,
+     14
+    ],
+    "3": [
+     5,
+     0,
+     0
+    ]
+   }
+  },
+  "m=10 L=5": {
+   "n": 200,
+   "k4": 39,
+   "median": 293.5,
+   "solvable": 196,
+   "ge_k4": 164,
+   "by_rank": {
+    "0": [
+     76,
+     3050.0,
+     76
+    ],
+    "1": [
+     85,
+     207,
+     73
+    ],
+    "2": [
+     34,
+     35.5,
+     15
+    ],
+    "3": [
+     5,
+     2,
+     0
+    ]
+   }
+  },
+  "m=10 L=6": {
+   "n": 200,
+   "k4": 412,
+   "median": 3193.0,
+   "solvable": 199,
+   "ge_k4": 166,
+   "by_rank": {
+    "0": [
+     76,
+     30106.0,
+     76
+    ],
+    "1": [
+     85,
+     1949,
+     73
+    ],
+    "2": [
+     34,
+     400.5,
+     17
+    ],
+    "3": [
+     5,
+     20,
+     0
+    ]
+   }
+  },
+  "m=26 L=2": {
+   "n": 200,
+   "k4": 0,
+   "median": 0.0,
+   "solvable": 80,
+   "ge_k4": 200,
+   "by_rank": {
+    "0": [
+     76,
+     66.0,
+     76
+    ],
+    "1": [
+     85,
+     0,
+     85
+    ],
+    "2": [
+     34,
+     0.0,
+     34
+    ],
+    "3": [
+     5,
+     0,
+     5
+    ]
+   }
+  },
+  "m=26 L=3": {
+   "n": 200,
+   "k4": 0,
+   "median": 180.0,
+   "solvable": 165,
+   "ge_k4": 200,
+   "by_rank": {
+    "0": [
+     76,
+     2766.0,
+     76
+    ],
+    "1": [
+     85,
+     96,
+     85
+    ],
+    "2": [
+     34,
+     0.0,
+     34
+    ],
+    "3": [
+     5,
+     0,
+     5
+    ]
+   }
+  },
+  "m=26 L=4": {
+   "n": 200,
+   "k4": 0,
+   "median": 4350.0,
+   "solvable": 189,
+   "ge_k4": 200,
+   "by_rank": {
+    "0": [
+     76,
+     71502.0,
+     76
+    ],
+    "1": [
+     85,
+     2568,
+     85
+    ],
+    "2": [
+     34,
+     108.0,
+     34
+    ],
+    "3": [
+     5,
+     0,
+     5
+    ]
+   }
+  }
+ },
+ "g4_null_large": {
+  "m=10 L=7": {
+   "k4": 3834,
+   "ge_k4": 166,
+   "p_add_one": 0.8308457711442786,
+   "provenance": {
+    "analyst_sampled": 88,
+    "analyst_exact": 71,
+    "verifier_exact": 41
+   },
+   "verifier_vs_analyst_exact_agree": 39,
+   "disagree": [],
+   "verifier_undecided_streams": 0
+  },
+  "m=10 L=8": {
+   "k4": 41178,
+   "ge_k4": 167,
+   "p_add_one": 0.835820895522388,
+   "provenance": {
+    "analyst_sampled": 159,
+    "verifier_exact": 41
+   },
+   "verifier_vs_analyst_exact_agree": 29,
+   "disagree": [],
+   "verifier_undecided_streams": 0
+  },
+  "m=26 L=5": {
+   "k4": 4860,
+   "ge_k4": 173,
+   "p_add_one": 0.8656716417910447,
+   "provenance": {
+    "analyst_sampled": 76,
+    "analyst_exact": 83,
+    "verifier_exact": 41
+   },
+   "verifier_vs_analyst_exact_agree": 41,
+   "disagree": [],
+   "verifier_undecided_streams": 0
+  },
+  "m=26 L=6": {
+   "k4": 137952,
+   "ge_k4": 174,
+   "p_add_one": 0.8706467661691543,
+   "provenance": {
+    "analyst_sampled": 159,
+    "verifier_exact": 41
+   },
+   "verifier_vs_analyst_exact_agree": 39,
+   "disagree": [],
+   "verifier_undecided_streams": 0
+  }
+ }
+}

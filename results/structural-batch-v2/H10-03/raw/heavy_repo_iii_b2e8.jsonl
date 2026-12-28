@@ -1,0 +1,4 @@
+{"kind":"quagmire-iii","nodes":200000001,"period":17,"result":"undecided","secs":1138.225107584,"shift":3,"sign":"beaufort","solver":"repo"}
+{"kind":"quagmire-iii","nodes":200000001,"period":18,"result":"undecided","secs":1170.013852959,"shift":6,"sign":"beaufort","solver":"repo"}
+{"kind":"quagmire-iii","nodes":192069458,"period":13,"result":"impossible","secs":1352.821792875,"shift":3,"sign":"beaufort","solver":"repo"}
+{"kind":"quagmire-iii","nodes":200000001,"period":13,"result":"undecided","secs":1564.095524292,"shift":1,"sign":"beaufort","solver":"repo"}

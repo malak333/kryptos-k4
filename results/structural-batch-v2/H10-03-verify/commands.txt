@@ -1,0 +1,26 @@
+# H10-03 adversarial verification. Run from results/structural-batch-v2/H10-03-verify/.
+# Families (a), (b), (c) exact, plus the 200-shuffle null (numpy default_rng(seed).permutation, seeds 1..200)
+python3 vabc.py 200            # writes vabc.json
+python3 stdkry.py              # standard/Kryptos Vigenere/Beaufort/variant fits per cell
+python3 control_abc.py 1000    # planted controls for (a)-(c)
+python3 structure.py           # partition classes, delta=1 shifts, analyst's QIII-V witness re-check
+# Family (d): two independent Rust solvers (no dependency on the repo crate)
+cd vsolver && CARGO_TARGET_DIR=/private/tmp/claude-501/s/975650578455/scratchpad/vsolver-target cargo build --release --offline && cd ..
+R=/private/tmp/claude-501/s/975650578455/scratchpad/vsolver-target/release
+python3 -c "from vcore import *; r={}; [r.setdefault(groups(*c),c) for c in CELLS]; open('raw/reps_all.txt','w').write(''.join(f'{k} {p} {s}\n' for k in ['III-V','III-B','IV-V','IV-B'] for (p,s) in r.values()))"
+$R/vsolver texts raw/k4.txt III-V,III-B,IV-V,IV-B 2e8 8 > raw/k4_d_2e8.tsv      # DFS solver, build without precheck
+$R/vsolver list raw/undecided_2e8.txt 2e9 10 > raw/k4_d_2e9.tsv                    # DFS solver, 2e9
+$R/vsolver list raw/undecided_2e9.txt 1e3 4 > raw/k4_d_precheck.tsv                # DFS solver with per-column bijection precheck
+$R/uf list raw/reps_all.txt 2e7 10 > raw/k4_d_uf_2e7.tsv                           # key-branching signed union-find, static order
+FC=1 $R/uf list raw/reps_all.txt 2e9 10 > raw/k4_d_fc.tsv                          # same, forward checking (stopped after 620/628; the 8 left are IV cells already decided)
+python3 expand_d.py raw/k4_d_2e8.tsv raw/k4_d_2e9.tsv raw/k4_d_precheck.tsv raw/k4_d_fc.tsv   # writes d_cells.json
+python3 compare_solvers.py raw/k4_d_2e8.tsv,raw/k4_d_2e9.tsv,raw/k4_d_precheck.tsv raw/k4_d_fc.tsv
+python3 compare_analyst.py     # cell-by-cell vs ../H10-03/result.json
+python3 merge_argument.py      # shared-pair key-merge test (Quagmire I-IV)
+python3 qiiib_column_proof.py  # Beaufort reciprocity, column-local brute force
+# Controls for (d)
+$R/vsolver control 100 2e7 4242 26 ; FC=1 $R/uf control 200 1e7 4243 26   # raw/control_all.txt
+MODE=fc ./run_fixed_controls.sh                                             # planted at the hardest cells
+# Null for (d): reps x 200 shuffles x {III-V, III-B, IV-V}, FC budget 1e5
+FC=1 $R/uf list raw/reps_3kinds.txt 1e5 8 raw/null_texts.txt > raw/null_d_fc_1e5.tsv
+python3 null_d.py ; python3 make_result.py

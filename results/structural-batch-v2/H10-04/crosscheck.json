@@ -1,0 +1,10 @@
+{
+  "agree": 42271,
+  "crt_undecided": 0,
+  "dfs26_budget": 20000000,
+  "dfs26_undecided": 65,
+  "disagree": 0,
+  "disagreements": [],
+  "max_crt_nodes": 27416852,
+  "seeds": "0 (K4) and 1..=20"
+}

@@ -1,0 +1,26 @@
+{
+ "III-V": {
+  "k4": 19,
+  "null_mean_undecided_as_no": 98.4,
+  "sd": 63.61070356504636,
+  "p_ge_lo": 0.92,
+  "p_ge_hi": 0.92,
+  "null_undecided_class_problems": 145
+ },
+ "III-B": {
+  "k4": 77,
+  "null_mean_undecided_as_no": 92.325,
+  "sd": 26.054819961306208,
+  "p_ge_lo": 0.725,
+  "p_ge_hi": 0.74,
+  "null_undecided_class_problems": 220
+ },
+ "IV-V": {
+  "k4": 189,
+  "null_mean_undecided_as_no": 177.86,
+  "sd": 26.081634501914507,
+  "p_ge_lo": 0.3,
+  "p_ge_hi": 0.32,
+  "null_undecided_class_problems": 74
+ }
+}

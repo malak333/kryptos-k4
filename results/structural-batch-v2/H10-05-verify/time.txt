@@ -1,0 +1,1 @@
+python3 run_verify.py 200 > run_log.txt 2>&1  84.16s user 0.20s system 70% cpu 1:58.95 total

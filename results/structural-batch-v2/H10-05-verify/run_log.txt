@@ -1,0 +1,126 @@
+lemma 160000 0
+ts control {'planted': 960, 'false_kills': 0, 'random_text_killed': 558, 'random_texts': 960}
+fs std control {'IJ': {'planted_accepted': 120, 'planted': 120, 'random_keys_rejected': 1200, 'random_keys': 1200, 'random_texts_impossible': 120, 'random_texts': 120}, 'noQ': {'planted_accepted': 120, 'planted': 120, 'random_keys_rejected': 1200, 'random_keys': 1200, 'random_texts_impossible': 120, 'random_texts': 120}}
+fs free control {'planted': 120, 'accepted': 119, 'witness_verified': 119, 'random_text_impossible': 50, 'random_text_undecided': 0}
+G0 {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_V_nat_S': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_V_rev_T': [(32, 33, 'ST', 'SS')], 'ts_V_rev_S': [(32, 33, 'ST', 'SS')], 'ts_H_nat_T': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_H_nat_S': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_H_rev_T': [(32, 33, 'ST', 'SS')], 'ts_H_rev_S': [(32, 33, 'ST', 'SS')]}
+G1 {'std_IJ': False, 'std_noQ': False, 'free_member': 'impossible', 'free_nomember': 'impossible', 'ts_V_nat_T': [(31, 32, 'AS', 'KS')], 'ts_V_nat_S': [(31, 32, 'AS', 'KS')], 'ts_V_rev_T': [(27, 28, 'RT', 'PR')], 'ts_V_rev_S': [(27, 28, 'RT', 'PR')], 'ts_H_nat_T': [(31, 32, 'AS', 'KS')], 'ts_H_nat_S': [(31, 32, 'AS', 'KS')], 'ts_H_rev_T': [(27, 28, 'RT', 'PR')], 'ts_H_rev_S': [(27, 28, 'RT', 'PR')]}
+R00 {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_V_nat_S': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_V_rev_T': [(32, 33, 'ST', 'SS')], 'ts_V_rev_S': [(32, 33, 'ST', 'SS')], 'ts_H_nat_T': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_H_nat_S': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_H_rev_T': [(32, 33, 'ST', 'SS')], 'ts_H_rev_S': [(32, 33, 'ST', 'SS')]}
+R01 {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(32, 33, 'ST', 'SS')], 'ts_V_nat_S': [(32, 33, 'ST', 'SS')], 'ts_V_rev_T': [(32, 33, 'ST', 'SS')], 'ts_V_rev_S': [(32, 33, 'ST', 'SS')], 'ts_H_nat_T': [(32, 33, 'ST', 'SS')], 'ts_H_nat_S': [(32, 33, 'ST', 'SS')], 'ts_H_rev_T': [(32, 33, 'ST', 'SS')], 'ts_H_rev_S': [(32, 33, 'ST', 'SS')]}
+R10 {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_V_nat_S': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_V_rev_T': [(27, 28, 'RT', 'PR')], 'ts_V_rev_S': [(27, 28, 'RT', 'PR')], 'ts_H_nat_T': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_H_nat_S': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_H_rev_T': [(27, 28, 'RT', 'PR')], 'ts_H_rev_S': [(27, 28, 'RT', 'PR')]}
+R11 {'std_IJ': False, 'std_noQ': False, 'free_member': 'impossible', 'free_nomember': 'impossible', 'ts_V_nat_T': [(31, 32, 'AS', 'KS')], 'ts_V_nat_S': [(31, 32, 'AS', 'KS')], 'ts_V_rev_T': [(27, 28, 'RT', 'PR')], 'ts_V_rev_S': [(27, 28, 'RT', 'PR')], 'ts_H_nat_T': [(31, 32, 'AS', 'KS')], 'ts_H_nat_S': [(31, 32, 'AS', 'KS')], 'ts_H_rev_T': [(27, 28, 'RT', 'PR')], 'ts_H_rev_S': [(27, 28, 'RT', 'PR')]}
+R00' {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_V_nat_S': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_V_rev_T': [(32, 33, 'ST', 'SS')], 'ts_V_rev_S': [(32, 33, 'ST', 'SS')], 'ts_H_nat_T': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_H_nat_S': [(32, 33, 'ST', 'SS'), (72, 73, 'CK', 'PK')], 'ts_H_rev_T': [(32, 33, 'ST', 'SS')], 'ts_H_rev_S': [(32, 33, 'ST', 'SS')]}
+R01' {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(32, 33, 'ST', 'SS')], 'ts_V_nat_S': [(32, 33, 'ST', 'SS')], 'ts_V_rev_T': [(32, 33, 'ST', 'SS')], 'ts_V_rev_S': [(32, 33, 'ST', 'SS')], 'ts_H_nat_T': [(32, 33, 'ST', 'SS')], 'ts_H_nat_S': [(32, 33, 'ST', 'SS')], 'ts_H_rev_T': [(32, 33, 'ST', 'SS')], 'ts_H_rev_S': [(32, 33, 'ST', 'SS')]}
+R10' {'std_IJ': False, 'std_noQ': False, 'free_member': 'solvable', 'free_nomember': 'solvable', 'ts_V_nat_T': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_V_nat_S': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_V_rev_T': [(27, 28, 'RT', 'PR')], 'ts_V_rev_S': [(27, 28, 'RT', 'PR')], 'ts_H_nat_T': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_H_nat_S': [(31, 32, 'AS', 'KS'), (72, 73, 'CK', 'PK')], 'ts_H_rev_T': [(27, 28, 'RT', 'PR')], 'ts_H_rev_S': [(27, 28, 'RT', 'PR')]}
+R11' {'std_IJ': False, 'std_noQ': False, 'free_member': 'impossible', 'free_nomember': 'impossible', 'ts_V_nat_T': [(31, 32, 'AS', 'KS')], 'ts_V_nat_S': [(31, 32, 'AS', 'KS')], 'ts_V_rev_T': [(27, 28, 'RT', 'PR')], 'ts_V_rev_S': [(27, 28, 'RT', 'PR')], 'ts_H_nat_T': [(31, 32, 'AS', 'KS')], 'ts_H_nat_S': [(31, 32, 'AS', 'KS')], 'ts_H_rev_T': [(27, 28, 'RT', 'PR')], 'ts_H_rev_S': [(27, 28, 'RT', 'PR')]}
+null seed 20 109
+null seed 40 109
+null seed 60 110
+null seed 80 110
+null seed 100 110
+null seed 120 111
+null seed 140 113
+null seed 160 114
+null seed 180 114
+null seed 200 119
+{
+ "G0": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_solvable": 140,
+  "ts_nat_T_lemmakilled": 117,
+  "ts_nat_S_lemmakilled": 119,
+  "ts_rev_T_lemmakilled": 121,
+  "ts_rev_S_lemmakilled": 120,
+  "free_impossible": 60
+ },
+ "G1": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_impossible": 77,
+  "ts_nat_T_lemmakilled": 105,
+  "ts_nat_S_lemmakilled": 108,
+  "ts_rev_T_lemmakilled": 124,
+  "ts_rev_S_lemmakilled": 122,
+  "free_solvable": 123
+ },
+ "R00": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_solvable": 142,
+  "ts_nat_T_lemmakilled": 117,
+  "ts_nat_S_lemmakilled": 119,
+  "ts_rev_T_lemmakilled": 121,
+  "ts_rev_S_lemmakilled": 120,
+  "free_impossible": 58
+ },
+ "R01": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_solvable": 147,
+  "ts_nat_T_lemmakilled": 114,
+  "ts_nat_S_lemmakilled": 117,
+  "ts_rev_T_lemmakilled": 122,
+  "ts_rev_S_lemmakilled": 120,
+  "free_impossible": 53
+ },
+ "R10": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_impossible": 69,
+  "ts_nat_T_lemmakilled": 106,
+  "ts_nat_S_lemmakilled": 109,
+  "ts_rev_T_lemmakilled": 112,
+  "ts_rev_S_lemmakilled": 110,
+  "free_solvable": 131
+ },
+ "R11": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_impossible": 74,
+  "ts_nat_T_lemmakilled": 105,
+  "ts_nat_S_lemmakilled": 108,
+  "ts_rev_T_lemmakilled": 124,
+  "ts_rev_S_lemmakilled": 122,
+  "free_solvable": 126
+ },
+ "R00'": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_solvable": 145,
+  "ts_nat_T_lemmakilled": 117,
+  "ts_nat_S_lemmakilled": 119,
+  "ts_rev_T_lemmakilled": 121,
+  "ts_rev_S_lemmakilled": 120,
+  "free_impossible": 55
+ },
+ "R01'": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_solvable": 147,
+  "ts_nat_T_lemmakilled": 114,
+  "ts_nat_S_lemmakilled": 117,
+  "ts_rev_T_lemmakilled": 122,
+  "ts_rev_S_lemmakilled": 120,
+  "free_impossible": 53
+ },
+ "R10'": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_impossible": 62,
+  "ts_nat_T_lemmakilled": 106,
+  "ts_nat_S_lemmakilled": 109,
+  "ts_rev_T_lemmakilled": 112,
+  "ts_rev_S_lemmakilled": 110,
+  "free_solvable": 138
+ },
+ "R11'": {
+  "std_IJ": 200,
+  "std_noQ": 200,
+  "free_impossible": 71,
+  "ts_nat_T_lemmakilled": 105,
+  "ts_nat_S_lemmakilled": 108,
+  "ts_rev_T_lemmakilled": 124,
+  "ts_rev_S_lemmakilled": 122,
+  "free_solvable": 129
+ }
+}

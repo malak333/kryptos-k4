@@ -1,0 +1,285 @@
+{
+ "mismatches": 0,
+ "cells": {
+  "m26-r1-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r1-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r2-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r2-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r3-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r3-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r4-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r4-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r5-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r5-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r6-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r6-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r7-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r7-affine-within": {
+   "python_fits": 9,
+   "rust_fits": 9,
+   "same_tableaux": true
+  },
+  "m10-r1-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r1-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r2-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r2-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r3-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r3-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r4-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r4-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r5-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r5-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r6-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r6-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r7-linear-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r7-affine-within": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r1-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r1-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r2-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r2-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r3-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r3-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r4-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r4-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r5-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r5-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r6-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r6-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r7-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m26-r7-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r1-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r1-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r2-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r2-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r3-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r3-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r4-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r4-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r5-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r5-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r6-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r6-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r7-linear-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  },
+  "m10-r7-affine-single": {
+   "python_fits": 0,
+   "rust_fits": 0,
+   "same_tableaux": true
+  }
+ }
+}

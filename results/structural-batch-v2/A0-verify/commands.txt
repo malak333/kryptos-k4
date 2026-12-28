@@ -1,0 +1,14 @@
+# A0 adversarial verifier. All paths absolute. Machine load average was ~258 during these runs, so wall times are inflated.
+shasum -a 256 /Users/michaelnobile/Antigravity/Ciphers/experiments/structural-batch-v2/preregistration.md   # d563c1f8...a5b, matches .sha256
+cd /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/A0-verify/verifier && cargo build --release
+./target/release/a0-verify planted 300                    # planted_dfs_300.txt
+./target/release/a0-verify k4 200000000                   # k4_dfs.jsonl (gps, Q1 x3, Q2 x3; killed during the weak letter-DFS Q3 cells)
+./target/release/a0-verify q3k 2000000000 k4              # k4_q3k.jsonl, k4_q3k.log (Q3 Vig/variant, all periods 1-96)
+./target/release/a0-verify q3k 100000 planted             # q3k_planted_b1e5.jsonl
+./target/release/a0-verify null 2000000 96                # null_gps_q1_q2.jsonl (seeds 1..200, splitmix64 Fisher-Yates)
+./target/release/a0-verify q3k 100000 null                # null_q3vig.jsonl
+cd /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/A0-verify
+python3 -I scripts/facts.py > facts.json
+python3 -I scripts/q12_uf_stage.py k4_dfs.jsonl > q12_uf_stage.json
+cd /Users/michaelnobile/Antigravity/Ciphers && CARGO_TARGET_DIR=/Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/A0-verify/cargo-target cargo test --locked > results/structural-batch-v2/A0-verify/cargo_test.log 2>&1
+# cargo-target/ and verifier/target/ were deleted afterwards (390 MB of build output).

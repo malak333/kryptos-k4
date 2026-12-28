@@ -1,0 +1,24 @@
+{
+ "id": "H10-05",
+ "role": "adversarial verifier",
+ "verifier_dir": "/Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-05-verify/",
+ "overall": "confirmed-with-corrections",
+ "independent_implementation": "fs.py (four-square std exact checker, free four-square union-find + forward-checking CSP, two-square lemma), ts.py (exact two-square solver, branching on degenerate/non-degenerate per digraph). Written before reading the analyst code.",
+ "controls": {
+  "two_square_lemma_bruteforce": "160,000 random digraphs over V/H x nat/rev x T/S, 0 violations",
+  "two_square_planted": "480 planted (V and H, 4 rules, 6 alignments, 10 each): 480/480 solvable with verified witnesses by the vertical solver (H planted texts also accepted: H = V on transposed squares); random texts 478/480 impossible",
+  "four_square_std_planted": "IJ and noQ: 120/120 accepted each; 1200/1200 random C1,C2 rejected each; random texts 120/120 impossible each",
+  "four_square_free_planted": "120 planted: 119 solvable + witness verified, 1 undecided at 2e6 nodes; soundness test 480 planted: 478 solvable+verified, 2 undecided at 3e6 nodes, 0 impossible; random texts 50/120 impossible"
+ },
+ "k4": {
+  "four_square_std_IJ_and_noQ": "impossible in all 10 readings (with and without membership); run-1 collisions: IJ p0 C1(3,2) TN->VQ vs TH->RN; IJ/noQ p1 C1(3,3) ST->RV vs RT->PR; noQ p0 C1(3,3) TN->VQ vs ST->SS",
+  "four_square_free": "impossible G1, R11, R11' (C2 cell of V = C2 cell of R, from ST->RV, RL->PV, RT->PR; also equivalently T and L forced into the same P2 cell); solvable G0, R00, R01, R10, R00', R01', R10' with explicit witnesses verified by decryption; analyst witnesses also verified by my encoder",
+  "two_square": "impossible in all 10 readings x 4 rules (V and H equivalent), by lemma and by exact solver at the root"
+ },
+ "null_200": {
+  "four_square_std": "200/200 impossible in every reading (both conventions)",
+  "four_square_free_impossible_of_200": {"G0": 60, "G1": 77, "R00": 58, "R01": 53, "R10": 69, "R11": 74, "R00'": 55, "R01'": 53, "R10'": 62, "R11'": 71},
+  "four_square_free_note": "all 200 decided in every reading; solvable counts identical to the analyst's (140,123,142,147,131,126); the analyst's undecided shuffles are all impossible",
+  "two_square": "200/200 impossible in every reading/rule except R01 and R01' with rev-T and rev-S: 199 impossible, 1 solvable (seed 126)"
+ }
+}

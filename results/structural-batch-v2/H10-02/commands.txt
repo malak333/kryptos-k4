@@ -1,0 +1,17 @@
+# H10-02 reproduction (run from /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-02)
+# Repo commit at scoring: 4a45855 (main). Preregistration SHA-256 d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b (matches preregistration.sha256).
+# Toolchain: cargo 1.95.0; Python 3 (stdlib only).
+
+# 1. Build the scorer (standalone crate; depends on the repo crate by path; Cargo.lock copied from the repo).
+cd h10_02 && cargo build --release --offline && cd ..
+
+# 2. Score: brute-force solver cross-check, planted control (100 trials per cell, seed 20261228),
+#    K4 on all 4,107 tableaux, ciphertext-shuffle null (seeds 1..=200). ~80 s on 10 cores.
+#    Args: output path, number of shuffles, planted trials per cell.
+./h10_02/target/release/h10_02 result_raw.json 200 100 2> run.log
+
+# 3. Independent Python re-implementation of every K4 cell (no repo code); writes check_k4.json.
+python3 -I check_k4.py result_raw.json
+
+# 4. Curated result.json.
+python3 -I make_result.py

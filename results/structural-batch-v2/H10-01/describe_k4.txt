@@ -1,0 +1,31 @@
+anchor ciphertext letters: FLRVQQPRNGKSSNYPVTTMZFPK
+G1 vigenere: 10 full, 0 parity equations; nodes 27
+G1 beaufort: 10 full, 0 parity equations; nodes 27
+G1 variant: 10 full, 0 parity equations; nodes 27
+G2 vigenere: 11 full, 0 parity equations; nodes 27
+G2 beaufort: 11 full, 0 parity equations; nodes 27
+G2 variant: 11 full, 0 parity equations; nodes 27
+G3 vigenere: 4 full, 0 parity equations; nodes 21
+   Full: -1*k32 +0 == 0
+   Full: -1*k23 +1*k28 -1*k33 +0 == 0
+   Full: +1*k27 -1*k65 +0 == 0
+   Full: -1*k73 +0 == 0
+G3 beaufort: 1 full, 3 parity equations; nodes 21
+   Parity: +2*k23 -2*k27 -1*k32 +0 == 0
+   Parity: +1*k23 -2*k27 +1*k28 -1*k33 +0 == 0
+   Full: +1*k27 -1*k65 +0 == 0
+   Parity: +2*k21 -2*k22 -2*k24 -2*k25 +2*k26 +2*k31 -2*k64 +2*k66 +2*k68 -2*k71 -1*k73 +0 == 0
+G3 variant: 4 full, 0 parity equations; nodes 21
+   Full: +1*k32 +0 == 0
+   Full: +1*k23 -1*k28 +1*k33 +0 == 0
+   Full: -1*k27 +1*k65 +0 == 0
+   Full: +1*k73 +0 == 0
+G4 vigenere: 2 full, 0 parity equations; nodes 27
+   Full: -1*k23 +1*k28 +1*k32 -1*k33 +0 == 0
+   Full: +1*k27 -1*k65 +0 == 0
+G4 beaufort: 2 full, 0 parity equations; nodes 27
+   Full: -1*k23 +1*k28 +1*k32 -1*k33 +0 == 0
+   Full: +1*k27 -1*k65 +0 == 0
+G4 variant: 2 full, 0 parity equations; nodes 27
+   Full: +1*k23 -1*k28 -1*k32 +1*k33 +0 == 0
+   Full: -1*k27 +1*k65 +0 == 0

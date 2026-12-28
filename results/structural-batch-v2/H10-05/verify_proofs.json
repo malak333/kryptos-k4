@@ -1,0 +1,44 @@
+{
+ "two_square_lemma_bruteforce": {
+  "generic_digraphs_checked": 600000,
+  "violations": 0
+ },
+ "two_square_killing_digraphs_run1": {
+  "run1_parity0_nat": [
+   "(32,33) ST->SS"
+  ],
+  "run1_parity0_rev": [
+   "(32,33) ST->SS"
+  ],
+  "run1_parity1_nat": [
+   "(31,32) AS->KS"
+  ],
+  "run1_parity1_rev": [
+   "(27,28) RT->PR"
+  ]
+ },
+ "four_square_standard_conflicts_within_one_run": {
+  "IJ_run1_parity0": [
+   "C1 cell (3, 2): (24,25)TN->VQ, (28,29)TH->RN"
+  ],
+  "IJ_run1_parity1": [
+   "C1 cell (3, 3): (23,24)ST->RV, (27,28)RT->PR"
+  ],
+  "IJ_run2_parity0": [
+   "C1 cell (2, 3): (66,67)LI->VT, (70,71)LO->ZF"
+  ],
+  "IJ_run2_parity1": [],
+  "noQ_run1_parity0": [
+   "C1 cell (3, 3): (24,25)TN->VQ, (32,33)ST->SS"
+  ],
+  "noQ_run1_parity1": [
+   "C1 cell (3, 3): (23,24)ST->RV, (27,28)RT->PR"
+  ],
+  "noQ_run2_parity0": [],
+  "noQ_run2_parity1": []
+ },
+ "four_square_free_parity11_three_digraphs": {
+  "placements": 360000,
+  "consistent": 0
+ }
+}

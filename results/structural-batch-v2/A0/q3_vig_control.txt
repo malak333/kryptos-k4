@@ -1,0 +1,2 @@
+planted Q-III vig at periods 30/41 accepted 200 / 200 undecided 0
+uniform random ct at period 41: rejected 144 / 200 undecided 6

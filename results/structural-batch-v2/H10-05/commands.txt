@@ -1,0 +1,7 @@
+# H10-05, run from this directory (Python 3, standard library only)
+cd /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-05
+shasum -a 256 ../../../experiments/structural-batch-v2/preregistration.md   # d563c1f8...a52a5b, matches preregistration.sha256
+python3 run_all.py 200      # K4 cells -> cells_k4.json; planted control -> control.json; shuffle null seeds 1..200 -> null.json (about 13 min on a loaded 10-core machine)
+python3 verify_proofs.py    # independent re-check of the exact impossibility arguments -> verify_proofs.json
+python3 single_run.py       # verdicts from one anchor run alone -> single_run.json
+python3 make_result.py      # assembles result.json

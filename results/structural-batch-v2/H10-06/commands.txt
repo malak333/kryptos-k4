@@ -1,0 +1,14 @@
+# H10-06, run 2026-12-28. Python 3.15.3, numpy 2.5.5; Rust only for the crate dump.
+# 0. Prereg hash check (unchanged):
+shasum -a 256 /Users/michaelnobile/Antigravity/Ciphers/experiments/structural-batch-v2/preregistration.md
+#    -> d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b
+# 1. Dump the crate's registered alphabets, anchors and Sign::key table (cross-check for k4rel.py):
+cd /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-06/repo_dump
+CARGO_TARGET_DIR=/private/tmp/claude-501/s/975650578455/scratchpad/h1006_target cargo build --release --offline
+/private/tmp/claude-501/s/975650578455/scratchpad/h1006_target/release/h10_06_repo_dump > ../repo_dump.json
+# 2. Planted control (run before the archived K4 scoring run; see summary "Protocol notes"):
+cd /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-06
+H1006_CTRL_SHUF=600 H1006_CTRL_PLANT=15 H1006_CTRL_RAND=60 python3 -I control.py > control_run.log
+# 3. K4 scoring, primary null seeds 1..200, extended null seeds 201..20200:
+H1006_EXT=20000 python3 -I h10_06.py > main_run.log
+# 4. result.json was assembled from main_result.json + control_result.json (inline script, fields copied verbatim).

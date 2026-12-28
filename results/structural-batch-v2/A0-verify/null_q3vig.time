@@ -1,0 +1,1 @@
+./target/release/a0-verify q3k 100000 null  19.97s user 0.06s system 12% cpu 2:39.44 total

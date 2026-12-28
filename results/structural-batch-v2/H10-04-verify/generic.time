@@ -1,0 +1,1 @@
+SOLVER=generic $B autokey 0 10000000 > autokey_k4_generic.jsonl  91.78s user 0.21s system 27% cpu 5:30.76 total

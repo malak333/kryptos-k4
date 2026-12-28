@@ -1,0 +1,547 @@
+{
+ "control": {
+  "V-nat-T": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 60,
+   "rand_total": 60
+  },
+  "V-nat-S": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 59,
+   "rand_total": 60
+  },
+  "V-rev-T": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 60,
+   "rand_total": 60
+  },
+  "V-rev-S": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 60,
+   "rand_total": 60
+  },
+  "H-nat-T": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 59,
+   "rand_total": 60
+  },
+  "H-nat-S": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 60,
+   "rand_total": 60
+  },
+  "H-rev-T": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 60,
+   "rand_total": 60
+  },
+  "H-rev-S": {
+   "planted": 60,
+   "solvable": 60,
+   "witness_ok": 60,
+   "undecided": 0,
+   "impossible": 0,
+   "rand_imp": 60,
+   "rand_total": 60
+  }
+ },
+ "k4": {
+  "G0|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "G0|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "G0|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "G0|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "G0|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "G0|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "G0|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "G0|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "G1|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "G1|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "G1|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "G1|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "G1|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "G1|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "G1|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "G1|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R00|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R00|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R00|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R00|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R00|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R00|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R00|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R00|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R01|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R01|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R01|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R01|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R01|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R01|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R01|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R01|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R10|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R10|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R10|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R10|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R10|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R10|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R10|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R10|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R11|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R11|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R11|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R11|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R11|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R11|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R11|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R11|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R00'|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R00'|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R00'|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R00'|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R00'|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R00'|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R00'|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R00'|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R01'|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R01'|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R01'|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R01'|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R01'|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R01'|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R01'|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R01'|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R10'|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R10'|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R10'|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R10'|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R10'|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R10'|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R10'|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R10'|rev-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R11'|nat-T|mem": [
+   "impossible",
+   0
+  ],
+  "R11'|nat-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R11'|nat-S|mem": [
+   "impossible",
+   0
+  ],
+  "R11'|nat-S|nomem": [
+   "impossible",
+   0
+  ],
+  "R11'|rev-T|mem": [
+   "impossible",
+   0
+  ],
+  "R11'|rev-T|nomem": [
+   "impossible",
+   0
+  ],
+  "R11'|rev-S|mem": [
+   "impossible",
+   0
+  ],
+  "R11'|rev-S|nomem": [
+   "impossible",
+   0
+  ]
+ },
+ "null": {
+  "G0|nat-T": {
+   "impossible": 200
+  },
+  "G0|nat-S": {
+   "impossible": 200
+  },
+  "G0|rev-T": {
+   "impossible": 200
+  },
+  "G0|rev-S": {
+   "impossible": 200
+  },
+  "G1|nat-T": {
+   "impossible": 200
+  },
+  "G1|nat-S": {
+   "impossible": 200
+  },
+  "G1|rev-T": {
+   "impossible": 200
+  },
+  "G1|rev-S": {
+   "impossible": 200
+  },
+  "R00|nat-T": {
+   "impossible": 200
+  },
+  "R00|nat-S": {
+   "impossible": 200
+  },
+  "R00|rev-T": {
+   "impossible": 200
+  },
+  "R00|rev-S": {
+   "impossible": 200
+  },
+  "R01|nat-T": {
+   "impossible": 200
+  },
+  "R01|nat-S": {
+   "impossible": 200
+  },
+  "R01|rev-T": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R01|rev-S": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R10|nat-T": {
+   "impossible": 200
+  },
+  "R10|nat-S": {
+   "impossible": 200
+  },
+  "R10|rev-T": {
+   "impossible": 200
+  },
+  "R10|rev-S": {
+   "impossible": 200
+  },
+  "R11|nat-T": {
+   "impossible": 200
+  },
+  "R11|nat-S": {
+   "impossible": 200
+  },
+  "R11|rev-T": {
+   "impossible": 200
+  },
+  "R11|rev-S": {
+   "impossible": 200
+  },
+  "R00'|nat-T": {
+   "impossible": 200
+  },
+  "R00'|nat-S": {
+   "impossible": 200
+  },
+  "R00'|rev-T": {
+   "impossible": 200
+  },
+  "R00'|rev-S": {
+   "impossible": 200
+  },
+  "R01'|nat-T": {
+   "impossible": 200
+  },
+  "R01'|nat-S": {
+   "impossible": 200
+  },
+  "R01'|rev-T": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R01'|rev-S": {
+   "impossible": 199,
+   "solvable": 1
+  },
+  "R10'|nat-T": {
+   "impossible": 200
+  },
+  "R10'|nat-S": {
+   "impossible": 200
+  },
+  "R10'|rev-T": {
+   "impossible": 200
+  },
+  "R10'|rev-S": {
+   "impossible": 200
+  },
+  "R11'|nat-T": {
+   "impossible": 200
+  },
+  "R11'|nat-S": {
+   "impossible": 200
+  },
+  "R11'|rev-T": {
+   "impossible": 200
+  },
+  "R11'|rev-S": {
+   "impossible": 200
+  },
+  "solvable_list": [
+   [
+    126,
+    "R01",
+    "rev-T"
+   ],
+   [
+    126,
+    "R01",
+    "rev-S"
+   ],
+   [
+    126,
+    "R01'",
+    "rev-T"
+   ],
+   [
+    126,
+    "R01'",
+    "rev-S"
+   ]
+  ]
+ },
+ "seconds": 21.9
+}

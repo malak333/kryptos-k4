@@ -1,0 +1,11 @@
+K4: agree=1440 disagree=0 naive_undecided=0 fits_among_tested=51
+shuffle1: agree=2880 disagree=0 naive_undecided=0 fits_among_tested=143
+shuffle2: agree=4298 disagree=0 naive_undecided=22 fits_among_tested=335
+shuffle3: agree=5738 disagree=0 naive_undecided=22 fits_among_tested=406
+shuffle4: agree=7178 disagree=0 naive_undecided=22 fits_among_tested=409
+shuffle5: agree=8618 disagree=0 naive_undecided=22 fits_among_tested=473
+shuffle6: agree=10058 disagree=0 naive_undecided=22 fits_among_tested=489
+shuffle7: agree=11497 disagree=0 naive_undecided=23 fits_among_tested=622
+shuffle8: agree=12936 disagree=0 naive_undecided=24 fits_among_tested=743
+shuffle9: agree=14376 disagree=0 naive_undecided=24 fits_among_tested=844
+shuffle10: agree=15816 disagree=0 naive_undecided=24 fits_among_tested=930
