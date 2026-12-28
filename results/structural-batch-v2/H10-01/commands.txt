@@ -1,0 +1,30 @@
+# H10-01 exact commands (run from this directory unless noted)
+# Preregistration hash check
+shasum -a 256 /Users/michaelnobile/Antigravity/Ciphers/experiments/structural-batch-v2/preregistration.md
+# -> d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b (matches preregistration.sha256)
+
+# Build (standalone crate, offline; Cargo.lock copied from the repo so rand 0.9.4 / rand_chacha 0.9.0 resolve offline)
+cd gromark && CARGO_TARGET_DIR=/private/tmp/claude-501/s/975650578455/scratchpad/h1001-target cargo build --release --offline && cd ..
+B=/private/tmp/claude-501/s/975650578455/scratchpad/h1001-target/release/h10-01-gromark
+# (the runs below used a byte-identical copy of $B saved as scratchpad/bin/h1001_v3)
+
+# K4 anchor graph and the stream-independent equations per variant/sign
+$B describe
+
+# Planted control: 144 synthetic encryptions (every variant x sign x (m,L)), seeds 1000001..1000144
+$B control control.json
+
+# Brute force over every window, K4 only, every cell (independent of the linear filter)
+$B brute brute_full_k4.json 400000000
+# Brute force K4 + shuffle seeds 1..5, every cell with <= 1.2e7 windows (cross-check of the null pipeline)
+$B brute brute_small_k4_seeds1-5.json 12000000 1,2,3,4,5
+
+# Linear filter + exact check: K4 (exact, every cell) + 200 shuffles (seeds 1..200);
+# null cells with > 2,000,000 linear candidates are estimated from 200,000 uniform samples; 10 threads
+$B linear linear_k4_null200.json 200 2000000 200000 10
+
+# Independent pure-Python re-check (explicit alphabets for reported fits; pure-Python brute-force recounts)
+python3 verify_independent.py linear_k4_null200.json independent_recheck.json
+
+# Assemble result.json
+python3 analyze.py

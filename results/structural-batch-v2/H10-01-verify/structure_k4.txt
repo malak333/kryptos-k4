@@ -1,0 +1,10 @@
+K4: anchors (pos p c):
+21:EF 22:AL 23:SR 24:TV 25:NQ 26:OQ 27:RP 28:TR 29:HN 30:EG 31:AK 32:SS 33:TS 63:BN 64:EY 65:RP 66:LV 67:IT 68:NT 69:CM 70:LZ 71:OF 72:CP 73:KK 
+G3 vigenere: vars=21 comps=1 nontree=4 (edges [23, 32, 65, 73], coef [0, 0, 0, 0]) comp sizes [21]
+G3 beaufort: vars=21 comps=1 nontree=4 (edges [23, 32, 65, 73], coef [2, 2, 0, -2]) comp sizes [21]
+G3 variant: vars=21 comps=1 nontree=4 (edges [23, 32, 65, 73], coef [0, 0, 0, 0]) comp sizes [21]
+G4 vigenere: vars=27 comps=5 nontree=2 (edges [32, 65], coef [0, 0]) comp sizes [4, 3, 4, 9, 7]
+G4 beaufort: vars=27 comps=5 nontree=2 (edges [32, 65], coef [0, 0]) comp sizes [4, 3, 4, 9, 7]
+G4 variant: vars=27 comps=5 nontree=2 (edges [32, 65], coef [0, 0]) comp sizes [4, 3, 4, 9, 7]
+G4 cycle rank over 200 shuffles: {0: 76, 1: 85, 2: 34, 3: 5}
+G3 cycle rank over 200 shuffles: {1: 2, 2: 2, 3: 9, 4: 48, 5: 42, 6: 57, 7: 30, 8: 8, 9: 2}

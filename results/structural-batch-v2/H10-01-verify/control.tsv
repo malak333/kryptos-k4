@@ -1,0 +1,434 @@
+class	m	L	trial	planted_ok	random_windows_fit_frac	full_count(if small)
+G1 vigenere	10	2	0	true	0.008550	1 (contains planted: true)
+G1 vigenere	10	2	1	true	0.010700	-
+G1 vigenere	10	2	2	true	0.009500	-
+G1 beaufort	10	2	0	true	0.009600	1 (contains planted: true)
+G1 beaufort	10	2	1	true	0.010500	-
+G1 beaufort	10	2	2	true	0.010400	-
+G1 variant	10	2	0	true	0.011000	1 (contains planted: true)
+G1 variant	10	2	1	true	0.011250	-
+G1 variant	10	2	2	true	0.009150	-
+G2 vigenere	10	2	0	true	0.010150	1 (contains planted: true)
+G2 vigenere	10	2	1	true	0.010250	-
+G2 vigenere	10	2	2	true	0.008750	-
+G2 beaufort	10	2	0	true	0.011050	1 (contains planted: true)
+G2 beaufort	10	2	1	true	0.009550	-
+G2 beaufort	10	2	2	true	0.010800	-
+G2 variant	10	2	0	true	0.009700	1 (contains planted: true)
+G2 variant	10	2	1	true	0.009550	-
+G2 variant	10	2	2	true	0.009600	-
+G3 vigenere	10	2	0	true	0.009900	1 (contains planted: true)
+G3 vigenere	10	2	1	true	0.010100	-
+G3 vigenere	10	2	2	true	0.009550	-
+G3 beaufort	10	2	0	true	0.011450	1 (contains planted: true)
+G3 beaufort	10	2	1	true	0.009700	-
+G3 beaufort	10	2	2	true	0.010050	-
+G3 variant	10	2	0	true	0.011550	1 (contains planted: true)
+G3 variant	10	2	1	true	0.009800	-
+G3 variant	10	2	2	true	0.010800	-
+G4 vigenere	10	2	0	true	0.020450	2 (contains planted: true)
+G4 vigenere	10	2	1	true	0.021050	-
+G4 vigenere	10	2	2	true	0.010650	-
+G4 beaufort	10	2	0	true	0.029750	3 (contains planted: true)
+G4 beaufort	10	2	1	true	0.061700	-
+G4 beaufort	10	2	2	true	0.010300	-
+G4 variant	10	2	0	true	0.040450	4 (contains planted: true)
+G4 variant	10	2	1	true	0.040700	-
+G4 variant	10	2	2	true	0.038900	-
+G1 vigenere	10	3	0	true	0.001250	1 (contains planted: true)
+G1 vigenere	10	3	1	true	0.000850	-
+G1 vigenere	10	3	2	true	0.001050	-
+G1 beaufort	10	3	0	true	0.000900	1 (contains planted: true)
+G1 beaufort	10	3	1	true	0.000600	-
+G1 beaufort	10	3	2	true	0.001300	-
+G1 variant	10	3	0	true	0.001050	1 (contains planted: true)
+G1 variant	10	3	1	true	0.000700	-
+G1 variant	10	3	2	true	0.001000	-
+G2 vigenere	10	3	0	true	0.000950	1 (contains planted: true)
+G2 vigenere	10	3	1	true	0.001000	-
+G2 vigenere	10	3	2	true	0.001200	-
+G2 beaufort	10	3	0	true	0.000900	1 (contains planted: true)
+G2 beaufort	10	3	1	true	0.000900	-
+G2 beaufort	10	3	2	true	0.001100	-
+G2 variant	10	3	0	true	0.001300	1 (contains planted: true)
+G2 variant	10	3	1	true	0.000950	-
+G2 variant	10	3	2	true	0.000950	-
+G3 vigenere	10	3	0	true	0.001150	1 (contains planted: true)
+G3 vigenere	10	3	1	true	0.000700	-
+G3 vigenere	10	3	2	true	0.000600	-
+G3 beaufort	10	3	0	true	0.002200	2 (contains planted: true)
+G3 beaufort	10	3	1	true	0.001500	-
+G3 beaufort	10	3	2	true	0.002100	-
+G3 variant	10	3	0	true	0.001300	1 (contains planted: true)
+G3 variant	10	3	1	true	0.000800	-
+G3 variant	10	3	2	true	0.001100	-
+G4 vigenere	10	3	0	true	0.019150	20 (contains planted: true)
+G4 vigenere	10	3	1	true	0.003650	-
+G4 vigenere	10	3	2	true	0.001900	-
+G4 beaufort	10	3	0	true	0.004700	4 (contains planted: true)
+G4 beaufort	10	3	1	true	0.001300	-
+G4 beaufort	10	3	2	true	0.004450	-
+G4 variant	10	3	0	true	0.001350	2 (contains planted: true)
+G4 variant	10	3	1	true	0.002200	-
+G4 variant	10	3	2	true	0.007200	-
+G1 vigenere	10	4	0	true	0.000100	1 (contains planted: true)
+G1 vigenere	10	4	1	true	0.000000	-
+G1 vigenere	10	4	2	true	0.000050	-
+G1 beaufort	10	4	0	true	0.000100	1 (contains planted: true)
+G1 beaufort	10	4	1	true	0.000050	-
+G1 beaufort	10	4	2	true	0.000100	-
+G1 variant	10	4	0	true	0.000200	1 (contains planted: true)
+G1 variant	10	4	1	true	0.000100	-
+G1 variant	10	4	2	true	0.000000	-
+G2 vigenere	10	4	0	true	0.000200	1 (contains planted: true)
+G2 vigenere	10	4	1	true	0.000150	-
+G2 vigenere	10	4	2	true	0.000100	-
+G2 beaufort	10	4	0	true	0.000050	1 (contains planted: true)
+G2 beaufort	10	4	1	true	0.000200	-
+G2 beaufort	10	4	2	true	0.000000	-
+G2 variant	10	4	0	true	0.000100	1 (contains planted: true)
+G2 variant	10	4	1	true	0.000050	-
+G2 variant	10	4	2	true	0.000150	-
+G3 vigenere	10	4	0	true	0.000050	1 (contains planted: true)
+G3 vigenere	10	4	1	true	0.000050	-
+G3 vigenere	10	4	2	true	0.000100	-
+G3 beaufort	10	4	0	true	0.000100	1 (contains planted: true)
+G3 beaufort	10	4	1	true	0.000050	-
+G3 beaufort	10	4	2	true	0.000050	-
+G3 variant	10	4	0	true	0.000100	1 (contains planted: true)
+G3 variant	10	4	1	true	0.000150	-
+G3 variant	10	4	2	true	0.000150	-
+G4 vigenere	10	4	0	true	0.005250	66 (contains planted: true)
+G4 vigenere	10	4	1	true	0.011350	-
+G4 vigenere	10	4	2	true	0.012050	-
+G4 beaufort	10	4	0	true	0.062700	612 (contains planted: true)
+G4 beaufort	10	4	1	true	0.040300	-
+G4 beaufort	10	4	2	true	0.052550	-
+G4 variant	10	4	0	true	0.001000	8 (contains planted: true)
+G4 variant	10	4	1	true	0.000350	-
+G4 variant	10	4	2	true	0.000300	-
+G1 vigenere	10	5	0	true	0.000000	1 (contains planted: true)
+G1 vigenere	10	5	1	true	0.000000	-
+G1 vigenere	10	5	2	true	0.000000	-
+G1 beaufort	10	5	0	true	0.000000	1 (contains planted: true)
+G1 beaufort	10	5	1	true	0.000000	-
+G1 beaufort	10	5	2	true	0.000000	-
+G1 variant	10	5	0	true	0.000000	1 (contains planted: true)
+G1 variant	10	5	1	true	0.000000	-
+G1 variant	10	5	2	true	0.000000	-
+G2 vigenere	10	5	0	true	0.000000	1 (contains planted: true)
+G2 vigenere	10	5	1	true	0.000000	-
+G2 vigenere	10	5	2	true	0.000000	-
+G2 beaufort	10	5	0	true	0.000000	1 (contains planted: true)
+G2 beaufort	10	5	1	true	0.000000	-
+G2 beaufort	10	5	2	true	0.000000	-
+G2 variant	10	5	0	true	0.000000	1 (contains planted: true)
+G2 variant	10	5	1	true	0.000000	-
+G2 variant	10	5	2	true	0.000000	-
+G3 vigenere	10	5	0	true	0.000000	1 (contains planted: true)
+G3 vigenere	10	5	1	true	0.000000	-
+G3 vigenere	10	5	2	true	0.000050	-
+G3 beaufort	10	5	0	true	0.000000	1 (contains planted: true)
+G3 beaufort	10	5	1	true	0.000000	-
+G3 beaufort	10	5	2	true	0.000050	-
+G3 variant	10	5	0	true	0.000050	1 (contains planted: true)
+G3 variant	10	5	1	true	0.000000	-
+G3 variant	10	5	2	true	0.000000	-
+G4 vigenere	10	5	0	true	0.083800	8148 (contains planted: true)
+G4 vigenere	10	5	1	true	0.065000	-
+G4 vigenere	10	5	2	true	0.000000	-
+G4 beaufort	10	5	0	true	0.000500	52 (contains planted: true)
+G4 beaufort	10	5	1	true	0.015850	-
+G4 beaufort	10	5	2	true	0.046100	-
+G4 variant	10	5	0	true	0.002300	274 (contains planted: true)
+G4 variant	10	5	1	true	0.012950	-
+G4 variant	10	5	2	true	0.000750	-
+G1 vigenere	10	6	0	true	0.000000	1 (contains planted: true)
+G1 vigenere	10	6	1	true	0.000000	-
+G1 vigenere	10	6	2	true	0.000000	-
+G1 beaufort	10	6	0	true	0.000000	1 (contains planted: true)
+G1 beaufort	10	6	1	true	0.000000	-
+G1 beaufort	10	6	2	true	0.000000	-
+G1 variant	10	6	0	true	0.000000	1 (contains planted: true)
+G1 variant	10	6	1	true	0.000000	-
+G1 variant	10	6	2	true	0.000000	-
+G2 vigenere	10	6	0	true	0.000000	1 (contains planted: true)
+G2 vigenere	10	6	1	true	0.000000	-
+G2 vigenere	10	6	2	true	0.000000	-
+G2 beaufort	10	6	0	true	0.000000	1 (contains planted: true)
+G2 beaufort	10	6	1	true	0.000000	-
+G2 beaufort	10	6	2	true	0.000000	-
+G2 variant	10	6	0	true	0.000000	1 (contains planted: true)
+G2 variant	10	6	1	true	0.000050	-
+G2 variant	10	6	2	true	0.000000	-
+G3 vigenere	10	6	0	true	0.000000	2 (contains planted: true)
+G3 vigenere	10	6	1	true	0.000000	-
+G3 vigenere	10	6	2	true	0.000000	-
+G3 beaufort	10	6	0	true	0.000000	1 (contains planted: true)
+G3 beaufort	10	6	1	true	0.000000	-
+G3 beaufort	10	6	2	true	0.000000	-
+G3 variant	10	6	0	true	0.000000	2 (contains planted: true)
+G3 variant	10	6	1	true	0.000000	-
+G3 variant	10	6	2	true	0.000000	-
+G4 vigenere	10	6	0	true	0.008250	8660 (contains planted: true)
+G4 vigenere	10	6	1	true	0.002000	-
+G4 vigenere	10	6	2	true	0.002650	-
+G4 beaufort	10	6	0	true	0.001500	1290 (contains planted: true)
+G4 beaufort	10	6	1	true	0.001250	-
+G4 beaufort	10	6	2	true	0.004350	-
+G4 variant	10	6	0	true	0.000100	69 (contains planted: true)
+G4 variant	10	6	1	true	0.037100	-
+G4 variant	10	6	2	true	0.002100	-
+G1 vigenere	10	7	0	true	0.000000	-
+G1 vigenere	10	7	1	true	0.000000	-
+G1 vigenere	10	7	2	true	0.000000	-
+G1 beaufort	10	7	0	true	0.000000	-
+G1 beaufort	10	7	1	true	0.000000	-
+G1 beaufort	10	7	2	true	0.000000	-
+G1 variant	10	7	0	true	0.000000	-
+G1 variant	10	7	1	true	0.000000	-
+G1 variant	10	7	2	true	0.000000	-
+G2 vigenere	10	7	0	true	0.000000	-
+G2 vigenere	10	7	1	true	0.000000	-
+G2 vigenere	10	7	2	true	0.000000	-
+G2 beaufort	10	7	0	true	0.000000	-
+G2 beaufort	10	7	1	true	0.000000	-
+G2 beaufort	10	7	2	true	0.000000	-
+G2 variant	10	7	0	true	0.000000	-
+G2 variant	10	7	1	true	0.000000	-
+G2 variant	10	7	2	true	0.000000	-
+G3 vigenere	10	7	0	true	0.000000	-
+G3 vigenere	10	7	1	true	0.000000	-
+G3 vigenere	10	7	2	true	0.000000	-
+G3 beaufort	10	7	0	true	0.000000	-
+G3 beaufort	10	7	1	true	0.000000	-
+G3 beaufort	10	7	2	true	0.000000	-
+G3 variant	10	7	0	true	0.000000	-
+G3 variant	10	7	1	true	0.000000	-
+G3 variant	10	7	2	true	0.000000	-
+G4 vigenere	10	7	0	true	0.000100	-
+G4 vigenere	10	7	1	true	0.000150	-
+G4 vigenere	10	7	2	true	0.031200	-
+G4 beaufort	10	7	0	true	0.010150	-
+G4 beaufort	10	7	1	true	0.000000	-
+G4 beaufort	10	7	2	true	0.040400	-
+G4 variant	10	7	0	true	0.007550	-
+G4 variant	10	7	1	true	0.000050	-
+G4 variant	10	7	2	true	0.000150	-
+G1 vigenere	10	8	0	true	0.000000	-
+G1 vigenere	10	8	1	true	0.000000	-
+G1 vigenere	10	8	2	true	0.000000	-
+G1 beaufort	10	8	0	true	0.000000	-
+G1 beaufort	10	8	1	true	0.000000	-
+G1 beaufort	10	8	2	true	0.000000	-
+G1 variant	10	8	0	true	0.000000	-
+G1 variant	10	8	1	true	0.000000	-
+G1 variant	10	8	2	true	0.000000	-
+G2 vigenere	10	8	0	true	0.000000	-
+G2 vigenere	10	8	1	true	0.000000	-
+G2 vigenere	10	8	2	true	0.000000	-
+G2 beaufort	10	8	0	true	0.000000	-
+G2 beaufort	10	8	1	true	0.000000	-
+G2 beaufort	10	8	2	true	0.000000	-
+G2 variant	10	8	0	true	0.000000	-
+G2 variant	10	8	1	true	0.000000	-
+G2 variant	10	8	2	true	0.000000	-
+G3 vigenere	10	8	0	true	0.000000	-
+G3 vigenere	10	8	1	true	0.000000	-
+G3 vigenere	10	8	2	true	0.000000	-
+G3 beaufort	10	8	0	true	0.000000	-
+G3 beaufort	10	8	1	true	0.000000	-
+G3 beaufort	10	8	2	true	0.000000	-
+G3 variant	10	8	0	true	0.000000	-
+G3 variant	10	8	1	true	0.000000	-
+G3 variant	10	8	2	true	0.000000	-
+G4 vigenere	10	8	0	true	0.000150	-
+G4 vigenere	10	8	1	true	0.035850	-
+G4 vigenere	10	8	2	true	0.000150	-
+G4 beaufort	10	8	0	true	0.004800	-
+G4 beaufort	10	8	1	true	0.000000	-
+G4 beaufort	10	8	2	true	0.003750	-
+G4 variant	10	8	0	true	0.000150	-
+G4 variant	10	8	1	true	0.001400	-
+G4 variant	10	8	2	true	0.001300	-
+G1 vigenere	26	2	0	true	0.001150	1 (contains planted: true)
+G1 vigenere	26	2	1	true	0.001900	-
+G1 vigenere	26	2	2	true	0.001800	-
+G1 beaufort	26	2	0	true	0.001600	1 (contains planted: true)
+G1 beaufort	26	2	1	true	0.001600	-
+G1 beaufort	26	2	2	true	0.001300	-
+G1 variant	26	2	0	true	0.001700	1 (contains planted: true)
+G1 variant	26	2	1	true	0.001900	-
+G1 variant	26	2	2	true	0.002050	-
+G2 vigenere	26	2	0	true	0.001500	1 (contains planted: true)
+G2 vigenere	26	2	1	true	0.001150	-
+G2 vigenere	26	2	2	true	0.001600	-
+G2 beaufort	26	2	0	true	0.001200	1 (contains planted: true)
+G2 beaufort	26	2	1	true	0.001350	-
+G2 beaufort	26	2	2	true	0.001200	-
+G2 variant	26	2	0	true	0.001950	1 (contains planted: true)
+G2 variant	26	2	1	true	0.001200	-
+G2 variant	26	2	2	true	0.001850	-
+G3 vigenere	26	2	0	true	0.017750	12 (contains planted: true)
+G3 vigenere	26	2	1	true	0.017850	-
+G3 vigenere	26	2	2	true	0.019200	-
+G3 beaufort	26	2	0	true	0.018800	12 (contains planted: true)
+G3 beaufort	26	2	1	true	0.015950	-
+G3 beaufort	26	2	2	true	0.018150	-
+G3 variant	26	2	0	true	0.018550	12 (contains planted: true)
+G3 variant	26	2	1	true	0.019200	-
+G3 variant	26	2	2	true	0.033700	-
+G4 vigenere	26	2	0	true	0.288100	192 (contains planted: true)
+G4 vigenere	26	2	1	true	0.176500	-
+G4 vigenere	26	2	2	true	0.017500	-
+G4 beaufort	26	2	0	true	0.071100	48 (contains planted: true)
+G4 beaufort	26	2	1	true	0.017600	-
+G4 beaufort	26	2	2	true	0.036250	-
+G4 variant	26	2	0	true	0.126050	84 (contains planted: true)
+G4 variant	26	2	1	true	0.035850	-
+G4 variant	26	2	2	true	0.034150	-
+G1 vigenere	26	3	0	true	0.000050	1 (contains planted: true)
+G1 vigenere	26	3	1	true	0.000050	-
+G1 vigenere	26	3	2	true	0.000100	-
+G1 beaufort	26	3	0	true	0.000050	1 (contains planted: true)
+G1 beaufort	26	3	1	true	0.000000	-
+G1 beaufort	26	3	2	true	0.000100	-
+G1 variant	26	3	0	true	0.000000	1 (contains planted: true)
+G1 variant	26	3	1	true	0.000050	-
+G1 variant	26	3	2	true	0.000050	-
+G2 vigenere	26	3	0	true	0.000100	1 (contains planted: true)
+G2 vigenere	26	3	1	true	0.000050	-
+G2 vigenere	26	3	2	true	0.000050	-
+G2 beaufort	26	3	0	true	0.000050	1 (contains planted: true)
+G2 beaufort	26	3	1	true	0.000100	-
+G2 beaufort	26	3	2	true	0.000000	-
+G2 variant	26	3	0	true	0.000000	1 (contains planted: true)
+G2 variant	26	3	1	true	0.000100	-
+G2 variant	26	3	2	true	0.000000	-
+G3 vigenere	26	3	0	true	0.000500	12 (contains planted: true)
+G3 vigenere	26	3	1	true	0.000600	-
+G3 vigenere	26	3	2	true	0.000650	-
+G3 beaufort	26	3	0	true	0.000350	12 (contains planted: true)
+G3 beaufort	26	3	1	true	0.000500	-
+G3 beaufort	26	3	2	true	0.000500	-
+G3 variant	26	3	0	true	0.000600	12 (contains planted: true)
+G3 variant	26	3	1	true	0.000500	-
+G3 variant	26	3	2	true	0.000450	-
+G4 vigenere	26	3	0	true	0.217150	3768 (contains planted: true)
+G4 vigenere	26	3	1	true	0.000650	-
+G4 vigenere	26	3	2	true	0.009750	-
+G4 beaufort	26	3	0	true	0.243800	4368 (contains planted: true)
+G4 beaufort	26	3	1	true	0.015100	-
+G4 beaufort	26	3	2	true	0.072650	-
+G4 variant	26	3	0	true	0.001450	24 (contains planted: true)
+G4 variant	26	3	1	true	0.069700	-
+G4 variant	26	3	2	true	0.011350	-
+G1 vigenere	26	4	0	true	0.000000	1 (contains planted: true)
+G1 vigenere	26	4	1	true	0.000000	-
+G1 vigenere	26	4	2	true	0.000000	-
+G1 beaufort	26	4	0	true	0.000000	1 (contains planted: true)
+G1 beaufort	26	4	1	true	0.000000	-
+G1 beaufort	26	4	2	true	0.000000	-
+G1 variant	26	4	0	true	0.000000	1 (contains planted: true)
+G1 variant	26	4	1	true	0.000000	-
+G1 variant	26	4	2	true	0.000000	-
+G2 vigenere	26	4	0	true	0.000000	1 (contains planted: true)
+G2 vigenere	26	4	1	true	0.000000	-
+G2 vigenere	26	4	2	true	0.000000	-
+G2 beaufort	26	4	0	true	0.000000	1 (contains planted: true)
+G2 beaufort	26	4	1	true	0.000000	-
+G2 beaufort	26	4	2	true	0.000000	-
+G2 variant	26	4	0	true	0.000000	1 (contains planted: true)
+G2 variant	26	4	1	true	0.000000	-
+G2 variant	26	4	2	true	0.000000	-
+G3 vigenere	26	4	0	true	0.000000	12 (contains planted: true)
+G3 vigenere	26	4	1	true	0.000050	-
+G3 vigenere	26	4	2	true	0.000000	-
+G3 beaufort	26	4	0	true	0.000000	12 (contains planted: true)
+G3 beaufort	26	4	1	true	0.000050	-
+G3 beaufort	26	4	2	true	0.000050	-
+G3 variant	26	4	0	true	0.000000	12 (contains planted: true)
+G3 variant	26	4	1	true	0.000150	-
+G3 variant	26	4	2	true	0.000000	-
+G4 vigenere	26	4	0	true	0.086250	39144 (contains planted: true)
+G4 vigenere	26	4	1	true	0.007500	-
+G4 vigenere	26	4	2	true	0.010050	-
+G4 beaufort	26	4	0	true	0.200900	93180 (contains planted: true)
+G4 beaufort	26	4	1	true	0.004950	-
+G4 beaufort	26	4	2	true	0.010450	-
+G4 variant	26	4	0	true	0.038400	17580 (contains planted: true)
+G4 variant	26	4	1	true	0.039400	-
+G4 variant	26	4	2	true	0.000000	-
+G1 vigenere	26	5	0	true	0.000000	-
+G1 vigenere	26	5	1	true	0.000000	-
+G1 vigenere	26	5	2	true	0.000000	-
+G1 beaufort	26	5	0	true	0.000000	-
+G1 beaufort	26	5	1	true	0.000000	-
+G1 beaufort	26	5	2	true	0.000000	-
+G1 variant	26	5	0	true	0.000000	-
+G1 variant	26	5	1	true	0.000000	-
+G1 variant	26	5	2	true	0.000000	-
+G2 vigenere	26	5	0	true	0.000000	-
+G2 vigenere	26	5	1	true	0.000000	-
+G2 vigenere	26	5	2	true	0.000000	-
+G2 beaufort	26	5	0	true	0.000000	-
+G2 beaufort	26	5	1	true	0.000000	-
+G2 beaufort	26	5	2	true	0.000000	-
+G2 variant	26	5	0	true	0.000000	-
+G2 variant	26	5	1	true	0.000000	-
+G2 variant	26	5	2	true	0.000000	-
+G3 vigenere	26	5	0	true	0.000000	-
+G3 vigenere	26	5	1	true	0.000000	-
+G3 vigenere	26	5	2	true	0.000000	-
+G3 beaufort	26	5	0	true	0.000000	-
+G3 beaufort	26	5	1	true	0.000000	-
+G3 beaufort	26	5	2	true	0.000000	-
+G3 variant	26	5	0	true	0.000000	-
+G3 variant	26	5	1	true	0.000000	-
+G3 variant	26	5	2	true	0.000000	-
+G4 vigenere	26	5	0	true	0.000000	-
+G4 vigenere	26	5	1	true	0.000950	-
+G4 vigenere	26	5	2	true	0.002650	-
+G4 beaufort	26	5	0	true	0.000000	-
+G4 beaufort	26	5	1	true	0.000150	-
+G4 beaufort	26	5	2	true	0.000750	-
+G4 variant	26	5	0	true	0.000000	-
+G4 variant	26	5	1	true	0.000000	-
+G4 variant	26	5	2	true	0.281250	-
+G1 vigenere	26	6	0	true	0.000000	-
+G1 vigenere	26	6	1	true	0.000000	-
+G1 vigenere	26	6	2	true	0.000000	-
+G1 beaufort	26	6	0	true	0.000000	-
+G1 beaufort	26	6	1	true	0.000000	-
+G1 beaufort	26	6	2	true	0.000000	-
+G1 variant	26	6	0	true	0.000000	-
+G1 variant	26	6	1	true	0.000000	-
+G1 variant	26	6	2	true	0.000000	-
+G2 vigenere	26	6	0	true	0.000000	-
+G2 vigenere	26	6	1	true	0.000000	-
+G2 vigenere	26	6	2	true	0.000000	-
+G2 beaufort	26	6	0	true	0.000000	-
+G2 beaufort	26	6	1	true	0.000000	-
+G2 beaufort	26	6	2	true	0.000000	-
+G2 variant	26	6	0	true	0.000000	-
+G2 variant	26	6	1	true	0.000000	-
+G2 variant	26	6	2	true	0.000000	-
+G3 vigenere	26	6	0	true	0.000000	-
+G3 vigenere	26	6	1	true	0.000000	-
+G3 vigenere	26	6	2	true	0.000000	-
+G3 beaufort	26	6	0	true	0.000000	-
+G3 beaufort	26	6	1	true	0.000000	-
+G3 beaufort	26	6	2	true	0.000000	-
+G3 variant	26	6	0	true	0.000000	-
+G3 variant	26	6	1	true	0.000000	-
+G3 variant	26	6	2	true	0.000000	-
+G4 vigenere	26	6	0	true	0.047350	-
+G4 vigenere	26	6	1	true	0.432300	-
+G4 vigenere	26	6	2	true	0.006650	-
+G4 beaufort	26	6	0	true	0.060200	-
+G4 beaufort	26	6	1	true	0.027450	-
+G4 beaufort	26	6	2	true	0.005100	-
+G4 variant	26	6	0	true	0.127200	-
+G4 variant	26	6	1	true	0.003350	-
+G4 variant	26	6	2	true	0.003850	-
+PLANTED ACCEPTED 432/432; full-enumeration contains planted 96/96

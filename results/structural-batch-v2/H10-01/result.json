@@ -1,0 +1,5470 @@
+{
+ "id": "H10-01",
+ "hypothesis": "Gromark (lagged-Fibonacci key k[i]=k[i-L]+k[i-L+1] mod m) with arbitrary mixed alphabets, variants G1-G4, all signs",
+ "preregistration": {
+  "path": "/Users/michaelnobile/Antigravity/Ciphers/experiments/structural-batch-v2/preregistration.md",
+  "sha256": "d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b",
+  "sha256_recorded": "d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b",
+  "match": true
+ },
+ "control": {
+  "n": 144,
+  "all_ok": true,
+  "planted_accepted": 144,
+  "planted_in_linear_candidates": 144,
+  "brute_crosschecked": 96,
+  "brute_matches_linear": 144,
+  "max_fit_fraction_by_variant": {
+   "G1": 0.01,
+   "G2": 0.01,
+   "G3": 0.01775,
+   "G4": 0.3728
+  },
+  "median_fit_fraction_by_variant": {
+   "G1": 6.0940000000000004e-06,
+   "G2": 6.0940000000000004e-06,
+   "G3": 1.813e-05,
+   "G4": 0.009500999999999999
+  }
+ },
+ "crossvalidation": {
+  "k4_brute_vs_linear_cells": 144,
+  "k4_all_agree": true,
+  "null_seeds_1_5_exact_cells_compared": 584,
+  "null_seeds_1_5_all_agree": true,
+  "sign_equivalence_checks": 11048,
+  "sign_equivalence_violations": []
+ },
+ "independent_python_recheck": {
+  "all_rechecks_ok": true,
+  "n_rechecks": 63,
+  "all_recounts_agree": true,
+  "n_recounts": 60
+ },
+ "null_settings": {
+  "seeds": "1..200",
+  "rng": "rand_chacha ChaCha8Rng::seed_from_u64(seed), one SliceRandom::shuffle of the 97 K4 letters",
+  "exact_cap": 2000000,
+  "sample_size": 200000
+ },
+ "cells": [
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G1",
+   "sign": "variant",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 10,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G2",
+   "sign": "variant",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 11,
+    "eq_parity": 0,
+    "linear_candidates": 0,
+    "union_find_pass": 0,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 0.0
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.055
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.35
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 20,
+    "union_find_pass": 10,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 3.945
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 10,
+    "union_find_pass": 4,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 41.295
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 100,
+    "union_find_pass": 55,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 283.905
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1000,
+    "union_find_pass": 550,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 198,
+    "n_sampled": 2,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 2863.97
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 10000,
+    "union_find_pass": 5500,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 188,
+    "n_sampled": 12,
+    "mean_fit": 0.005,
+    "median_fit": 0.0,
+    "max_fit": 1.0,
+    "n_seeds_solvable": 1,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 28576.5725
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.61
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 8.415
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 4,
+    "union_find_pass": 4,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 185.68
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 26,
+    "union_find_pass": 26,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 7074.26
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 676,
+    "union_find_pass": 676,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 198,
+    "n_sampled": 2,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 124456.93
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 5,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.23
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 25,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 2.49
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 500,
+    "union_find_pass": 2,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 13.42
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 1250,
+    "union_find_pass": 17,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 157.23
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 12500,
+    "union_find_pass": 127,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1187.57
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 125000,
+    "union_find_pass": 1341,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 198,
+    "n_sampled": 2,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 11746.95
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 1250000,
+    "union_find_pass": 12520,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 167,
+    "n_sampled": 33,
+    "mean_fit": 0.07,
+    "median_fit": 0.0,
+    "max_fit": 7.0,
+    "n_seeds_solvable": 5,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 115695.2315
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 13,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.91
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 169,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 13.095
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 8788,
+    "union_find_pass": 52,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 298.42
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 57122,
+    "union_find_pass": 338,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 199,
+    "n_sampled": 1,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 9936.5225
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 1,
+    "eq_parity": 3,
+    "linear_candidates": 1485172,
+    "union_find_pass": 8788,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 178,
+    "n_sampled": 22,
+    "mean_fit": 0.12,
+    "median_fit": 0.0,
+    "max_fit": 12.0,
+    "n_seeds_solvable": 2,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 195237.599
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.055
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.35
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 20,
+    "union_find_pass": 10,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 3.945
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 10,
+    "union_find_pass": 4,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 41.295
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 100,
+    "union_find_pass": 55,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 283.905
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1000,
+    "union_find_pass": 550,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 198,
+    "n_sampled": 2,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 2906.845
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 10000,
+    "union_find_pass": 5500,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 188,
+    "n_sampled": 12,
+    "mean_fit": 0.005,
+    "median_fit": 0.0,
+    "max_fit": 1.0,
+    "n_seeds_solvable": 1,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 28254.135
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 1.61
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 8.415
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 4,
+    "union_find_pass": 4,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 185.68
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 26,
+    "union_find_pass": 26,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 7074.26
+   }
+  },
+  {
+   "variant": "G3",
+   "sign": "variant",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 4,
+    "eq_parity": 0,
+    "linear_candidates": 676,
+    "union_find_pass": 676,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 198,
+    "n_sampled": 2,
+    "mean_fit": 0.0,
+    "median_fit": 0.0,
+    "max_fit": 0.0,
+    "n_seeds_solvable": 0,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 124456.93
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.555,
+    "median_fit": 0.0,
+    "max_fit": 8.0,
+    "n_seeds_solvable": 30,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 43.515
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 10,
+    "union_find_pass": 8,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 16.66,
+    "median_fit": 2.0,
+    "max_fit": 178.0,
+    "n_seeds_solvable": 115,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 417.78
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 100,
+    "union_find_pass": 62,
+    "fit": 3,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0003,
+    "example_windows": [
+     [
+      7,
+      1,
+      5,
+      0
+     ],
+     [
+      9,
+      7,
+      5,
+      0
+     ],
+     [
+      6,
+      7,
+      4,
+      3
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 136.79,
+    "median_fit": 30.5,
+    "max_fit": 1045.0,
+    "n_seeds_solvable": 179,
+    "n_ge_k4": 161,
+    "p_empirical": 0.805,
+    "p_add_one": 0.8059701492537313,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4185.22
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1000,
+    "union_find_pass": 670,
+    "fit": 39,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.00039,
+    "example_windows": [
+     [
+      6,
+      8,
+      7,
+      7,
+      5
+     ],
+     [
+      4,
+      2,
+      3,
+      3,
+      5
+     ],
+     [
+      0,
+      8,
+      7,
+      4,
+      5
+     ],
+     [
+      0,
+      8,
+      7,
+      9,
+      5
+     ],
+     [
+      2,
+      0,
+      6,
+      5,
+      6
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 1455.24,
+    "median_fit": 293.5,
+    "max_fit": 12354.0,
+    "n_seeds_solvable": 196,
+    "n_ge_k4": 164,
+    "p_empirical": 0.82,
+    "p_add_one": 0.8208955223880597,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 41667.065
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 10000,
+    "union_find_pass": 6700,
+    "fit": 412,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.000412,
+    "example_windows": [
+     [
+      5,
+      6,
+      5,
+      6,
+      0,
+      5
+     ],
+     [
+      5,
+      1,
+      5,
+      1,
+      0,
+      5
+     ],
+     [
+      0,
+      3,
+      0,
+      1,
+      5,
+      0
+     ],
+     [
+      0,
+      8,
+      5,
+      6,
+      0,
+      5
+     ],
+     [
+      5,
+      3,
+      5,
+      1,
+      0,
+      5
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 14711.98,
+    "median_fit": 3193.0,
+    "max_fit": 118509.0,
+    "n_seeds_solvable": 199,
+    "n_ge_k4": 166,
+    "p_empirical": 0.83,
+    "p_add_one": 0.8308457711442786,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 416621.06
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 100000,
+    "union_find_pass": 67000,
+    "fit": 3834,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0003834,
+    "example_windows": [
+     [
+      3,
+      1,
+      9,
+      2,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      4,
+      6,
+      3,
+      0,
+      5,
+      5
+     ],
+     [
+      9,
+      5,
+      9,
+      3,
+      5,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      7,
+      4,
+      0,
+      5,
+      5
+     ],
+     [
+      1,
+      2,
+      8,
+      9,
+      0,
+      5,
+      5
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 110,
+    "n_sampled": 90,
+    "mean_fit": 145957.665,
+    "median_fit": 31301.0,
+    "max_fit": 1172250.0,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 166,
+    "p_empirical": 0.83,
+    "p_add_one": 0.8308457711442786,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4170445.9525
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1000000,
+    "union_find_pass": 670000,
+    "fit": 41178,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.00041178,
+    "example_windows": [
+     [
+      1,
+      8,
+      2,
+      7,
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      8,
+      2,
+      7,
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ],
+     [
+      3,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ],
+     [
+      9,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 29,
+    "n_sampled": 171,
+    "mean_fit": 1458738.67,
+    "median_fit": 322300.0,
+    "max_fit": 11822500.0,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 167,
+    "p_empirical": 0.835,
+    "p_add_one": 0.835820895522388,
+    "n_sampled_ambiguous_vs_k4": 1,
+    "null_union_find_pass_mean": 41658688.6975
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 34.98,
+    "median_fit": 0.0,
+    "max_fit": 252.0,
+    "n_seeds_solvable": 80,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 279.31
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 26,
+    "union_find_pass": 26,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 1199.94,
+    "median_fit": 180.0,
+    "max_fit": 7056.0,
+    "n_seeds_solvable": 165,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 6984.81
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 676,
+    "union_find_pass": 676,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 30897.24,
+    "median_fit": 4350.0,
+    "max_fit": 169236.0,
+    "n_seeds_solvable": 189,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 181605.06
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 17576,
+    "union_find_pass": 17576,
+    "fit": 4860,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.000409043531658286,
+    "example_windows": [
+     [
+      8,
+      12,
+      1,
+      14,
+      13
+     ],
+     [
+      21,
+      12,
+      1,
+      1,
+      13
+     ],
+     [
+      9,
+      24,
+      15,
+      14,
+      13
+     ],
+     [
+      22,
+      24,
+      15,
+      1,
+      13
+     ],
+     [
+      24,
+      22,
+      17,
+      14,
+      13
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 124,
+    "n_sampled": 76,
+    "mean_fit": 837939.6985,
+    "median_fit": 108432.0,
+    "max_fit": 5173032.3,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 173,
+    "p_empirical": 0.865,
+    "p_add_one": 0.8656716417910447,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4712230.38
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "vigenere",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 456976,
+    "union_find_pass": 456976,
+    "fit": 137952,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0004465683228816388,
+    "example_windows": [
+     [
+      11,
+      1,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      9,
+      15,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      7,
+      3,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      5,
+      17,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      3,
+      5,
+      13,
+      13,
+      0,
+      13
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 39,
+    "n_sampled": 161,
+    "mean_fit": 21918127.5005,
+    "median_fit": 3003017.75,
+    "max_fit": 128385396.5,
+    "n_seeds_solvable": 199,
+    "n_ge_k4": 174,
+    "p_empirical": 0.87,
+    "p_add_one": 0.8706467661691543,
+    "n_sampled_ambiguous_vs_k4": 1,
+    "null_union_find_pass_mean": 122517989.88
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.555,
+    "median_fit": 0.0,
+    "max_fit": 8.0,
+    "n_seeds_solvable": 30,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 43.515
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 10,
+    "union_find_pass": 8,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 16.66,
+    "median_fit": 2.0,
+    "max_fit": 178.0,
+    "n_seeds_solvable": 115,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 417.78
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 100,
+    "union_find_pass": 62,
+    "fit": 3,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0003,
+    "example_windows": [
+     [
+      7,
+      1,
+      5,
+      0
+     ],
+     [
+      9,
+      7,
+      5,
+      0
+     ],
+     [
+      6,
+      7,
+      4,
+      3
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 136.79,
+    "median_fit": 30.5,
+    "max_fit": 1045.0,
+    "n_seeds_solvable": 179,
+    "n_ge_k4": 161,
+    "p_empirical": 0.805,
+    "p_add_one": 0.8059701492537313,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4185.22
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1000,
+    "union_find_pass": 670,
+    "fit": 39,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.00039,
+    "example_windows": [
+     [
+      6,
+      8,
+      7,
+      7,
+      5
+     ],
+     [
+      4,
+      2,
+      3,
+      3,
+      5
+     ],
+     [
+      0,
+      8,
+      7,
+      4,
+      5
+     ],
+     [
+      0,
+      8,
+      7,
+      9,
+      5
+     ],
+     [
+      2,
+      0,
+      6,
+      5,
+      6
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 1455.24,
+    "median_fit": 293.5,
+    "max_fit": 12354.0,
+    "n_seeds_solvable": 196,
+    "n_ge_k4": 164,
+    "p_empirical": 0.82,
+    "p_add_one": 0.8208955223880597,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 41667.065
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 10000,
+    "union_find_pass": 6700,
+    "fit": 412,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.000412,
+    "example_windows": [
+     [
+      5,
+      6,
+      5,
+      6,
+      0,
+      5
+     ],
+     [
+      5,
+      1,
+      5,
+      1,
+      0,
+      5
+     ],
+     [
+      0,
+      3,
+      0,
+      1,
+      5,
+      0
+     ],
+     [
+      0,
+      8,
+      5,
+      6,
+      0,
+      5
+     ],
+     [
+      5,
+      3,
+      5,
+      1,
+      0,
+      5
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 14711.98,
+    "median_fit": 3193.0,
+    "max_fit": 118509.0,
+    "n_seeds_solvable": 199,
+    "n_ge_k4": 166,
+    "p_empirical": 0.83,
+    "p_add_one": 0.8308457711442786,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 416621.06
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 100000,
+    "union_find_pass": 67000,
+    "fit": 3834,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0003834,
+    "example_windows": [
+     [
+      3,
+      1,
+      9,
+      2,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      4,
+      6,
+      3,
+      0,
+      5,
+      5
+     ],
+     [
+      9,
+      5,
+      9,
+      3,
+      5,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      7,
+      4,
+      0,
+      5,
+      5
+     ],
+     [
+      1,
+      2,
+      8,
+      9,
+      0,
+      5,
+      5
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 110,
+    "n_sampled": 90,
+    "mean_fit": 145906.1025,
+    "median_fit": 31301.0,
+    "max_fit": 1170200.0,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 166,
+    "p_empirical": 0.83,
+    "p_add_one": 0.8308457711442786,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4170522.765
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1000000,
+    "union_find_pass": 670000,
+    "fit": 41178,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.00041178,
+    "example_windows": [
+     [
+      1,
+      8,
+      2,
+      7,
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      8,
+      2,
+      7,
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ],
+     [
+      3,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ],
+     [
+      9,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 29,
+    "n_sampled": 171,
+    "mean_fit": 1457966.9825,
+    "median_fit": 323050.0,
+    "max_fit": 11878500.0,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 167,
+    "p_empirical": 0.835,
+    "p_add_one": 0.835820895522388,
+    "n_sampled_ambiguous_vs_k4": 1,
+    "null_union_find_pass_mean": 41658997.1975
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 34.98,
+    "median_fit": 0.0,
+    "max_fit": 252.0,
+    "n_seeds_solvable": 80,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 279.31
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 26,
+    "union_find_pass": 26,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 1199.94,
+    "median_fit": 180.0,
+    "max_fit": 7056.0,
+    "n_seeds_solvable": 165,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 6984.81
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 676,
+    "union_find_pass": 676,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 30897.24,
+    "median_fit": 4350.0,
+    "max_fit": 169236.0,
+    "n_seeds_solvable": 189,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 181605.06
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 17576,
+    "union_find_pass": 17576,
+    "fit": 4860,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.000409043531658286,
+    "example_windows": [
+     [
+      8,
+      12,
+      1,
+      14,
+      13
+     ],
+     [
+      21,
+      12,
+      1,
+      1,
+      13
+     ],
+     [
+      9,
+      24,
+      15,
+      14,
+      13
+     ],
+     [
+      22,
+      24,
+      15,
+      1,
+      13
+     ],
+     [
+      24,
+      22,
+      17,
+      14,
+      13
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 124,
+    "n_sampled": 76,
+    "mean_fit": 838615.1555,
+    "median_fit": 108432.0,
+    "max_fit": 5177012.6,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 173,
+    "p_empirical": 0.865,
+    "p_add_one": 0.8656716417910447,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4712230.38
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "beaufort",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 456976,
+    "union_find_pass": 456976,
+    "fit": 137952,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0004465683228816388,
+    "example_windows": [
+     [
+      11,
+      1,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      9,
+      15,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      7,
+      3,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      5,
+      17,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      3,
+      5,
+      13,
+      13,
+      0,
+      13
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 39,
+    "n_sampled": 161,
+    "mean_fit": 21939765.2675,
+    "median_fit": 3022146.8,
+    "max_fit": 128817878.6,
+    "n_seeds_solvable": 199,
+    "n_ge_k4": 174,
+    "p_empirical": 0.87,
+    "p_add_one": 0.8706467661691543,
+    "n_sampled_ambiguous_vs_k4": 1,
+    "null_union_find_pass_mean": 122517989.88
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 2,
+   "streams_total": 100,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 0.555,
+    "median_fit": 0.0,
+    "max_fit": 8.0,
+    "n_seeds_solvable": 30,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 43.515
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 3,
+   "streams_total": 1000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 10,
+    "union_find_pass": 8,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 16.66,
+    "median_fit": 2.0,
+    "max_fit": 178.0,
+    "n_seeds_solvable": 115,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 417.78
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 4,
+   "streams_total": 10000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 100,
+    "union_find_pass": 62,
+    "fit": 3,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0003,
+    "example_windows": [
+     [
+      7,
+      1,
+      5,
+      0
+     ],
+     [
+      9,
+      7,
+      5,
+      0
+     ],
+     [
+      6,
+      7,
+      4,
+      3
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 136.79,
+    "median_fit": 30.5,
+    "max_fit": 1045.0,
+    "n_seeds_solvable": 179,
+    "n_ge_k4": 161,
+    "p_empirical": 0.805,
+    "p_add_one": 0.8059701492537313,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4185.22
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 5,
+   "streams_total": 100000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1000,
+    "union_find_pass": 670,
+    "fit": 39,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.00039,
+    "example_windows": [
+     [
+      6,
+      8,
+      7,
+      7,
+      5
+     ],
+     [
+      4,
+      2,
+      3,
+      3,
+      5
+     ],
+     [
+      0,
+      8,
+      7,
+      4,
+      5
+     ],
+     [
+      0,
+      8,
+      7,
+      9,
+      5
+     ],
+     [
+      2,
+      0,
+      6,
+      5,
+      6
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 1455.24,
+    "median_fit": 293.5,
+    "max_fit": 12354.0,
+    "n_seeds_solvable": 196,
+    "n_ge_k4": 164,
+    "p_empirical": 0.82,
+    "p_add_one": 0.8208955223880597,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 41667.065
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 6,
+   "streams_total": 1000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 10000,
+    "union_find_pass": 6700,
+    "fit": 412,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.000412,
+    "example_windows": [
+     [
+      5,
+      6,
+      5,
+      6,
+      0,
+      5
+     ],
+     [
+      5,
+      1,
+      5,
+      1,
+      0,
+      5
+     ],
+     [
+      0,
+      3,
+      0,
+      1,
+      5,
+      0
+     ],
+     [
+      0,
+      8,
+      5,
+      6,
+      0,
+      5
+     ],
+     [
+      5,
+      3,
+      5,
+      1,
+      0,
+      5
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 14711.98,
+    "median_fit": 3193.0,
+    "max_fit": 118509.0,
+    "n_seeds_solvable": 199,
+    "n_ge_k4": 166,
+    "p_empirical": 0.83,
+    "p_add_one": 0.8308457711442786,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 416621.06
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 7,
+   "streams_total": 10000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 100000,
+    "union_find_pass": 67000,
+    "fit": 3834,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0003834,
+    "example_windows": [
+     [
+      3,
+      1,
+      9,
+      2,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      4,
+      6,
+      3,
+      0,
+      5,
+      5
+     ],
+     [
+      9,
+      5,
+      9,
+      3,
+      5,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      7,
+      4,
+      0,
+      5,
+      5
+     ],
+     [
+      1,
+      2,
+      8,
+      9,
+      0,
+      5,
+      5
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 110,
+    "n_sampled": 90,
+    "mean_fit": 145898.29,
+    "median_fit": 31301.0,
+    "max_fit": 1179500.0,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 166,
+    "p_empirical": 0.83,
+    "p_add_one": 0.8308457711442786,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4170471.3275
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 10,
+   "L": 8,
+   "streams_total": 100000000,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1000000,
+    "union_find_pass": 670000,
+    "fit": 41178,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.00041178,
+    "example_windows": [
+     [
+      1,
+      8,
+      2,
+      7,
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      8,
+      2,
+      7,
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      7,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ],
+     [
+      3,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ],
+     [
+      9,
+      7,
+      3,
+      8,
+      0,
+      5,
+      5,
+      0
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 29,
+    "n_sampled": 171,
+    "mean_fit": 1454452.7325,
+    "median_fit": 320950.0,
+    "max_fit": 11803000.0,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 167,
+    "p_empirical": 0.835,
+    "p_add_one": 0.835820895522388,
+    "n_sampled_ambiguous_vs_k4": 1,
+    "null_union_find_pass_mean": 41659399.1975
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 26,
+   "L": 2,
+   "streams_total": 676,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 1,
+    "union_find_pass": 1,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 34.98,
+    "median_fit": 0.0,
+    "max_fit": 252.0,
+    "n_seeds_solvable": 80,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 279.31
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 26,
+   "L": 3,
+   "streams_total": 17576,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 26,
+    "union_find_pass": 26,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 1199.94,
+    "median_fit": 180.0,
+    "max_fit": 7056.0,
+    "n_seeds_solvable": 165,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 6984.81
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 26,
+   "L": 4,
+   "streams_total": 456976,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 676,
+    "union_find_pass": 676,
+    "fit": 0,
+    "undecided": 0,
+    "verdict": "impossible",
+    "fit_fraction": 0.0,
+    "example_windows": []
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 200,
+    "n_sampled": 0,
+    "mean_fit": 30897.24,
+    "median_fit": 4350.0,
+    "max_fit": 169236.0,
+    "n_seeds_solvable": 189,
+    "n_ge_k4": 200,
+    "p_empirical": 1.0,
+    "p_add_one": 1.0,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 181605.06
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 26,
+   "L": 5,
+   "streams_total": 11881376,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 17576,
+    "union_find_pass": 17576,
+    "fit": 4860,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.000409043531658286,
+    "example_windows": [
+     [
+      8,
+      12,
+      1,
+      14,
+      13
+     ],
+     [
+      21,
+      12,
+      1,
+      1,
+      13
+     ],
+     [
+      9,
+      24,
+      15,
+      14,
+      13
+     ],
+     [
+      22,
+      24,
+      15,
+      1,
+      13
+     ],
+     [
+      24,
+      22,
+      17,
+      14,
+      13
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 124,
+    "n_sampled": 76,
+    "mean_fit": 837974.453,
+    "median_fit": 108432.0,
+    "max_fit": 5184557.2,
+    "n_seeds_solvable": 200,
+    "n_ge_k4": 173,
+    "p_empirical": 0.865,
+    "p_add_one": 0.8656716417910447,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 4712230.38
+   }
+  },
+  {
+   "variant": "G4",
+   "sign": "variant",
+   "m": 26,
+   "L": 6,
+   "streams_total": 308915776,
+   "k4": {
+    "eq_full": 2,
+    "eq_parity": 0,
+    "linear_candidates": 456976,
+    "union_find_pass": 456976,
+    "fit": 137952,
+    "undecided": 0,
+    "verdict": "solvable",
+    "fit_fraction": 0.0004465683228816388,
+    "example_windows": [
+     [
+      11,
+      1,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      9,
+      15,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      7,
+      3,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      5,
+      17,
+      13,
+      13,
+      0,
+      13
+     ],
+     [
+      3,
+      5,
+      13,
+      13,
+      0,
+      13
+     ]
+    ]
+   },
+   "null": {
+    "n": 200,
+    "n_exact": 39,
+    "n_sampled": 161,
+    "mean_fit": 21953623.4105,
+    "median_fit": 2997522.65,
+    "max_fit": 129075823.3,
+    "n_seeds_solvable": 199,
+    "n_ge_k4": 174,
+    "p_empirical": 0.87,
+    "p_add_one": 0.8706467661691543,
+    "n_sampled_ambiguous_vs_k4": 0,
+    "null_union_find_pass_mean": 122517989.88
+   }
+  }
+ ]
+}

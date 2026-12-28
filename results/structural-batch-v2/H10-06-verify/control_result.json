@@ -1,0 +1,1178 @@
+{
+ "linear": [
+  {
+   "family": "linear",
+   "n": 0,
+   "true": [
+    "enigma",
+    "mengenlehreuhr",
+    "variant-beaufort"
+   ],
+   "info": {
+    "a": 23,
+    "b": 8
+   },
+   "obs": {
+    "EQ_max": 25,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 41222,
+    "XD_total": 81190,
+    "AP_total": 291
+   },
+   "p": {
+    "EQ_max": 0.7524752475247525,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.7128712871287128,
+    "XD_total": 0.019801980198019802,
+    "AP_total": 0.019801980198019802
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "linear",
+   "n": 1,
+   "true": [
+    "undergruund",
+    "urania",
+    "vigenere"
+   ],
+   "info": {
+    "a": 10,
+    "b": 25
+   },
+   "obs": {
+    "EQ_max": 22,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 39125,
+    "XD_total": 84922,
+    "AP_total": 502
+   },
+   "p": {
+    "EQ_max": 1.0,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 1.0,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "linear",
+   "n": 2,
+   "true": [
+    "weltzeituhr",
+    "clock",
+    "variant-beaufort"
+   ],
+   "info": {
+    "a": 12,
+    "b": 21
+   },
+   "obs": {
+    "EQ_max": 30,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 41233,
+    "XD_total": 81961,
+    "AP_total": 355
+   },
+   "p": {
+    "EQ_max": 0.2079207920792079,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.8217821782178217,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "linear",
+   "n": 3,
+   "true": [
+    "berlin",
+    "urania",
+    "variant-beaufort"
+   ],
+   "info": {
+    "a": 6,
+    "b": 15
+   },
+   "obs": {
+    "EQ_max": 24,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 40156,
+    "XD_total": 85128,
+    "AP_total": 360
+   },
+   "p": {
+    "EQ_max": 0.900990099009901,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.9207920792079208,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "linear",
+   "n": 4,
+   "true": [
+    "langley",
+    "berlinwall",
+    "beaufort"
+   ],
+   "info": {
+    "a": 11,
+    "b": 24
+   },
+   "obs": {
+    "EQ_max": 27,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 40999,
+    "XD_total": 79985,
+    "AP_total": 365
+   },
+   "p": {
+    "EQ_max": 0.594059405940594,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.8811881188118812,
+    "XD_total": 0.039603960396039604,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": null,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4106
+  },
+  {
+   "family": "linear",
+   "n": 5,
+   "true": [
+    "layertwo",
+    "urania",
+    "vigenere"
+   ],
+   "info": {
+    "a": 5,
+    "b": 2
+   },
+   "obs": {
+    "EQ_max": 26,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 41965,
+    "XD_total": 82342,
+    "AP_total": 375
+   },
+   "p": {
+    "EQ_max": 0.7128712871287128,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.5841584158415841,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "linear",
+   "n": 6,
+   "true": [
+    "cairo",
+    "egypt",
+    "vigenere"
+   ],
+   "info": {
+    "a": 7,
+    "b": 15
+   },
+   "obs": {
+    "EQ_max": 26,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 39899,
+    "XD_total": 86344,
+    "AP_total": 464
+   },
+   "p": {
+    "EQ_max": 0.7128712871287128,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.9603960396039604,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "linear",
+   "n": 7,
+   "true": [
+    "mengenlehreuhr",
+    "weltzeituhr",
+    "vigenere"
+   ],
+   "info": {
+    "a": 1,
+    "b": 19
+   },
+   "obs": {
+    "EQ_max": 25,
+    "XD_max": 495,
+    "AP_max": 37,
+    "XDmult_max": 11,
+    "EQ_total": 41650,
+    "XD_total": 86165,
+    "AP_total": 421
+   },
+   "p": {
+    "EQ_max": 0.7524752475247525,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.009900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.7524752475247525,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.009900990099009901
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  }
+ ],
+ "periodic": [
+  {
+   "family": "periodic",
+   "n": 0,
+   "true": [
+    "cairo",
+    "memory",
+    "vigenere"
+   ],
+   "info": {
+    "p": 6
+   },
+   "obs": {
+    "EQ_max": 37,
+    "XD_max": 137,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 42105,
+    "XD_total": 79721,
+    "AP_total": 236
+   },
+   "p": {
+    "EQ_max": 0.019801980198019802,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.5742574257425742,
+    "XD_total": 0.039603960396039604,
+    "AP_total": 0.43564356435643564
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "periodic",
+   "n": 1,
+   "true": [
+    "howardcarter",
+    "magnetic",
+    "beaufort"
+   ],
+   "info": {
+    "p": 11
+   },
+   "obs": {
+    "EQ_max": 31,
+    "XD_max": 51,
+    "AP_max": 3,
+    "XDmult_max": 9,
+    "EQ_total": 44480,
+    "XD_total": 78178,
+    "AP_total": 249
+   },
+   "p": {
+    "EQ_max": 0.1782178217821782,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.4158415841584158,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.4752475247524752,
+    "XD_total": 0.49504950495049505,
+    "AP_total": 0.19801980198019803
+   },
+   "true_found": true,
+   "twin_has": null,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4106
+  },
+  {
+   "family": "periodic",
+   "n": 2,
+   "true": [
+    "weltzeituhr",
+    "magnetic",
+    "variant-beaufort"
+   ],
+   "info": {
+    "p": 12
+   },
+   "obs": {
+    "EQ_max": 27,
+    "XD_max": 45,
+    "AP_max": 3,
+    "XDmult_max": 7,
+    "EQ_total": 46187,
+    "XD_total": 78946,
+    "AP_total": 229
+   },
+   "p": {
+    "EQ_max": 0.49504950495049505,
+    "XD_max": 0.0891089108910891,
+    "AP_max": 0.33663366336633666,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.16831683168316833,
+    "XD_total": 0.1485148514851485,
+    "AP_total": 0.39603960396039606
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "periodic",
+   "n": 3,
+   "true": [
+    "kryptos",
+    "invisible",
+    "variant-beaufort"
+   ],
+   "info": {
+    "p": 12
+   },
+   "obs": {
+    "EQ_max": 39,
+    "XD_max": 54,
+    "AP_max": 3,
+    "XDmult_max": 7,
+    "EQ_total": 50538,
+    "XD_total": 79817,
+    "AP_total": 238
+   },
+   "p": {
+    "EQ_max": 0.009900990099009901,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.43564356435643564,
+    "XDmult_max": 0.04950495049504951,
+    "EQ_total": 0.039603960396039604,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.3564356435643564
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "periodic",
+   "n": 4,
+   "true": [
+    "berlinwall",
+    "giza",
+    "variant-beaufort"
+   ],
+   "info": {
+    "p": 9
+   },
+   "obs": {
+    "EQ_max": 39,
+    "XD_max": 95,
+    "AP_max": 2,
+    "XDmult_max": 8,
+    "EQ_total": 66610,
+    "XD_total": 80249,
+    "AP_total": 251
+   },
+   "p": {
+    "EQ_max": 0.0297029702970297,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.9801980198019802,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.009900990099009901,
+    "XD_total": 0.0297029702970297,
+    "AP_total": 0.22772277227722773
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "periodic",
+   "n": 5,
+   "true": [
+    "iqlusion",
+    "tutankhamun",
+    "variant-beaufort"
+   ],
+   "info": {
+    "p": 9
+   },
+   "obs": {
+    "EQ_max": 44,
+    "XD_max": 72,
+    "AP_max": 3,
+    "XDmult_max": 8,
+    "EQ_total": 65678,
+    "XD_total": 80890,
+    "AP_total": 293
+   },
+   "p": {
+    "EQ_max": 0.009900990099009901,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.37623762376237624,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.009900990099009901,
+    "XD_total": 0.009900990099009901,
+    "AP_total": 0.039603960396039604
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "periodic",
+   "n": 6,
+   "true": [
+    "northeast",
+    "langley",
+    "vigenere"
+   ],
+   "info": {
+    "p": 8
+   },
+   "obs": {
+    "EQ_max": 31,
+    "XD_max": 96,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 41984,
+    "XD_total": 79648,
+    "AP_total": 278
+   },
+   "p": {
+    "EQ_max": 0.16831683168316833,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.6435643564356436,
+    "XD_total": 0.07920792079207921,
+    "AP_total": 0.04950495049504951
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "periodic",
+   "n": 7,
+   "true": [
+    "pyramid",
+    "abscissa",
+    "variant-beaufort"
+   ],
+   "info": {
+    "p": 9
+   },
+   "obs": {
+    "EQ_max": 40,
+    "XD_max": 75,
+    "AP_max": 2,
+    "XDmult_max": 8,
+    "EQ_total": 66006,
+    "XD_total": 79372,
+    "AP_total": 251
+   },
+   "p": {
+    "EQ_max": 0.009900990099009901,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.009900990099009901,
+    "XD_total": 0.0297029702970297,
+    "AP_total": 0.16831683168316833
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  }
+ ],
+ "shifted": [
+  {
+   "family": "shifted",
+   "n": 0,
+   "true": [
+    "berlinclock",
+    "iqlusion",
+    "beaufort"
+   ],
+   "info": {
+    "d": 42,
+    "delta": 13
+   },
+   "obs": {
+    "EQ_max": 29,
+    "XD_max": 70,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 51287,
+    "XD_total": 78240,
+    "AP_total": 198
+   },
+   "p": {
+    "EQ_max": 0.33663366336633666,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.0297029702970297,
+    "XD_total": 0.37623762376237624,
+    "AP_total": 0.801980198019802
+   },
+   "true_found": true,
+   "twin_has": null,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4106
+  },
+  {
+   "family": "shifted",
+   "n": 1,
+   "true": [
+    "berlinwall",
+    "pyramid",
+    "variant-beaufort"
+   ],
+   "info": {
+    "d": 41,
+    "delta": 8
+   },
+   "obs": {
+    "EQ_max": 26,
+    "XD_max": 77,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 42485,
+    "XD_total": 79147,
+    "AP_total": 214
+   },
+   "p": {
+    "EQ_max": 0.594059405940594,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.9900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.39603960396039606,
+    "XD_total": 0.06930693069306931,
+    "AP_total": 0.7425742574257426
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "shifted",
+   "n": 2,
+   "true": [
+    "eastnortheast",
+    "weltzeituhr",
+    "beaufort"
+   ],
+   "info": {
+    "d": 40,
+    "delta": 4
+   },
+   "obs": {
+    "EQ_max": 28,
+    "XD_max": 63,
+    "AP_max": 3,
+    "XDmult_max": 11,
+    "EQ_total": 46805,
+    "XD_total": 79015,
+    "AP_total": 203
+   },
+   "p": {
+    "EQ_max": 0.3564356435643564,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.27722772277227725,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.1782178217821782,
+    "XD_total": 0.10891089108910891,
+    "AP_total": 0.7227722772277227
+   },
+   "true_found": true,
+   "twin_has": null,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4106
+  },
+  {
+   "family": "shifted",
+   "n": 3,
+   "true": [
+    "berlinclock",
+    "layertwo",
+    "vigenere"
+   ],
+   "info": {
+    "d": 41,
+    "delta": 12
+   },
+   "obs": {
+    "EQ_max": 40,
+    "XD_max": 62,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 52959,
+    "XD_total": 79838,
+    "AP_total": 248
+   },
+   "p": {
+    "EQ_max": 0.019801980198019802,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.009900990099009901,
+    "XD_total": 0.019801980198019802,
+    "AP_total": 0.13861386138613863
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "shifted",
+   "n": 4,
+   "true": [
+    "abscissa",
+    "invisible",
+    "beaufort"
+   ],
+   "info": {
+    "d": 42,
+    "delta": 22
+   },
+   "obs": {
+    "EQ_max": 29,
+    "XD_max": 73,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 43647,
+    "XD_total": 77888,
+    "AP_total": 206
+   },
+   "p": {
+    "EQ_max": 0.26732673267326734,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 0.9900990099009901,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.42574257425742573,
+    "XD_total": 0.7029702970297029,
+    "AP_total": 0.7326732673267327
+   },
+   "true_found": true,
+   "twin_has": null,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4106
+  },
+  {
+   "family": "shifted",
+   "n": 5,
+   "true": [
+    "magnetic",
+    "giza",
+    "variant-beaufort"
+   ],
+   "info": {
+    "d": 41,
+    "delta": 17
+   },
+   "obs": {
+    "EQ_max": 28,
+    "XD_max": 62,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 44962,
+    "XD_total": 77373,
+    "AP_total": 305
+   },
+   "p": {
+    "EQ_max": 0.40594059405940597,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.36633663366336633,
+    "XD_total": 0.7524752475247525,
+    "AP_total": 0.019801980198019802
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  },
+  {
+   "family": "shifted",
+   "n": 6,
+   "true": [
+    "pyramid",
+    "iqlusion",
+    "beaufort"
+   ],
+   "info": {
+    "d": 42,
+    "delta": 16
+   },
+   "obs": {
+    "EQ_max": 25,
+    "XD_max": 65,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 42231,
+    "XD_total": 80179,
+    "AP_total": 241
+   },
+   "p": {
+    "EQ_max": 0.7326732673267327,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.5445544554455446,
+    "XD_total": 0.019801980198019802,
+    "AP_total": 0.3069306930693069
+   },
+   "true_found": true,
+   "twin_has": null,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4106
+  },
+  {
+   "family": "shifted",
+   "n": 7,
+   "true": [
+    "alexanderplatz",
+    "eastnortheast",
+    "variant-beaufort"
+   ],
+   "info": {
+    "d": 41,
+    "delta": 5
+   },
+   "obs": {
+    "EQ_max": 25,
+    "XD_max": 72,
+    "AP_max": 2,
+    "XDmult_max": 11,
+    "EQ_total": 41522,
+    "XD_total": 78916,
+    "AP_total": 227
+   },
+   "p": {
+    "EQ_max": 0.7623762376237624,
+    "XD_max": 0.009900990099009901,
+    "AP_max": 1.0,
+    "XDmult_max": 0.009900990099009901,
+    "EQ_total": 0.6831683168316832,
+    "XD_total": 0.16831683168316833,
+    "AP_total": 0.46534653465346537
+   },
+   "true_found": true,
+   "twin_has": true,
+   "wrong_with_sig": 0,
+   "wrong_checked": 4105
+  }
+ ],
+ "random": [
+  {
+   "family": "random",
+   "n": 0,
+   "true": [
+    "carter",
+    "abscissa",
+    "vigenere"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 29,
+    "XD_max": 39,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 45226,
+    "XD_total": 77888,
+    "AP_total": 230
+   },
+   "p": {
+    "EQ_max": 0.19801980198019803,
+    "XD_max": 0.5643564356435643,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.297029702970297,
+    "XD_total": 0.6831683168316832,
+    "AP_total": 0.43564356435643564
+   }
+  },
+  {
+   "family": "random",
+   "n": 1,
+   "true": [
+    "scheidt",
+    "scheidt",
+    "variant-beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 23,
+    "XD_max": 38,
+    "AP_max": 3,
+    "XDmult_max": 5,
+    "EQ_total": 41604,
+    "XD_total": 78874,
+    "AP_total": 242
+   },
+   "p": {
+    "EQ_max": 0.900990099009901,
+    "XD_max": 0.7425742574257426,
+    "AP_max": 0.25742574257425743,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.5544554455445545,
+    "XD_total": 0.15841584158415842,
+    "AP_total": 0.2079207920792079
+   }
+  },
+  {
+   "family": "random",
+   "n": 2,
+   "true": [
+    "carter",
+    "alexanderplatz",
+    "vigenere"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 28,
+    "XD_max": 39,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 40630,
+    "XD_total": 78772,
+    "AP_total": 199
+   },
+   "p": {
+    "EQ_max": 0.38613861386138615,
+    "XD_max": 0.7227722772277227,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.8415841584158416,
+    "XD_total": 0.16831683168316833,
+    "AP_total": 0.7821782178217822
+   }
+  },
+  {
+   "family": "random",
+   "n": 3,
+   "true": [
+    "urania",
+    "kryptos",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 29,
+    "XD_max": 34,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 49905,
+    "XD_total": 78002,
+    "AP_total": 208
+   },
+   "p": {
+    "EQ_max": 0.26732673267326734,
+    "XD_max": 1.0,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.06930693069306931,
+    "XD_total": 0.5247524752475248,
+    "AP_total": 0.693069306930693
+   }
+  },
+  {
+   "family": "random",
+   "n": 4,
+   "true": [
+    "northeast",
+    "giza",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 24,
+    "XD_max": 39,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 41347,
+    "XD_total": 78989,
+    "AP_total": 188
+   },
+   "p": {
+    "EQ_max": 0.8217821782178217,
+    "XD_max": 0.6336633663366337,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.7326732673267327,
+    "XD_total": 0.1485148514851485,
+    "AP_total": 0.8811881188118812
+   }
+  },
+  {
+   "family": "random",
+   "n": 5,
+   "true": [
+    "undergruund",
+    "egypt",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 26,
+    "XD_max": 41,
+    "AP_max": 2,
+    "XDmult_max": 6,
+    "EQ_total": 42676,
+    "XD_total": 76948,
+    "AP_total": 230
+   },
+   "p": {
+    "EQ_max": 0.6237623762376238,
+    "XD_max": 0.40594059405940597,
+    "AP_max": 1.0,
+    "XDmult_max": 0.31683168316831684,
+    "EQ_total": 0.45544554455445546,
+    "XD_total": 0.9603960396039604,
+    "AP_total": 0.39603960396039606
+   }
+  },
+  {
+   "family": "random",
+   "n": 6,
+   "true": [
+    "palimpsest",
+    "langley",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 25,
+    "XD_max": 39,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 41402,
+    "XD_total": 79545,
+    "AP_total": 256
+   },
+   "p": {
+    "EQ_max": 0.7425742574257426,
+    "XD_max": 0.5445544554455446,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.7326732673267327,
+    "XD_total": 0.039603960396039604,
+    "AP_total": 0.18811881188118812
+   }
+  },
+  {
+   "family": "random",
+   "n": 7,
+   "true": [
+    "magnetic",
+    "carter",
+    "vigenere"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 22,
+    "XD_max": 45,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 39618,
+    "XD_total": 77058,
+    "AP_total": 197
+   },
+   "p": {
+    "EQ_max": 0.9801980198019802,
+    "XD_max": 0.0891089108910891,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.9702970297029703,
+    "XD_total": 0.9108910891089109,
+    "AP_total": 0.8316831683168316
+   }
+  },
+  {
+   "family": "random",
+   "n": 8,
+   "true": [
+    "carter",
+    "berlin",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 33,
+    "XD_max": 45,
+    "AP_max": 4,
+    "XDmult_max": 5,
+    "EQ_total": 51268,
+    "XD_total": 77575,
+    "AP_total": 191
+   },
+   "p": {
+    "EQ_max": 0.1485148514851485,
+    "XD_max": 0.04950495049504951,
+    "AP_max": 0.0297029702970297,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.04950495049504951,
+    "XD_total": 0.7425742574257426,
+    "AP_total": 0.8514851485148515
+   }
+  },
+  {
+   "family": "random",
+   "n": 9,
+   "true": [
+    "mengenlehreuhr",
+    "undergruund",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 27,
+    "XD_max": 42,
+    "AP_max": 2,
+    "XDmult_max": 5,
+    "EQ_total": 48695,
+    "XD_total": 77495,
+    "AP_total": 210
+   },
+   "p": {
+    "EQ_max": 0.5544554455445545,
+    "XD_max": 0.2079207920792079,
+    "AP_max": 1.0,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.06930693069306931,
+    "XD_total": 0.8217821782178217,
+    "AP_total": 0.6336633663366337
+   }
+  },
+  {
+   "family": "random",
+   "n": 10,
+   "true": [
+    "lodestone",
+    "berlinclock",
+    "beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 24,
+    "XD_max": 39,
+    "AP_max": 3,
+    "XDmult_max": 5,
+    "EQ_total": 46731,
+    "XD_total": 78048,
+    "AP_total": 245
+   },
+   "p": {
+    "EQ_max": 0.9504950495049505,
+    "XD_max": 0.5841584158415841,
+    "AP_max": 0.37623762376237624,
+    "XDmult_max": 1.0,
+    "EQ_total": 0.1782178217821782,
+    "XD_total": 0.5148514851485149,
+    "AP_total": 0.26732673267326734
+   }
+  },
+  {
+   "family": "random",
+   "n": 11,
+   "true": [
+    "clock",
+    "cairo",
+    "variant-beaufort"
+   ],
+   "info": {},
+   "obs": {
+    "EQ_max": 24,
+    "XD_max": 39,
+    "AP_max": 2,
+    "XDmult_max": 6,
+    "EQ_total": 41318,
+    "XD_total": 78221,
+    "AP_total": 243
+   },
+   "p": {
+    "EQ_max": 0.8712871287128713,
+    "XD_max": 0.6237623762376238,
+    "AP_max": 1.0,
+    "XDmult_max": 0.37623762376237624,
+    "EQ_total": 0.7227722772277227,
+    "XD_total": 0.5148514851485149,
+    "AP_total": 0.27722772277227725
+   }
+  }
+ ]
+}

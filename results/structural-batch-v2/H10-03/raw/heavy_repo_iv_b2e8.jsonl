@@ -1,0 +1,4 @@
+{"kind":"quagmire-iv","nodes":72496130,"period":10,"result":"impossible","secs":935.846475667,"shift":4,"sign":"vigenere-or-variant","solver":"repo"}
+{"kind":"quagmire-iv","nodes":200000001,"period":16,"result":"undecided","secs":1343.012262041,"shift":12,"sign":"vigenere-or-variant","solver":"repo"}
+{"kind":"quagmire-iv","nodes":200000001,"period":13,"result":"undecided","secs":1472.729791917,"shift":3,"sign":"vigenere-or-variant","solver":"repo"}
+{"kind":"quagmire-iv","nodes":200000001,"period":11,"result":"undecided","secs":1649.106148375,"shift":8,"sign":"vigenere-or-variant","solver":"repo"}

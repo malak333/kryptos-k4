@@ -1,6 +1,6 @@
 # Conclusions
 
-Written: 2026-11-04, after phases 4–6; updated 2026-11-05 for the exact Quagmire search (F21, F22) and 2026-12-27 for the key-source batch (F23). This is not a claimed solution.
+Written: 2026-11-04, after phases 4–6; updated 2026-11-05 for the exact Quagmire search (F21, F22) 2026-12-27 for the key-source batch (F23), and 2026-12-28 for the structural batch (F24). This is not a claimed solution.
 
 K4 has 97 letters, and 24 of them are known: `EASTNORTHEAST` at one-based
 22–34 and `BERLINCLOCK` at 64–74. This project asked one question of every
@@ -19,14 +19,18 @@ Each line is exact or measured against a stated null. The full record is
 | --- | --- | --- |
 | Pure transposition | Impossible: the anchors need three `E`, K4 has two | F15 |
 | Porta, or any cipher with no self-encryption | Impossible: anchor letters encrypt to themselves at 33 and 74 | F15 |
-| Periodic substitution, any alphabet per column | Impossible at periods 1–7, 9, 10, 14, 15, 17, 21, 25 | F15 |
+| Periodic substitution, any alphabet per column | Impossible at periods 1–7, 9, 10, 14, 15, 17, 21, 25, 34, 42, 43, 45, 50 | F15, F24 |
 | Quagmire I / II, any mixed alphabet (exact search) | Impossible at every period 1–12, and at 14, 15, 17, 18, 21, 22, 25 (I also 20, II also 13); solvable at the rest up to 26 | F19, F22 |
 | Vigenère, Beaufort, variant Beaufort; standard or Kryptos alphabet | Eliminated at periods 1–26 | F15 |
 | Quagmire I–IV, 37 registered keyword alphabets in every pairing | Chance-level survivors only (at most 1 check) | F15 |
 | Quagmire I–III, keyword from any dictionary word (about 208,000 alphabets) | No survivor at periods 1–25 | F20 |
 | Quagmire III, any alphabet (exact search) | Vigenère: impossible at every period 1–26. Beaufort: solvable only at 23 and 26 | F21, F22 |
 | Quagmire IV, any two alphabets (exact search) | Impossible at 1–7, 9–12, 14, 15, 17, 18, 21, 22, 25; solvable at 8, 13, 16, 19, 20, 23, 24, 26 | F21 |
-| Gronsfeld, ciphertext autokey, Gromark (lag 2–12) | Zero survivors | F15 |
+| Gronsfeld, ciphertext autokey, Gromark (lag 2–12), 37 registered alphabets | Zero survivors | F15 |
+| Gromark, any one mixed alphabet (primer 2–8 mod 10, 2–6 mod 26) | Impossible (exact) | F24 |
+| Ciphertext autokey, any alphabet | Impossible at lags 1–68 (free key alphabet), up to 31–40 in Quagmire II style | F24 |
+| Two-square (both squares free); four-square with standard plaintext squares | Impossible from the first anchor run alone | F24 |
+| Linear-recurrence keys, order 1–7, any coefficients, registered tableaux | Impossible except one cell at chance | F24 |
 | Plaintext autokey, lag 1–52 | Chance-level survivors only (at most 3 checks) | F15 |
 | Keyed columnar, width 2–8, every order, plus periodic tableau | Zero survivors over 14.4 million configurations | F15 |
 | Route transpositions (10 routes, width 2–48, K3-style double rotations) plus periodic tableau | Chance-level survivors only | F18 |
@@ -36,6 +40,14 @@ Each line is exact or measured against a stated null. The full record is
 | 21 preregistered key sources and low-parameter families: numeric constants and sequences, progressive and Alberti stepped keys, Hill n ≤ 3 (n = 4 linear), Chaocipher, trifid, 25-letter squares, W-delimited and line-restart keys, sculpture and CIA texts, carved-layout routes, routes plus running keys, German prose, acrostics | No full match; every best at chance | F23 |
 | Ciphertext-only statistics and the six-position web-page prior | No lane survived | F5, F14 |
 | Published solution claims | Quarantined; the one checkable mechanism is internally inconsistent | F13 |
+
+**Caveat (F24): one key phase.** Every period elimination in this table
+assumes both anchor runs share one key phase. If ciphertext letters were
+inserted or deleted between the runs, or the key paused, the
+impossibilities hold at every shift only for periodic substitution at 1–5,
+7, 9; Quagmire I/II at 1–12; Quagmire III at 1–11 or 1–12; and Quagmire IV
+at 1–7, 9. Plain Vigenère, Beaufort and variant Beaufort, standard or
+Kryptos alphabet, still fail at every shift.
 
 Taken together: **K4 is not any classical single-layer periodic or autokey
 cipher, nor a bounded transposition combined with one, nor a running key

@@ -1,0 +1,52 @@
+{
+ "m=10 L=7": {
+  "k4": 3834,
+  "ge_k4": 166,
+  "p_add_one": 0.8308457711442786,
+  "provenance": {
+   "analyst_sampled": 88,
+   "analyst_exact": 71,
+   "verifier_exact": 41
+  },
+  "verifier_vs_analyst_exact_agree": 39,
+  "disagree": [],
+  "verifier_undecided_streams": 0
+ },
+ "m=10 L=8": {
+  "k4": 41178,
+  "ge_k4": 167,
+  "p_add_one": 0.835820895522388,
+  "provenance": {
+   "analyst_sampled": 159,
+   "verifier_exact": 41
+  },
+  "verifier_vs_analyst_exact_agree": 29,
+  "disagree": [],
+  "verifier_undecided_streams": 0
+ },
+ "m=26 L=5": {
+  "k4": 4860,
+  "ge_k4": 173,
+  "p_add_one": 0.8656716417910447,
+  "provenance": {
+   "analyst_sampled": 76,
+   "analyst_exact": 83,
+   "verifier_exact": 41
+  },
+  "verifier_vs_analyst_exact_agree": 41,
+  "disagree": [],
+  "verifier_undecided_streams": 0
+ },
+ "m=26 L=6": {
+  "k4": 137952,
+  "ge_k4": 174,
+  "p_add_one": 0.8706467661691543,
+  "provenance": {
+   "analyst_sampled": 159,
+   "verifier_exact": 41
+  },
+  "verifier_vs_analyst_exact_agree": 39,
+  "disagree": [],
+  "verifier_undecided_streams": 0
+ }
+}

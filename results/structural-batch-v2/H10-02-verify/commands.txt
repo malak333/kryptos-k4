@@ -1,0 +1,10 @@
+# H10-02 adversarial verification (run from this directory). Repo main @ 4a45855; prereg SHA-256 d563c1f8...6552a5b verified.
+(cd v02 && cargo build --release --offline)        # standalone, no repo code; deps rand 0.9, rand_chacha 0.9
+./v02/target/release/v02 k4      > k4_out.txt       # all 56 cells on K4, fit lists, digit-anchor maxima (~1 s)
+./v02/target/release/v02 extend  > extend_out.txt   # all coefficient solutions mod 26 of the 9 r7-affine fits, extensions/decryptions
+./v02/target/release/v02 control 100 > control_out.txt  # planted control, 100 trials/cell, seed 424242, true anchor plaintext planted
+./v02/target/release/v02 brute   > brute_out.txt    # brute force over all coefficient vectors (n<=3 m26, n<=4 m10) vs elimination
+./v02/target/release/v02 null 200 > null_out.txt    # ChaCha8Rng::seed_from_u64(s)+shuffle, seeds 1..200, all 56 cells (~40 s)
+python3 -I null_stats.py null_out.txt null_stats.json
+python3 -I compare.py ../H10-02/result_raw.json null_out.txt   # per-seed comparison with the analyst's null
+python3 -I digit_null.py                                       # numpy-permutation null for the >=18/24 digit-anchor count

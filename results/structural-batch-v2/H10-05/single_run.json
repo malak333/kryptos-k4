@@ -1,0 +1,68 @@
+{
+ "FS-std-IJ": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "solvable"
+ },
+ "FS-std-noQ": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "solvable",
+  "run2_parity1": "solvable"
+ },
+ "FS-free": {
+  "run1_parity0": "solvable",
+  "run1_parity1": "solvable",
+  "run2_parity0": "solvable",
+  "run2_parity1": "solvable"
+ },
+ "TS-V-nat-T": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "solvable"
+ },
+ "TS-V-nat-S": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "impossible"
+ },
+ "TS-V-rev-T": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "solvable"
+ },
+ "TS-V-rev-S": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "solvable",
+  "run2_parity1": "solvable"
+ },
+ "TS-H-nat-T": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "solvable"
+ },
+ "TS-H-nat-S": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "impossible"
+ },
+ "TS-H-rev-T": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "impossible",
+  "run2_parity1": "solvable"
+ },
+ "TS-H-rev-S": {
+  "run1_parity0": "impossible",
+  "run1_parity1": "impossible",
+  "run2_parity0": "solvable",
+  "run2_parity1": "solvable"
+ }
+}

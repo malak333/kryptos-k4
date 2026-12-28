@@ -1,0 +1,30 @@
+# Output of `./target/release/a0-verify planted 300` (letter-DFS solver, budget 5e7 per planted cell,
+# 2e6 per random cell; rng splitmix64 seed 0xA0A05EED). Copied verbatim from the run.
+{"planted":"gps","accepted":300,"of":300}
+{"planted":"Q1-vig","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q1-vig","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q1-beau","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q1-beau","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q1-var","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q1-var","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q2-vig","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q2-vig","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q2-beau","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q2-beau","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q2-var","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q2-var","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q3-vig","periods":"1-26","accepted":299,"undecided":1,"of":300}
+{"planted":"Q3-vig","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"planted":"Q3-var","periods":"1-26","accepted":300,"undecided":0,"of":300}
+{"planted":"Q3-var","periods":"27-96","accepted":300,"undecided":0,"of":300}
+{"random_reject_period":1,"of":200,"gps":200,"Q1vig":200,"Q1beau":200,"Q1var":200,"Q2vig":200,"Q2beau":200,"Q2var":200,"Q3vig":198,"Q3var":198,"undecided":[0, 0, 0, 0, 0, 0, 0, 2, 2]}
+{"random_reject_period":3,"of":200,"gps":200,"Q1vig":200,"Q1beau":200,"Q1var":200,"Q2vig":200,"Q2beau":200,"Q2var":200,"Q3vig":200,"Q3var":200,"undecided":[0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"random_reject_period":5,"of":200,"gps":200,"Q1vig":200,"Q1beau":200,"Q1var":200,"Q2vig":200,"Q2beau":200,"Q2var":200,"Q3vig":196,"Q3var":196,"undecided":[0, 0, 0, 0, 0, 0, 0, 4, 4]}
+{"random_reject_period":8,"of":200,"gps":144,"Q1vig":200,"Q1beau":200,"Q1var":200,"Q2vig":200,"Q2beau":200,"Q2var":200,"Q3vig":187,"Q3var":187,"undecided":[0, 0, 0, 0, 0, 0, 0, 6, 6]}
+{"random_reject_period":13,"of":200,"gps":81,"Q1vig":168,"Q1beau":168,"Q1var":168,"Q2vig":163,"Q2beau":163,"Q2var":163,"Q3vig":112,"Q3var":112,"undecided":[0, 0, 0, 0, 0, 0, 0, 39, 39]}
+{"random_reject_period":19,"of":200,"gps":193,"Q1vig":194,"Q1beau":194,"Q1var":194,"Q2vig":194,"Q2beau":194,"Q2var":194,"Q3vig":136,"Q3var":136,"undecided":[0, 0, 0, 0, 1, 1, 1, 60, 60]}
+{"random_reject_period":24,"of":200,"gps":43,"Q1vig":48,"Q1beau":48,"Q1var":48,"Q2vig":51,"Q2beau":51,"Q2var":51,"Q3vig":83,"Q3var":83,"undecided":[0, 0, 0, 0, 0, 0, 0, 14, 14]}
+{"random_reject_period":26,"of":200,"gps":6,"Q1vig":6,"Q1beau":6,"Q1var":6,"Q2vig":6,"Q2beau":6,"Q2var":6,"Q3vig":18,"Q3var":18,"undecided":[0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"random_reject_period":30,"of":200,"gps":4,"Q1vig":4,"Q1beau":4,"Q1var":4,"Q2vig":4,"Q2beau":4,"Q2var":4,"Q3vig":23,"Q3var":23,"undecided":[0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"random_reject_period":41,"of":200,"gps":71,"Q1vig":169,"Q1beau":169,"Q1var":169,"Q2vig":151,"Q2beau":151,"Q2var":151,"Q3vig":122,"Q3var":122,"undecided":[0, 0, 0, 0, 0, 0, 0, 33, 33]}
+# Separate key-branching Q3 solver (q3k), budget 2e7: planted 300/300 accepted (periods 1-96), random rejected 200/200 at p1, 200/200 at p5, 191/200 at p8 (run killed during p13 for time; see q3k_planted_b1e5.jsonl for the 1e5-budget run over all control periods).

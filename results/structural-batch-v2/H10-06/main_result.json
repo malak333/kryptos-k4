@@ -1,0 +1,594 @@
+{
+  "id": "H10-06",
+  "observed_k4": {
+    "EQ_total": 45416,
+    "XD_total": 78007,
+    "AP_total": 260,
+    "EQ_max": 31,
+    "XD_max": 37,
+    "AP_max": 3,
+    "EQ_cross_total": 24997,
+    "EQ_within_total": 20419,
+    "XD_m4_total": 342,
+    "XD_contig4_total": 15,
+    "AP_nonconst_total": 259
+  },
+  "rows": [
+    {
+      "statistic": "EQ_total",
+      "tier": "primary",
+      "observed": 45416,
+      "null200_mean": 43500.245,
+      "null200_sd": 2902.360651561702,
+      "null200_min": 39389,
+      "null200_max": 58423,
+      "p_upper_200": 0.23880597014925373,
+      "p_lower_200": 0.7661691542288557,
+      "p_upper_ext": 0.2584370781460927,
+      "p_lower_ext": 0.7416629168541573,
+      "null_ext_mean": 43552.38725,
+      "null_ext_sd": 3041.0801131835015,
+      "z_ext": 0.6128127772500902,
+      "p_westfall_young_all11_ext": 0.8521573921303934,
+      "p_westfall_young_all11_200": 0.8059701492537313,
+      "p_westfall_young_primary3_ext": 0.5856707164641768,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "XD_total",
+      "tier": "primary",
+      "observed": 78007,
+      "null200_mean": 78185.1,
+      "null200_sd": 730.368647882044,
+      "null200_min": 76416,
+      "null200_max": 80682,
+      "p_upper_200": 0.6069651741293532,
+      "p_lower_200": 0.39800995024875624,
+      "p_upper_ext": 0.5854207289635518,
+      "p_lower_ext": 0.4152792360381981,
+      "null_ext_mean": 78201.2666,
+      "null_ext_sd": 809.5403573658018,
+      "z_ext": -0.23997148286977946,
+      "p_westfall_young_all11_ext": 0.9968001599920004,
+      "p_westfall_young_all11_200": 1.0,
+      "p_westfall_young_primary3_ext": 0.9276536173191341,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "AP_total",
+      "tier": "primary",
+      "observed": 260,
+      "null200_mean": 226.895,
+      "null200_sd": 31.279964126879918,
+      "null200_min": 162,
+      "null200_max": 339,
+      "p_upper_200": 0.13432835820895522,
+      "p_lower_200": 0.8706467661691543,
+      "p_upper_ext": 0.12119394030298485,
+      "p_lower_ext": 0.8844557772111394,
+      "null_ext_mean": 224.36445,
+      "null_ext_sd": 30.592420973315438,
+      "z_ext": 1.1648489680200034,
+      "p_westfall_young_all11_ext": 0.5933703314834259,
+      "p_westfall_young_all11_200": 0.5920398009950248,
+      "p_westfall_young_primary3_ext": 0.3174341282935853,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "EQ_max",
+      "tier": "secondary",
+      "observed": 31,
+      "null200_mean": 27.36,
+      "null200_sd": 3.9887278358824783,
+      "null200_min": 21,
+      "null200_max": 49,
+      "p_upper_200": 0.16417910447761194,
+      "p_lower_200": 0.8805970149253731,
+      "p_upper_ext": 0.16039198040097996,
+      "p_lower_ext": 0.8827558622068896,
+      "null_ext_mean": 27.26965,
+      "null_ext_sd": 3.5053606455203377,
+      "z_ext": 1.0641843670970597,
+      "p_westfall_young_all11_ext": 0.6954652267386631,
+      "p_westfall_young_all11_200": 0.6467661691542289,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "XD_max",
+      "tier": "secondary",
+      "observed": 37,
+      "null200_mean": 39.295,
+      "null200_sd": 3.025515446761587,
+      "null200_min": 34,
+      "null200_max": 52,
+      "p_upper_200": 0.8308457711442786,
+      "p_lower_200": 0.2885572139303483,
+      "p_upper_ext": 0.8670566471676416,
+      "p_lower_ext": 0.2670366481675916,
+      "null_ext_mean": 39.58595,
+      "null_ext_sd": 3.154331955898808,
+      "z_ext": -0.8198090867272547,
+      "p_westfall_young_all11_ext": 1.0,
+      "p_westfall_young_all11_200": 1.0,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "AP_max",
+      "tier": "secondary",
+      "observed": 3,
+      "null200_mean": 2.305,
+      "null200_sd": 0.482846459568244,
+      "null200_min": 2,
+      "null200_max": 4,
+      "p_upper_200": 0.29850746268656714,
+      "p_lower_200": 0.9900497512437811,
+      "p_upper_ext": 0.31468426578671066,
+      "p_lower_ext": 0.9716514174291285,
+      "null_ext_mean": 2.3452,
+      "null_ext_sd": 0.5574517895072911,
+      "z_ext": 1.1746307256072328,
+      "p_westfall_young_all11_ext": 0.9289535523223839,
+      "p_westfall_young_all11_200": 0.9353233830845771,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "EQ_cross_total",
+      "tier": "secondary",
+      "observed": 24997,
+      "null200_mean": 22670.295,
+      "null200_sd": 1994.7342508798424,
+      "null200_min": 19611,
+      "null200_max": 34771,
+      "p_upper_200": 0.14925373134328357,
+      "p_lower_200": 0.8557213930348259,
+      "p_upper_ext": 0.14859257037148144,
+      "p_lower_ext": 0.8515074246287686,
+      "null_ext_mean": 22580.30155,
+      "null_ext_sd": 1911.035960268584,
+      "z_ext": 1.2646012425953241,
+      "p_westfall_young_all11_ext": 0.6546172691365432,
+      "p_westfall_young_all11_200": 0.6169154228855721,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "EQ_within_total",
+      "tier": "secondary",
+      "observed": 20419,
+      "null200_mean": 20829.95,
+      "null200_sd": 2088.2499242741887,
+      "null200_min": 18052,
+      "null200_max": 27722,
+      "p_upper_200": 0.40298507462686567,
+      "p_lower_200": 0.6019900497512438,
+      "p_upper_ext": 0.42532873356332185,
+      "p_lower_ext": 0.5750212489375531,
+      "null_ext_mean": 20972.0857,
+      "null_ext_sd": 2354.1592057322305,
+      "z_ext": -0.23493980298922457,
+      "p_westfall_young_all11_ext": 0.9743012849357532,
+      "p_westfall_young_all11_200": 0.9800995024875622,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "XD_m4_total",
+      "tier": "secondary",
+      "observed": 342,
+      "null200_mean": 372.985,
+      "null200_sd": 32.156726360922626,
+      "null200_min": 276,
+      "null200_max": 473,
+      "p_upper_200": 0.835820895522388,
+      "p_lower_200": 0.17412935323383086,
+      "p_upper_ext": 0.8148592570371481,
+      "p_lower_ext": 0.19314034298285085,
+      "null_ext_mean": 371.23305,
+      "null_ext_sd": 33.97983179984794,
+      "z_ext": -0.8603059065210207,
+      "p_westfall_young_all11_ext": 0.999950002499875,
+      "p_westfall_young_all11_200": 1.0,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "XD_contig4_total",
+      "tier": "secondary",
+      "observed": 15,
+      "null200_mean": 18.565,
+      "null200_sd": 6.335334031164589,
+      "null200_min": 6,
+      "null200_max": 40,
+      "p_upper_200": 0.6865671641791045,
+      "p_lower_200": 0.35323383084577115,
+      "p_upper_ext": 0.7220638968051597,
+      "p_lower_ext": 0.34563271836408177,
+      "null_ext_mean": 18.1377,
+      "null_ext_sd": 5.819598963554519,
+      "z_ext": -0.5391608630852359,
+      "p_westfall_young_all11_ext": 0.999550022498875,
+      "p_westfall_young_all11_200": 1.0,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 1.0
+    },
+    {
+      "statistic": "AP_nonconst_total",
+      "tier": "secondary",
+      "observed": 259,
+      "null200_mean": 218.615,
+      "null200_sd": 31.47555125225237,
+      "null200_min": 145,
+      "null200_max": 331,
+      "p_upper_200": 0.11940298507462686,
+      "p_lower_200": 0.900497512437811,
+      "p_upper_ext": 0.07664616769161542,
+      "p_lower_ext": 0.9272036398180091,
+      "null_ext_mean": 215.79415,
+      "null_ext_sd": 29.807401762607416,
+      "z_ext": 1.4495007093909331,
+      "p_westfall_young_all11_ext": 0.43062846857657117,
+      "p_westfall_young_all11_200": 0.5373134328358209,
+      "p_westfall_young_primary3_ext": null,
+      "p_bonferroni_all11_ext": 0.8431078446077696
+    }
+  ],
+  "family_wise": {
+    "k4_count_p_lt_0.05_of_11": 0,
+    "null_fraction_with_count_ge_k4": 1.0,
+    "null_mean_count_p_lt_0.05": 0.50355,
+    "k4_min_p_upper_ext": 0.07664616769161542,
+    "null_fraction_min_p_le_k4_min_p": 0.4306,
+    "prereg_threshold": 0.002,
+    "any_type_below_0.002_ext": false,
+    "any_type_below_0.002_200": false,
+    "min_attainable_p_with_200": 0.004975124378109453
+  },
+  "top_tableaux": {
+    "EQ": [
+      {
+        "tableau_index": 2038,
+        "label": "quagmire-iv beaufort pt=worldclock ct=scheidt",
+        "count": 31,
+        "per_tableau_p_upper_ext": 0.00014999250037498125
+      },
+      {
+        "tableau_index": 2119,
+        "label": "quagmire-iv beaufort pt=weltzeituhr ct=abscissa",
+        "count": 28,
+        "per_tableau_p_upper_ext": 0.000599970001499925
+      },
+      {
+        "tableau_index": 2755,
+        "label": "quagmire-iv beaufort pt=eastnortheast ct=giza",
+        "count": 27,
+        "per_tableau_p_upper_ext": 0.000599970001499925
+      },
+      {
+        "tableau_index": 2665,
+        "label": "quagmire-i beaufort pt=eastnortheast ct=standard",
+        "count": 26,
+        "per_tableau_p_upper_ext": 0.0008999550022498875
+      },
+      {
+        "tableau_index": 2689,
+        "label": "quagmire-iv beaufort pt=eastnortheast ct=lucid",
+        "count": 26,
+        "per_tableau_p_upper_ext": 0.0010999450027498626
+      },
+      {
+        "tableau_index": 2149,
+        "label": "quagmire-iv beaufort pt=weltzeituhr ct=scheidt",
+        "count": 24,
+        "per_tableau_p_upper_ext": 0.0013499325033748313
+      },
+      {
+        "tableau_index": 3013,
+        "label": "quagmire-iv beaufort pt=magnetic ct=undergruund",
+        "count": 24,
+        "per_tableau_p_upper_ext": 0.0016499175041247937
+      },
+      {
+        "tableau_index": 4029,
+        "label": "quagmire-iv vigenere pt=enigma ct=layertwo",
+        "count": 24,
+        "per_tableau_p_upper_ext": 0.0017499125043747813
+      },
+      {
+        "tableau_index": 4031,
+        "label": "quagmire-iv variant-beaufort pt=enigma ct=layertwo",
+        "count": 24,
+        "per_tableau_p_upper_ext": 0.0017499125043747813
+      },
+      {
+        "tableau_index": 250,
+        "label": "quagmire-iv beaufort pt=palimpsest ct=memory",
+        "count": 23,
+        "per_tableau_p_upper_ext": 0.0031498425078746064
+      }
+    ],
+    "XD": [
+      {
+        "tableau_index": 1260,
+        "label": "quagmire-iv vigenere pt=layertwo ct=scheidt",
+        "count": 37,
+        "per_tableau_p_upper_ext": 0.0009499525023748813
+      },
+      {
+        "tableau_index": 1262,
+        "label": "quagmire-iv variant-beaufort pt=layertwo ct=scheidt",
+        "count": 37,
+        "per_tableau_p_upper_ext": 0.0009499525023748813
+      },
+      {
+        "tableau_index": 894,
+        "label": "quagmire-iv vigenere pt=lucid ct=palimpsest",
+        "count": 35,
+        "per_tableau_p_upper_ext": 0.0015499225038748063
+      },
+      {
+        "tableau_index": 896,
+        "label": "quagmire-iv variant-beaufort pt=lucid ct=palimpsest",
+        "count": 35,
+        "per_tableau_p_upper_ext": 0.0015499225038748063
+      },
+      {
+        "tableau_index": 3013,
+        "label": "quagmire-iv beaufort pt=magnetic ct=undergruund",
+        "count": 35,
+        "per_tableau_p_upper_ext": 0.0017499125043747813
+      },
+      {
+        "tableau_index": 187,
+        "label": "quagmire-iv beaufort pt=kryptos ct=compass",
+        "count": 34,
+        "per_tableau_p_upper_ext": 0.002999850007499625
+      },
+      {
+        "tableau_index": 238,
+        "label": "quagmire-iv beaufort pt=palimpsest ct=undergruund",
+        "count": 34,
+        "per_tableau_p_upper_ext": 0.0027498625068746564
+      },
+      {
+        "tableau_index": 1710,
+        "label": "quagmire-iii vigenere pt=berlin ct=berlin",
+        "count": 33,
+        "per_tableau_p_upper_ext": 0.004599770011499425
+      },
+      {
+        "tableau_index": 1712,
+        "label": "quagmire-iii variant-beaufort pt=berlin ct=berlin",
+        "count": 33,
+        "per_tableau_p_upper_ext": 0.004599770011499425
+      },
+      {
+        "tableau_index": 1899,
+        "label": "quagmire-iv vigenere pt=berlinclock ct=iqlusion",
+        "count": 33,
+        "per_tableau_p_upper_ext": 0.003799810009499525
+      }
+    ],
+    "AP": [
+      {
+        "tableau_index": 1533,
+        "label": "quagmire-iv vigenere pt=scheidt ct=giza",
+        "count": 3,
+        "per_tableau_p_upper_ext": 9.99950002499875e-05
+      },
+      {
+        "tableau_index": 1535,
+        "label": "quagmire-iv variant-beaufort pt=scheidt ct=giza",
+        "count": 3,
+        "per_tableau_p_upper_ext": 9.99950002499875e-05
+      },
+      {
+        "tableau_index": 850,
+        "label": "quagmire-iv beaufort pt=shadow ct=eastnortheast",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.002199890005499725
+      },
+      {
+        "tableau_index": 961,
+        "label": "quagmire-iv beaufort pt=lucid ct=eastnortheast",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.002599870006499675
+      },
+      {
+        "tableau_index": 1443,
+        "label": "quagmire-i vigenere pt=scheidt ct=standard",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0022498875056247186
+      },
+      {
+        "tableau_index": 1445,
+        "label": "quagmire-i variant-beaufort pt=scheidt ct=standard",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0022498875056247186
+      },
+      {
+        "tableau_index": 2664,
+        "label": "quagmire-i vigenere pt=eastnortheast ct=standard",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0028998550072496373
+      },
+      {
+        "tableau_index": 2666,
+        "label": "quagmire-i variant-beaufort pt=eastnortheast ct=standard",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0028998550072496373
+      },
+      {
+        "tableau_index": 19,
+        "label": "quagmire-ii beaufort pt=standard ct=digetal",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.05209739513024349
+      },
+      {
+        "tableau_index": 82,
+        "label": "quagmire-ii beaufort pt=standard ct=magnetic",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.05374731263436828
+      }
+    ],
+    "XD_contig4": [
+      {
+        "tableau_index": 292,
+        "label": "quagmire-iv beaufort pt=palimpsest ct=northeast",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.0042997850107494625
+      },
+      {
+        "tableau_index": 295,
+        "label": "quagmire-iv beaufort pt=palimpsest ct=eastnortheast",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004499775011249437
+      },
+      {
+        "tableau_index": 307,
+        "label": "quagmire-iv beaufort pt=palimpsest ct=egypt",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004999750012499375
+      },
+      {
+        "tableau_index": 442,
+        "label": "quagmire-iv beaufort pt=abscissa ct=enigma",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004449777511124443
+      },
+      {
+        "tableau_index": 456,
+        "label": "quagmire-iii vigenere pt=iqlusion ct=iqlusion",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004899755012249388
+      },
+      {
+        "tableau_index": 458,
+        "label": "quagmire-iii variant-beaufort pt=iqlusion ct=iqlusion",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004899755012249388
+      },
+      {
+        "tableau_index": 697,
+        "label": "quagmire-iv beaufort pt=digetal ct=invisible",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004049797510124494
+      },
+      {
+        "tableau_index": 1090,
+        "label": "quagmire-iv beaufort pt=memory ct=giza",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.00519974001299935
+      },
+      {
+        "tableau_index": 1333,
+        "label": "quagmire-i beaufort pt=sanborn ct=standard",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.0050497475126243686
+      },
+      {
+        "tableau_index": 2455,
+        "label": "quagmire-iv beaufort pt=mengenlehreuhr ct=iqlusion",
+        "count": 1,
+        "per_tableau_p_upper_ext": 0.004049797510124494
+      }
+    ],
+    "XD_m4": [
+      {
+        "tableau_index": 1899,
+        "label": "quagmire-iv vigenere pt=berlinclock ct=iqlusion",
+        "count": 3,
+        "per_tableau_p_upper_ext": 0.000199990000499975
+      },
+      {
+        "tableau_index": 1901,
+        "label": "quagmire-iv variant-beaufort pt=berlinclock ct=iqlusion",
+        "count": 3,
+        "per_tableau_p_upper_ext": 0.000199990000499975
+      },
+      {
+        "tableau_index": 2947,
+        "label": "quagmire-iv beaufort pt=lodestone ct=urania",
+        "count": 3,
+        "per_tableau_p_upper_ext": 9.99950002499875e-05
+      },
+      {
+        "tableau_index": 529,
+        "label": "quagmire-iv beaufort pt=iqlusion ct=egypt",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0030498475076246186
+      },
+      {
+        "tableau_index": 894,
+        "label": "quagmire-iv vigenere pt=lucid ct=palimpsest",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.00359982000899955
+      },
+      {
+        "tableau_index": 896,
+        "label": "quagmire-iv variant-beaufort pt=lucid ct=palimpsest",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.00359982000899955
+      },
+      {
+        "tableau_index": 1257,
+        "label": "quagmire-iv vigenere pt=layertwo ct=sanborn",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0032998350082495873
+      },
+      {
+        "tableau_index": 1259,
+        "label": "quagmire-iv variant-beaufort pt=layertwo ct=sanborn",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.0032998350082495873
+      },
+      {
+        "tableau_index": 1260,
+        "label": "quagmire-iv vigenere pt=layertwo ct=scheidt",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.004049797510124494
+      },
+      {
+        "tableau_index": 1262,
+        "label": "quagmire-iv variant-beaufort pt=layertwo ct=scheidt",
+        "count": 2,
+        "per_tableau_p_upper_ext": 0.004049797510124494
+      }
+    ]
+  },
+  "per_tableau_min_p_ext": {
+    "EQ": 0.00014999250037498125,
+    "XD": 0.0009499525023748813,
+    "AP": 9.99950002499875e-05,
+    "EQ_cross": 0.0004999750012499375,
+    "EQ_within": 0.00034998250087495624,
+    "XD_m4": 9.99950002499875e-05,
+    "XD_contig4": 0.004049797510124494,
+    "AP_nonconst": 9.99950002499875e-05
+  },
+  "per_tableau_count_p_lt_0.002_ext": {
+    "EQ": 9,
+    "XD": 5,
+    "AP": 2,
+    "EQ_cross": 5,
+    "EQ_within": 5,
+    "XD_m4": 3,
+    "XD_contig4": 0,
+    "AP_nonconst": 2
+  },
+  "per_tableau_expected_count_p_lt_0.002_if_null": 8.214,
+  "distinct_key_vectors": 4107,
+  "distinct_relation_structures_up_to_affine": 2738,
+  "n_tableaux": 4107,
+  "null_primary_seeds": [
+    1,
+    200
+  ],
+  "null_extended_seeds": [
+    201,
+    20200
+  ],
+  "runtime_s": 223.94991612434387
+}

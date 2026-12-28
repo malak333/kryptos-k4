@@ -1,0 +1,10 @@
+[package]
+name = "h10_06_repo_dump"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kryptos-k4 = { path = "/Users/michaelnobile/Antigravity/Ciphers" }
+serde_json = "1"
+
+[workspace]

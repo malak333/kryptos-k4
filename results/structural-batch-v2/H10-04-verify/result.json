@@ -1,0 +1,3107 @@
+{
+ "id": "H10-04-verify",
+ "verifies": "results/structural-batch-v2/H10-04",
+ "prereg_sha256": "d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b (matches preregistration.sha256)",
+ "methods": {
+  "cells_a_to_e": "Two independent exact Rust solvers written from the prereg text before reading analyst code: (1) CRT split GF(13)xGF(2) with incremental GF(2) parity basis; (2) plain Z26 backtracking with generalized arc consistency per equation, singleton alldiff and Hall (bipartite matching) check. Plus pure-Python absolute-value check for a, b, e-a, e-b. Every a-d witness on K4 was completed to a full 97-letter plaintext+primer and re-encrypted with separate forward-encryption code.",
+  "cell_f": "Rust, repo registered_routes(48) and registered_alphabets() via path dependency; required key letter per anchor per config compared to ct[pi(i)]. Reading A pi=route.order (analyst's reading); reading B pi=inverse(route.order), extra disclosed reading.",
+  "shuffle_rng": "splitmix64 Fisher-Yates (differs from analyst's ChaCha8); also re-ran analyst's dumped 200 shuffles."
+ },
+ "control": {
+  "cells_a_to_e": [
+   {
+    "cell": "a",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 95,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "a",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 95,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "a",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 96,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "b",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 93,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "b",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 96,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "b",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 97,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "c",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 86,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "c",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 82,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "c",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 75,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "d",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 80,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "d",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 71,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "d",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 73,
+    "random_ct_rejected_low_lag": 100,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-a",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 72,
+    "random_ct_rejected_low_lag": 93,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-a",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 69,
+    "random_ct_rejected_low_lag": 85,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-a",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 71,
+    "random_ct_rejected_low_lag": 89,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-b",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 67,
+    "random_ct_rejected_low_lag": 94,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-b",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 80,
+    "random_ct_rejected_low_lag": 88,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-b",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 79,
+    "random_ct_rejected_low_lag": 90,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-c",
+    "sign": "vigenere",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 67,
+    "random_ct_rejected_low_lag": 76,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-c",
+    "sign": "beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 59,
+    "random_ct_rejected_low_lag": 82,
+    "low_lag_trials": 100
+   },
+   {
+    "cell": "e-c",
+    "sign": "variant-beaufort",
+    "planted_accepted": 100,
+    "planted_undecided": 0,
+    "trials": 100,
+    "random_ct_rejected_same_lag": 34,
+    "random_ct_rejected_low_lag": 78,
+    "low_lag_trials": 100
+   }
+  ],
+  "cell_f": [
+   {
+    "trial": 0,
+    "route": "double-rotate-cw widths=24,37",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 301
+   },
+   {
+    "trial": 1,
+    "route": "double-rotate-ccw widths=12,33 reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 355
+   },
+   {
+    "trial": 2,
+    "route": "columns-down-rtl width=42 inverse",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 357
+   },
+   {
+    "trial": 3,
+    "route": "double-rotate-ccw widths=26,27 inverse reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 382
+   },
+   {
+    "trial": 4,
+    "route": "double-rotate-cw widths=8,43 reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 308
+   },
+   {
+    "trial": 5,
+    "route": "double-rotate-ccw widths=2,15 inverse",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 335
+   },
+   {
+    "trial": 6,
+    "route": "double-rotate-cw widths=14,16 inverse",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 357
+   },
+   {
+    "trial": 7,
+    "route": "double-rotate-ccw widths=34,30 inverse reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 327
+   },
+   {
+    "trial": 8,
+    "route": "double-rotate-cw widths=12,20 inverse",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 364
+   },
+   {
+    "trial": 9,
+    "route": "double-rotate-ccw widths=46,14 inverse reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 337
+   },
+   {
+    "trial": 10,
+    "route": "double-rotate-cw widths=18,43 inverse",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 296
+   },
+   {
+    "trial": 11,
+    "route": "double-rotate-ccw widths=37,21",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 321
+   },
+   {
+    "trial": 12,
+    "route": "double-rotate-cw widths=41,6 inverse reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 320
+   },
+   {
+    "trial": 13,
+    "route": "double-rotate-cw widths=23,20",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 320
+   },
+   {
+    "trial": 14,
+    "route": "double-rotate-cw widths=15,7 inverse reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 359
+   },
+   {
+    "trial": 15,
+    "route": "double-rotate-ccw widths=27,4",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 313
+   },
+   {
+    "trial": 16,
+    "route": "double-rotate-cw widths=39,44 inverse",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 376
+   },
+   {
+    "trial": 17,
+    "route": "double-rotate-cw widths=33,37 reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 368
+   },
+   {
+    "trial": 18,
+    "route": "double-rotate-cw widths=44,22 reversed",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 381
+   },
+   {
+    "trial": 19,
+    "route": "double-rotate-ccw widths=29,38",
+    "found_planted": true,
+    "full_matches": 1,
+    "ge8_nonfull": 349
+   }
+  ]
+ },
+ "autokey_rows": [
+  {
+   "cell": "a",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 28,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 27.55,
+    "min": 24,
+    "max": 42,
+    "n_ge_k4": 95,
+    "undecided_cells": 0,
+    "min_solvable_lag": 34
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 112,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "a",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 28,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 27.81,
+    "min": 24,
+    "max": 40,
+    "n_ge_k4": 95,
+    "undecided_cells": 0,
+    "min_solvable_lag": 31
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 108,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "a",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 28,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 27.55,
+    "min": 24,
+    "max": 42,
+    "n_ge_k4": 95,
+    "undecided_cells": 0,
+    "min_solvable_lag": 34
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 112,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "b",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 27,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 26.675,
+    "min": 25,
+    "max": 29,
+    "n_ge_k4": 134,
+    "undecided_cells": 0,
+    "min_solvable_lag": 36
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 147,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "b",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 27,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 26.675,
+    "min": 25,
+    "max": 29,
+    "n_ge_k4": 134,
+    "undecided_cells": 0,
+    "min_solvable_lag": 36
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 147,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "b",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 27,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 26.76,
+    "min": 25,
+    "max": 28,
+    "n_ge_k4": 146,
+    "undecided_cells": 0,
+    "min_solvable_lag": 35
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 141,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "c",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 41,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    53,
+    54,
+    55,
+    58,
+    62,
+    65,
+    71
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     37,
+     11
+    ],
+    [
+     43,
+     11
+    ],
+    [
+     51,
+     11
+    ],
+    [
+     52,
+     11
+    ],
+    [
+     56,
+     11
+    ],
+    [
+     57,
+     11
+    ],
+    [
+     59,
+     11
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     63,
+     11
+    ],
+    [
+     64,
+     10
+    ],
+    [
+     66,
+     8
+    ],
+    [
+     67,
+     7
+    ],
+    [
+     68,
+     6
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 39.72,
+    "min": 24,
+    "max": 52,
+    "n_ge_k4": 97,
+    "undecided_cells": 0,
+    "min_solvable_lag": 26
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 100,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "c",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 41,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    53,
+    54,
+    55,
+    58,
+    62,
+    65,
+    71
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     37,
+     11
+    ],
+    [
+     43,
+     11
+    ],
+    [
+     51,
+     11
+    ],
+    [
+     52,
+     11
+    ],
+    [
+     56,
+     11
+    ],
+    [
+     57,
+     11
+    ],
+    [
+     59,
+     11
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     63,
+     11
+    ],
+    [
+     64,
+     10
+    ],
+    [
+     66,
+     8
+    ],
+    [
+     67,
+     7
+    ],
+    [
+     68,
+     6
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 39.72,
+    "min": 24,
+    "max": 52,
+    "n_ge_k4": 97,
+    "undecided_cells": 0,
+    "min_solvable_lag": 26
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 100,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "c",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 50,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    38,
+    41,
+    42,
+    44,
+    46,
+    49,
+    50,
+    53,
+    55,
+    58,
+    65
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     32,
+     13
+    ],
+    [
+     37,
+     11
+    ],
+    [
+     39,
+     11
+    ],
+    [
+     40,
+     11
+    ],
+    [
+     43,
+     11
+    ],
+    [
+     45,
+     11
+    ],
+    [
+     47,
+     11
+    ],
+    [
+     48,
+     11
+    ],
+    [
+     51,
+     11
+    ],
+    [
+     52,
+     11
+    ],
+    [
+     54,
+     11
+    ],
+    [
+     56,
+     11
+    ],
+    [
+     57,
+     11
+    ],
+    [
+     59,
+     11
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     62,
+     11
+    ],
+    [
+     63,
+     11
+    ],
+    [
+     64,
+     10
+    ],
+    [
+     66,
+     8
+    ],
+    [
+     67,
+     7
+    ],
+    [
+     68,
+     6
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 45.555,
+    "min": 27,
+    "max": 59,
+    "n_ge_k4": 49,
+    "undecided_cells": 0,
+    "min_solvable_lag": 27
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 62,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "d",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 34,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63,
+    65,
+    66,
+    68
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     37,
+     11
+    ],
+    [
+     41,
+     11
+    ],
+    [
+     46,
+     11
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     64,
+     10
+    ],
+    [
+     67,
+     7
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     71,
+     3
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 41.18,
+    "min": 25,
+    "max": 59,
+    "n_ge_k4": 157,
+    "undecided_cells": 0,
+    "min_solvable_lag": 26
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 166,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "d",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 47,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    35,
+    37,
+    39,
+    40,
+    42,
+    44,
+    45,
+    49,
+    50,
+    51,
+    53,
+    55,
+    58,
+    62,
+    63,
+    65,
+    71
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     32,
+     13
+    ],
+    [
+     34,
+     11
+    ],
+    [
+     36,
+     11
+    ],
+    [
+     38,
+     11
+    ],
+    [
+     41,
+     11
+    ],
+    [
+     43,
+     11
+    ],
+    [
+     46,
+     11
+    ],
+    [
+     47,
+     11
+    ],
+    [
+     48,
+     11
+    ],
+    [
+     52,
+     11
+    ],
+    [
+     54,
+     11
+    ],
+    [
+     56,
+     11
+    ],
+    [
+     57,
+     11
+    ],
+    [
+     59,
+     11
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     64,
+     10
+    ],
+    [
+     66,
+     8
+    ],
+    [
+     67,
+     7
+    ],
+    [
+     68,
+     6
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 42.055,
+    "min": 25,
+    "max": 56,
+    "n_ge_k4": 47,
+    "undecided_cells": 0,
+    "min_solvable_lag": 27
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 48,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "d",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 32,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    71
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     41,
+     11
+    ],
+    [
+     43,
+     11
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     67,
+     7
+    ],
+    [
+     69,
+     5
+    ],
+    [
+     70,
+     4
+    ],
+    [
+     72,
+     2
+    ],
+    [
+     73,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 41.33,
+    "min": 25,
+    "max": 60,
+    "n_ge_k4": 165,
+    "undecided_cells": 0,
+    "min_solvable_lag": 27
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 180,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-a",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 75,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     46,
+     7
+    ],
+    [
+     47,
+     6
+    ],
+    [
+     48,
+     5
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 73.075,
+    "min": 67,
+    "max": 77,
+    "n_ge_k4": 60,
+    "undecided_cells": 0,
+    "min_solvable_lag": 8
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 86,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-a",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 73,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     46,
+     7
+    ],
+    [
+     47,
+     6
+    ],
+    [
+     48,
+     5
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 73.45,
+    "min": 67,
+    "max": 77,
+    "n_ge_k4": 136,
+    "undecided_cells": 0,
+    "min_solvable_lag": 8
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 141,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-a",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 75,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     46,
+     7
+    ],
+    [
+     47,
+     6
+    ],
+    [
+     48,
+     5
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 73.075,
+    "min": 67,
+    "max": 77,
+    "n_ge_k4": 60,
+    "undecided_cells": 0,
+    "min_solvable_lag": 8
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 86,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-b",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 76,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     35,
+     6
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 73.54,
+    "min": 69,
+    "max": 78,
+    "n_ge_k4": 16,
+    "undecided_cells": 0,
+    "min_solvable_lag": 7
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 12,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-b",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 76,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     35,
+     6
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 73.54,
+    "min": 69,
+    "max": 78,
+    "n_ge_k4": 16,
+    "undecided_cells": 0,
+    "min_solvable_lag": 7
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 12,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-b",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 74,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     35,
+     6
+    ],
+    [
+     36,
+     7
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 73.455,
+    "min": 69,
+    "max": 77,
+    "n_ge_k4": 96,
+    "undecided_cells": 0,
+    "min_solvable_lag": 7
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 103,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-c",
+   "sign": "vigenere",
+   "k4_solvable_lags_of_96": 78,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    34,
+    35,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     36,
+     7
+    ],
+    [
+     37,
+     8
+    ],
+    [
+     41,
+     11
+    ],
+    [
+     45,
+     8
+    ],
+    [
+     46,
+     7
+    ],
+    [
+     47,
+     6
+    ],
+    [
+     48,
+     5
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 76.985,
+    "min": 68,
+    "max": 84,
+    "n_ge_k4": 97,
+    "undecided_cells": 0,
+    "min_solvable_lag": 4
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 94,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-c",
+   "sign": "beaufort",
+   "k4_solvable_lags_of_96": 78,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    34,
+    35,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     36,
+     7
+    ],
+    [
+     37,
+     8
+    ],
+    [
+     41,
+     11
+    ],
+    [
+     45,
+     8
+    ],
+    [
+     46,
+     7
+    ],
+    [
+     47,
+     6
+    ],
+    [
+     48,
+     5
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 76.985,
+    "min": 68,
+    "max": 84,
+    "n_ge_k4": 97,
+    "undecided_cells": 0,
+    "min_solvable_lag": 4
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 94,
+    "undecided_cells": 0
+   }
+  },
+  {
+   "cell": "e-c",
+   "sign": "variant-beaufort",
+   "k4_solvable_lags_of_96": 84,
+   "k4_impossible_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    35,
+    38,
+    40,
+    42,
+    44
+   ],
+   "k4_solvable_lags_with_checks": [
+    [
+     7,
+     10
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     30,
+     1
+    ],
+    [
+     31,
+     2
+    ],
+    [
+     32,
+     3
+    ],
+    [
+     33,
+     4
+    ],
+    [
+     34,
+     5
+    ],
+    [
+     36,
+     7
+    ],
+    [
+     37,
+     8
+    ],
+    [
+     39,
+     10
+    ],
+    [
+     41,
+     11
+    ],
+    [
+     43,
+     10
+    ],
+    [
+     45,
+     8
+    ],
+    [
+     46,
+     7
+    ],
+    [
+     47,
+     6
+    ],
+    [
+     48,
+     5
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     50,
+     3
+    ],
+    [
+     51,
+     2
+    ],
+    [
+     52,
+     1
+    ]
+   ],
+   "k4_undecided": [],
+   "my_shuffles": {
+    "mean": 82.415,
+    "min": 75,
+    "max": 89,
+    "n_ge_k4": 77,
+    "undecided_cells": 0,
+    "min_solvable_lag": 5
+   },
+   "analyst_shuffles_rerun": {
+    "n_ge_k4": 88,
+    "undecided_cells": 0
+   }
+  }
+ ],
+ "cell_f_k4": [
+  {
+   "reading": "A",
+   "seed": 0,
+   "configs": 152733447,
+   "full": 0,
+   "best": 9,
+   "at_best": 12,
+   "ge9": 12,
+   "ge10": 0,
+   "mean": 0.912219,
+   "hist": [
+    60262156,
+    57133364,
+    25976149,
+    7523383,
+    1559159,
+    245213,
+    30674,
+    3079,
+    258,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "reading": "B",
+   "seed": 0,
+   "configs": 152733447,
+   "full": 0,
+   "best": 9,
+   "at_best": 8,
+   "ge9": 8,
+   "ge10": 0,
+   "mean": 0.911258,
+   "hist": [
+    60325819,
+    57124888,
+    25941458,
+    7508859,
+    1554518,
+    243910,
+    30645,
+    3085,
+    257,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "reading": "A-variant[] n=4697",
+   "seed": 0,
+   "configs": 38059791,
+   "full": 0,
+   "best": 9,
+   "at_best": 1,
+   "ge9": 1,
+   "ge10": 0,
+   "mean": 0.91036,
+   "hist": [
+    15048228,
+    14228918,
+    6460006,
+    1869129,
+    384974,
+    60204,
+    7500,
+    776,
+    55,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "reading": "A-variant[inverse] n=4727",
+   "seed": 0,
+   "configs": 38302881,
+   "full": 0,
+   "best": 9,
+   "at_best": 4,
+   "ge9": 4,
+   "ge10": 0,
+   "mean": 0.912457,
+   "hist": [
+    15112778,
+    14322047,
+    6517302,
+    1889359,
+    391428,
+    61393,
+    7768,
+    732,
+    70,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "reading": "A-variant[reversed] n=4698",
+   "seed": 0,
+   "configs": 38067894,
+   "full": 0,
+   "best": 9,
+   "at_best": 7,
+   "ge9": 7,
+   "ge10": 0,
+   "mean": 0.914866,
+   "hist": [
+    14973590,
+    14254417,
+    6491618,
+    1884309,
+    393111,
+    62097,
+    7852,
+    825,
+    68,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "reading": "A-variant[inverse reversed] n=4727",
+   "seed": 0,
+   "configs": 38302881,
+   "full": 0,
+   "best": 8,
+   "at_best": 65,
+   "ge9": 0,
+   "ge10": 0,
+   "mean": 0.911196,
+   "hist": [
+    15127560,
+    14327982,
+    6507223,
+    1880586,
+    389646,
+    61519,
+    7554,
+    746,
+    65,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "cell_f_null_my_shuffles": {
+  "best_range": [
+   9,
+   12
+  ],
+  "ge9_mean": 21.8,
+  "ge9_range": [
+   10,
+   42
+  ],
+  "n_shuffles_ge9_le_k4": 2,
+  "mean_matches_null_mean": 0.9256,
+  "n_mean_le_k4": 1
+ },
+ "cell_f_null_analyst_shuffles_rerun": {
+  "best_range": [
+   9,
+   12
+  ],
+  "ge9_mean": 21.815,
+  "ge9_range": [
+   12,
+   33
+  ],
+  "n_ge9_le_k4": 1,
+  "mean_matches_null_mean": 0.9251,
+  "n_mean_le_k4": 3
+ },
+ "agreement": {
+  "k4_cells_crt_vs_analyst": "2016/2016 per-lag verdicts identical to analyst's stated lists",
+  "k4_generic_vs_crt": "2009 decided cells agree, 7 cell-d lags undecided by generic at 1e7 nodes",
+  "analyst_shuffles_per_seed": "4200/4200 per-seed solvable-lag counts identical to analyst autokey.json shuffle_counts",
+  "my_shuffles_generic_vs_crt_vs_python": "per-seed counts identical (generic: a,b,c,e; python: a,b,e-a,e-b)"
+ }
+}

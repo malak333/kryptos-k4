@@ -1,0 +1,11 @@
+# H10-06 adversarial verification, 2026-12-28. Python 3 + numpy 2.5.5 only. Run from this directory.
+shasum -a 256 /Users/michaelnobile/Antigravity/Ciphers/experiments/structural-batch-v2/preregistration.md   # d563c1f8...a52a5b, matches .sha256
+python3 -I sanity.py            # counts (37 alphabets, 4107 tableaux, 37 AP windows, offsets 30..52), enc/table roundtrip, K4 stats, forced pairs, Vig/VB negation, affine classes
+python3 -I null.py 0            # primary null, seeds 1..200 (numpy default_rng(seed).permutation); writes null200.npy, null_result.json (~7 min serial)
+NSH=100 NTXT=8 NRND=12 PROCS=10 python3 -I control.py > control_run.log   # planted control (my own encryption), writes control_result.json
+python3 -I null_ext.py 3000     # extended null seeds 201..3200 (disclosed); writes null_ext.npy, null_ext_result.json
+python3 -I ap5.py               # 5-term APs and tableaux with AP>=2
+python3 -I v6twins.py           # recompute anchor-elimination-v6 periodic-tableau survivors and Vig/VB twin structure
+python3 -I eq_nobean.py         # EQ_total excluding the forced Bean pair 27/65, vs 200-shuffle null
+# Order note: sanity.py printed K4 statistics before the control was run (same deviation the analyst disclosed); no definition was changed afterwards.
+# Aborted runs (discarded): a serial control run (control_run_aborted_serial.log, 4 texts) and a serial 4000-shuffle extended null, both killed for speed.

@@ -1,0 +1,6 @@
+# H10-05 adversarial verification (Python 3 standard library only), run from this directory
+cd /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/H10-05-verify
+python3 run_verify.py 200     # lemma brute force, controls, K4 cells (std/free four-square, two-square lemma), shuffle null -> verify_out.json (~2 min)
+python3 run_ts.py 200         # exact two-square solver: control (V and H planted), K4, shuffle null -> ts_out.json (~25 s)
+python3 control_soundness.py  # 480 planted free four-square texts, solver must never say impossible -> control_soundness.json
+# Note: search order depends on Python set iteration (PYTHONHASHSEED); counts near the node budget can move by 1-2 between runs.

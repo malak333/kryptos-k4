@@ -1,0 +1,15 @@
+# H10-04 exact commands (run from this directory). Build output was kept out of
+# the repo with CARGO_TARGET_DIR; any directory works.
+export CARGO_TARGET_DIR=/private/tmp/claude-501/s/975650578455/scratchpad/h1004-target
+shasum -a 256 ../../../experiments/structural-batch-v2/preregistration.md   # d563c1f8...a5b, matches preregistration.sha256
+(cd h1004 && cargo build --release --offline)
+B=$CARGO_TARGET_DIR/release/h1004
+$B control       control.json                 > control.log      # planted controls, cells a-e (100 trials per cell x sign) and f (12 trials)
+$B autokey       autokey.json 200 2000000000  > autokey.log      # K4 + shuffle seeds 1..200, budget 2e9 nodes per cell
+$B selfkey       selfkey.json 200             > selfkey.log      # cell f, K4 + shuffle seeds 1..200
+$B dump-shuffles shuffled_ciphertexts.json 200                   # the 200 shuffled ciphertexts, for the Python re-check
+$B crosscheck    crosscheck.json 20 20000000  > crosscheck.log   # second solver (plain Z26 backtracking) vs primary, K4 + seeds 1..20
+$B crosscheck    crosscheck_k4only.json 0 2000000000             # same, K4 only, budget 2e9
+python3 independent_check.py autokey.json shuffled_ciphertexts.json > independent_check.json
+python3 make_result.py                                           # writes result.json, prints the summary table
+# run_all.sh runs the same sequence (except crosscheck_k4only).

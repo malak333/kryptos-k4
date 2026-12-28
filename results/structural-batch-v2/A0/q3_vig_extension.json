@@ -1,0 +1,609 @@
+{
+ "impossible": "1-26,31-40,42-52",
+ "solvable": "27-30,41,53-96",
+ "undecided": [],
+ "decided_by_selfenc_rule_after_general_test": "8,11-13,16,18-20,22-24,26,31-33,35-40,44,46-49,51-52",
+ "rows": {
+  "1": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "2": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "3": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "4": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "5": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "6": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "7": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "8": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 25,
+   "other": "T->V",
+   "column": 0
+  },
+  "9": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "10": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "11": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 22,
+   "other": "E->F",
+   "column": 10
+  },
+  "12": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 69,
+   "other": "N->T",
+   "column": 8
+  },
+  "13": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 72,
+   "other": "O->F",
+   "column": 6
+  },
+  "14": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "15": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "16": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 65,
+   "other": "E->Y",
+   "column": 0
+  },
+  "17": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "18": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 69,
+   "other": "N->T",
+   "column": 14
+  },
+  "19": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 71,
+   "other": "L->Z",
+   "column": 13
+  },
+  "20": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 73,
+   "other": "C->P",
+   "column": 12
+  },
+  "21": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "22": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 30,
+   "other": "H->N",
+   "column": 7
+  },
+  "23": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 28,
+   "other": "R->P",
+   "column": 4
+  },
+  "24": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 26,
+   "other": "N->Q",
+   "column": 1
+  },
+  "25": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "26": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 22,
+   "other": "E->F",
+   "column": 21
+  },
+  "27": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "28": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "29": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "30": {
+   "status": "solvable",
+   "alphabet": "TSBNZYXWVURQPOMLKJIHGFEDCA",
+   "key": [
+    24,
+    17,
+    0,
+    1,
+    9,
+    2,
+    19,
+    8,
+    23,
+    16,
+    15,
+    8,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    25,
+    16,
+    9,
+    8,
+    8,
+    24,
+    2,
+    10,
+    10
+   ],
+   "nodes": 4
+  },
+  "31": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 64,
+   "other": "B->N",
+   "column": 1
+  },
+  "32": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 65,
+   "other": "E->Y",
+   "column": 0
+  },
+  "33": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 66,
+   "other": "R->P",
+   "column": 32
+  },
+  "34": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "35": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 68,
+   "other": "I->T",
+   "column": 32
+  },
+  "36": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 69,
+   "other": "N->T",
+   "column": 32
+  },
+  "37": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 70,
+   "other": "C->M",
+   "column": 32
+  },
+  "38": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 71,
+   "other": "L->Z",
+   "column": 32
+  },
+  "39": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 72,
+   "other": "O->F",
+   "column": 32
+  },
+  "40": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 33,
+   "letter": "S",
+   "other_one_based": 73,
+   "other": "C->P",
+   "column": 32
+  },
+  "41": {
+   "status": "solvable",
+   "alphabet": "ALBNSREYTIPGHVMQOCZKXFWUJD",
+   "key": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    1,
+    1,
+    5,
+    12,
+    25,
+    5,
+    23,
+    17,
+    5,
+    19,
+    0,
+    22,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "nodes": 16
+  },
+  "42": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "43": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "44": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 30,
+   "other": "H->N",
+   "column": 29
+  },
+  "45": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "46": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 28,
+   "other": "R->P",
+   "column": 27
+  },
+  "47": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 27,
+   "other": "O->Q",
+   "column": 26
+  },
+  "48": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 26,
+   "other": "N->Q",
+   "column": 25
+  },
+  "49": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 25,
+   "other": "T->V",
+   "column": 24
+  },
+  "50": {
+   "status": "impossible",
+   "stage": "general periodic substitution"
+  },
+  "51": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 23,
+   "other": "A->L",
+   "column": 22
+  },
+  "52": {
+   "status": "impossible",
+   "stage": "self-encryption rule",
+   "self_encrypting_one_based": 74,
+   "letter": "K",
+   "other_one_based": 22,
+   "other": "E->F",
+   "column": 21
+  },
+  "53": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "54": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "55": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "56": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "57": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "58": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "59": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "60": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "61": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "62": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "63": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "64": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "65": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "66": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "67": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "68": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "69": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "70": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "71": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "72": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "73": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "74": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "75": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "76": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "77": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "78": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "79": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "80": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "81": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "82": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "83": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "84": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "85": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "86": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "87": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "88": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "89": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "90": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "91": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "92": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "93": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "94": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "95": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  },
+  "96": {
+   "status": "solvable",
+   "note": "no column holds two anchors"
+  }
+ }
+}

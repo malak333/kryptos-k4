@@ -1,0 +1,34 @@
+{
+ "id": "A0-verify",
+ "verifier_dir": "/Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/A0-verify/",
+ "independent_implementation": "verifier/src/main.rs (Rust, no repo dependency), scripts/facts.py, scripts/q12_uf_stage.py",
+ "control": {
+  "planted_gps": "300/300",
+  "planted_Q1_Q2_each_sign_p1_26": "300/300",
+  "planted_Q1_Q2_each_sign_p27_96": "300/300",
+  "planted_Q3vig_letterDFS": "599/600 accepted, 1 undecided, 0 rejected",
+  "planted_Q3vig_keybranch_budget2e7": "300/300",
+  "planted_Q3vig_keybranch_budget1e5": "288/300 accepted, 12 undecided, 0 rejected",
+  "random_rejection": "see planted_dfs_300.txt and q3k_planted_b1e5.jsonl"
+ },
+ "k4": {
+  "gps_impossible_1_96": "1-7,9-10,14-15,17,21,25,34,42-43,45,50",
+  "gps_untestable": "27-29,53-96",
+  "Q1_impossible_each_sign": "1-12,14-15,17-18,20-22,25,34,36-37,40,42-45,50",
+  "Q2_impossible_each_sign": "1-15,17-18,21-22,25,34-36,41-45,50",
+  "Q3vig_var_impossible": "1-26,31-40,42-52",
+  "Q3vig_var_solvable": "27-30,41,53-96",
+  "undecided": "none",
+  "Q3vig_selfrule_periods": "1-26,31-40,42-52 (identical to the impossible set)",
+  "Q12_unionfind_alone_equals_exact": true,
+  "analyst_Q3_witnesses_30_41_verified": true
+ },
+ "cargo_test_locked": "77 lib + 46 cli_e2e passed, 0 failed",
+ "discrepancies": [
+  "F15/negative-results omit period 50 for general periodic substitution (structural_facts(48) at src/eliminate.rs:1137)",
+  "nit: Bean doc comment on wrong test (src/eliminate.rs:1508-1509)",
+  "nit: route_elimination consistent() 26*48 arrays, debug_assert only (panic, not wrong verdict)",
+  "coverage: inverse(reverse(route)) not generated"
+ ],
+ "novel": "Self-encryption rule alone decides every impossible Q3 Vig/variant cell in 1-96 (not only 1-26); solvable set = complement of rule set; p41 solvable because 74-33=41."
+}

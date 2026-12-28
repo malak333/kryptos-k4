@@ -1,0 +1,506 @@
+{
+ "within m26 r1 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r1 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r2 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r2 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r3 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r3 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r4 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r4 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r5 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r5 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r6 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r6 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r7 linear": {
+  "mean": 0.275,
+  "sd": 0.7066647012551285,
+  "sdsample": 0.7084380157152443,
+  "max": 4,
+  "nonzero": 32,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m26 r7 affine": {
+  "mean": 4.84,
+  "sd": 2.63522295071973,
+  "sdsample": 2.6418358167024802,
+  "max": 15,
+  "nonzero": 193,
+  "ge_obs": 17,
+  "p": 0.08955223880597014
+ },
+ "within m10 r1 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r1 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r2 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r2 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r3 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r3 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r4 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r4 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r5 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r5 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r6 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r6 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r7 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "within m10 r7 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r1 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r1 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r2 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r2 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r3 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r3 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r4 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r4 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r5 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r5 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r6 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r6 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r7 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m26 r7 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r1 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r1 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r2 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r2 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r3 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r3 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r4 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r4 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r5 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r5 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r6 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r6 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r7 linear": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ },
+ "single m10 r7 affine": {
+  "mean": 0,
+  "sd": 0.0,
+  "sdsample": 0.0,
+  "max": 0,
+  "nonzero": 0,
+  "ge_obs": 200,
+  "p": 1.0
+ }
+}

@@ -1,0 +1,201 @@
+cell	class	cyc_pass	coll_pass	fit	undecided	fit_hash
+m=10 L=2	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=2	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=2	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=2	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=2	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=2	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=2	G3 vigenere	1	0	0	0	cbf29ce484222325
+m=10 L=2	G3 beaufort	1	0	0	0	cbf29ce484222325
+m=10 L=2	G3 variant	1	0	0	0	cbf29ce484222325
+m=10 L=2	G4 vigenere	1	0	0	0	cbf29ce484222325
+m=10 L=2	G4 beaufort	1	0	0	0	cbf29ce484222325
+m=10 L=2	G4 variant	1	0	0	0	cbf29ce484222325
+m=10 L=2	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.0s)
+m=10 L=3	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=3	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=3	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=3	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=3	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=3	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=3	G3 vigenere	1	0	0	0	cbf29ce484222325
+m=10 L=3	G3 beaufort	1	0	0	0	cbf29ce484222325
+m=10 L=3	G3 variant	1	0	0	0	cbf29ce484222325
+m=10 L=3	G4 vigenere	8	0	0	0	cbf29ce484222325
+m=10 L=3	G4 beaufort	8	0	0	0	cbf29ce484222325
+m=10 L=3	G4 variant	8	0	0	0	cbf29ce484222325
+m=10 L=3	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.0s)
+m=10 L=4	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=4	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=4	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=4	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=4	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=4	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=4	G3 vigenere	10	0	0	0	cbf29ce484222325
+m=10 L=4	G3 beaufort	2	0	0	0	cbf29ce484222325
+m=10 L=4	G3 variant	10	0	0	0	cbf29ce484222325
+m=10 L=4	G4 vigenere	62	3	3	0	bc1db38597d4e07a
+m=10 L=4	G4 beaufort	62	3	3	0	bc1db38597d4e07a
+m=10 L=4	G4 variant	62	3	3	0	bc1db38597d4e07a
+m=10 L=4	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.0s)
+m=10 L=4	G4vig fit window [6, 7, 4, 3]
+m=10 L=4	G4vig fit window [7, 1, 5, 0]
+m=10 L=4	G4vig fit window [9, 7, 5, 0]
+m=10 L=5	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=5	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=5	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=5	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=5	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=5	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=5	G3 vigenere	4	0	0	0	cbf29ce484222325
+m=10 L=5	G3 beaufort	17	0	0	0	cbf29ce484222325
+m=10 L=5	G3 variant	4	0	0	0	cbf29ce484222325
+m=10 L=5	G4 vigenere	670	39	39	0	69732e4e81683cc9
+m=10 L=5	G4 beaufort	670	39	39	0	69732e4e81683cc9
+m=10 L=5	G4 variant	670	39	39	0	69732e4e81683cc9
+m=10 L=5	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.0s)
+m=10 L=5	G4vig fit window [0, 6, 3, 9, 9]
+m=10 L=5	G4vig fit window [0, 8, 7, 4, 5]
+m=10 L=5	G4vig fit window [0, 8, 7, 9, 5]
+m=10 L=5	G4vig fit window [0, 8, 9, 7, 7]
+m=10 L=5	G4vig fit window [1, 0, 3, 5, 3]
+m=10 L=5	G4vig fit window [1, 0, 6, 2, 6]
+m=10 L=5	G4vig fit window [1, 0, 6, 7, 6]
+m=10 L=5	G4vig fit window [1, 4, 4, 7, 8]
+m=10 L=5	G4vig fit window [1, 8, 6, 8, 4]
+m=10 L=5	G4vig fit window [2, 0, 6, 5, 6]
+m=10 L=5	G4vig fit window [2, 6, 5, 8, 1]
+m=10 L=5	G4vig fit window [3, 0, 4, 5, 4]
+m=10 L=5	G4vig fit window [3, 2, 2, 1, 4]
+m=10 L=5	G4vig fit window [3, 2, 4, 9, 6]
+m=10 L=5	G4vig fit window [4, 0, 7, 5, 7]
+m=10 L=5	G4vig fit window [4, 2, 3, 3, 5]
+m=10 L=5	G4vig fit window [4, 2, 5, 6, 7]
+m=10 L=5	G4vig fit window [5, 2, 7, 7, 9]
+m=10 L=5	G4vig fit window [5, 4, 7, 6, 1]
+m=10 L=5	G4vig fit window [5, 4, 9, 9, 3]
+m=10 L=5	G4vig fit window [5, 6, 3, 9, 9]
+m=10 L=5	G4vig fit window [5, 8, 9, 7, 7]
+m=10 L=5	G4vig fit window [6, 0, 3, 5, 3]
+m=10 L=5	G4vig fit window [6, 6, 3, 2, 9]
+m=10 L=5	G4vig fit window [6, 8, 5, 4, 3]
+m=10 L=5	G4vig fit window [6, 8, 7, 7, 5]
+m=10 L=5	G4vig fit window [7, 0, 6, 5, 6]
+m=10 L=5	G4vig fit window [7, 2, 2, 8, 4]
+m=10 L=5	G4vig fit window [7, 2, 4, 1, 6]
+m=10 L=5	G4vig fit window [7, 2, 4, 6, 6]
+m=10 L=5	G4vig fit window [7, 8, 6, 1, 4]
+m=10 L=5	G4vig fit window [7, 8, 8, 9, 6]
+m=10 L=5	G4vig fit window [8, 0, 4, 5, 4]
+m=10 L=5	G4vig fit window [8, 4, 5, 2, 9]
+m=10 L=5	G4vig fit window [9, 0, 4, 3, 4]
+m=10 L=5	G4vig fit window [9, 0, 4, 8, 4]
+m=10 L=5	G4vig fit window [9, 0, 7, 5, 7]
+m=10 L=5	G4vig fit window [9, 4, 8, 7, 2]
+m=10 L=5	G4vig fit window [9, 6, 6, 3, 2]
+m=10 L=6	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=6	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=6	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=6	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=6	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=6	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=6	G3 vigenere	55	0	0	0	cbf29ce484222325
+m=10 L=6	G3 beaufort	127	0	0	0	cbf29ce484222325
+m=10 L=6	G3 variant	55	0	0	0	cbf29ce484222325
+m=10 L=6	G4 vigenere	6700	412	412	0	5859b0b3eb25df44
+m=10 L=6	G4 beaufort	6700	412	412	0	5859b0b3eb25df44
+m=10 L=6	G4 variant	6700	412	412	0	5859b0b3eb25df44
+m=10 L=6	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.3s)
+m=10 L=7	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=7	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=7	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=7	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=7	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=7	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=7	G3 vigenere	550	0	0	0	cbf29ce484222325
+m=10 L=7	G3 beaufort	1341	0	0	0	cbf29ce484222325
+m=10 L=7	G3 variant	550	0	0	0	cbf29ce484222325
+m=10 L=7	G4 vigenere	67000	3834	3834	0	ee1dc40b3a867d72
+m=10 L=7	G4 beaufort	67000	3834	3834	0	ee1dc40b3a867d72
+m=10 L=7	G4 variant	67000	3834	3834	0	ee1dc40b3a867d72
+m=10 L=7	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(2.8s)
+m=10 L=8	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=8	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=8	G1 variant	0	0	0	0	cbf29ce484222325
+m=10 L=8	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=10 L=8	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=10 L=8	G2 variant	0	0	0	0	cbf29ce484222325
+m=10 L=8	G3 vigenere	5500	0	0	0	cbf29ce484222325
+m=10 L=8	G3 beaufort	12520	0	0	0	cbf29ce484222325
+m=10 L=8	G3 variant	5500	0	0	0	cbf29ce484222325
+m=10 L=8	G4 vigenere	670000	41178	41178	0	e0f3b7c91b6f37c8
+m=10 L=8	G4 beaufort	670000	41178	41178	0	e0f3b7c91b6f37c8
+m=10 L=8	G4 variant	670000	41178	41178	0	e0f3b7c91b6f37c8
+m=10 L=8	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(37.3s)
+m=26 L=2	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=2	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=2	G1 variant	0	0	0	0	cbf29ce484222325
+m=26 L=2	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=2	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=2	G2 variant	0	0	0	0	cbf29ce484222325
+m=26 L=2	G3 vigenere	1	0	0	0	cbf29ce484222325
+m=26 L=2	G3 beaufort	1	0	0	0	cbf29ce484222325
+m=26 L=2	G3 variant	1	0	0	0	cbf29ce484222325
+m=26 L=2	G4 vigenere	1	0	0	0	cbf29ce484222325
+m=26 L=2	G4 beaufort	1	0	0	0	cbf29ce484222325
+m=26 L=2	G4 variant	1	0	0	0	cbf29ce484222325
+m=26 L=2	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.0s)
+m=26 L=3	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=3	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=3	G1 variant	0	0	0	0	cbf29ce484222325
+m=26 L=3	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=3	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=3	G2 variant	0	0	0	0	cbf29ce484222325
+m=26 L=3	G3 vigenere	1	0	0	0	cbf29ce484222325
+m=26 L=3	G3 beaufort	1	0	0	0	cbf29ce484222325
+m=26 L=3	G3 variant	1	0	0	0	cbf29ce484222325
+m=26 L=3	G4 vigenere	26	0	0	0	cbf29ce484222325
+m=26 L=3	G4 beaufort	26	0	0	0	cbf29ce484222325
+m=26 L=3	G4 variant	26	0	0	0	cbf29ce484222325
+m=26 L=3	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.0s)
+m=26 L=4	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=4	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=4	G1 variant	0	0	0	0	cbf29ce484222325
+m=26 L=4	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=4	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=4	G2 variant	0	0	0	0	cbf29ce484222325
+m=26 L=4	G3 vigenere	4	0	0	0	cbf29ce484222325
+m=26 L=4	G3 beaufort	52	0	0	0	cbf29ce484222325
+m=26 L=4	G3 variant	4	0	0	0	cbf29ce484222325
+m=26 L=4	G4 vigenere	676	0	0	0	cbf29ce484222325
+m=26 L=4	G4 beaufort	676	0	0	0	cbf29ce484222325
+m=26 L=4	G4 variant	676	0	0	0	cbf29ce484222325
+m=26 L=4	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(0.1s)
+m=26 L=5	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=5	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=5	G1 variant	0	0	0	0	cbf29ce484222325
+m=26 L=5	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=5	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=5	G2 variant	0	0	0	0	cbf29ce484222325
+m=26 L=5	G3 vigenere	26	0	0	0	cbf29ce484222325
+m=26 L=5	G3 beaufort	338	0	0	0	cbf29ce484222325
+m=26 L=5	G3 variant	26	0	0	0	cbf29ce484222325
+m=26 L=5	G4 vigenere	17576	4860	4860	0	4b52dbefe53e9fed
+m=26 L=5	G4 beaufort	17576	4860	4860	0	4b52dbefe53e9fed
+m=26 L=5	G4 variant	17576	4860	4860	0	4b52dbefe53e9fed
+m=26 L=5	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(4.3s)
+m=26 L=5	G4 unit-closed: true
+m=26 L=6	G1 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=6	G1 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=6	G1 variant	0	0	0	0	cbf29ce484222325
+m=26 L=6	G2 vigenere	0	0	0	0	cbf29ce484222325
+m=26 L=6	G2 beaufort	0	0	0	0	cbf29ce484222325
+m=26 L=6	G2 variant	0	0	0	0	cbf29ce484222325
+m=26 L=6	G3 vigenere	676	0	0	0	cbf29ce484222325
+m=26 L=6	G3 beaufort	8788	0	0	0	cbf29ce484222325
+m=26 L=6	G3 variant	676	0	0	0	cbf29ce484222325
+m=26 L=6	G4 vigenere	456976	137952	137952	0	f51330a38b90030d
+m=26 L=6	G4 beaufort	456976	137952	137952	0	f51330a38b90030d
+m=26 L=6	G4 variant	456976	137952	137952	0	f51330a38b90030d
+m=26 L=6	EQUIV G1beau=var:true G2vig=beau:true G3vig=var:true G4vig=beau:true G4vig=var:true	(95.5s)
+m=26 L=6	G4 unit-closed: true

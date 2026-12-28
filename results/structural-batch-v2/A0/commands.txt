@@ -1,0 +1,19 @@
+# A0 independent audit (structural-batch-v2). Run from the repo root unless noted.
+# Prereg hash check (unchanged): d563c1f8faf4d467949621b8176bbc798823dd5b83cbe5db3527b5efa6552a5b
+shasum -a 256 experiments/structural-batch-v2/preregistration.md
+
+# 1. Repo test suite
+cargo test --locked > results/structural-batch-v2/A0/cargo_test.log 2>&1      # 77 lib + 46 cli_e2e passed
+
+# 2. Fresh-code audit (no repo imports): data, F15 facts, general periodic 1..96,
+#    Quagmire I/II exact (3 signs, 1..96), Q-III Vig period-24 proof, controls, 200-shuffle null
+cd results/structural-batch-v2/A0
+python3 -I audit.py /Users/michaelnobile/Antigravity/Ciphers/results/structural-batch-v2/A0   # writes audit_python.json (<1 s)
+
+# 3. Q-III Vigenere / variant Beaufort, every period 1..96 (fresh code; imports only ./audit.py)
+python3 -I q3_vig_extension.py                                                           # writes q3_vig_extension.json
+# planted control for its search (periods 30/41) and random-ciphertext rejection at 41:
+#   inline script recorded in q3_vig_control.txt (seed random.Random(7), 200 plants, 200 random ct, budget 2e5 nodes)
+
+# 4. Cross-check only (repo's own functions over periods the repo never ran; not used to derive anything)
+cd repo_crosscheck && cargo build --release && ./target/release/a0-repo-crosscheck > crosscheck_output.txt

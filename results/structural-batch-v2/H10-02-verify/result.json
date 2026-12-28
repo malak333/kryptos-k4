@@ -1,0 +1,26 @@
+{
+  "id": "H10-02",
+  "role": "adversarial verifier",
+  "overall": "confirmed",
+  "independent_implementation": "v02/src/main.rs (written from the prereg before reading the analyst code; own alphabets, signs, RREF mod p, single-stream enumeration per prime, brute force, planted control, null)",
+  "k4": {
+    "within_m26_linear_r1_7": [0,0,0,0,0,0,0],
+    "within_m26_affine_r1_7": [0,0,0,0,0,0,9],
+    "within_m10_all": 0,
+    "single_m26_all": 0,
+    "single_m10_all": 0,
+    "undecided_cells": 0,
+    "r7_affine_fits": ["vig/var pt=scheidt ct=clock (1 sol)", "vig/var pt=scheidt ct=berlinwall (1)", "vig/var pt=berlin ct=tutankhamun (1)", "beau pt=worldclock ct=digetal (1)", "vig/var pt=magnetic ct=standard (2)"],
+    "r7_affine_a7_values": {"scheidt/clock": 16, "scheidt/berlinwall": 23, "berlin/tutankhamun": 13, "worldclock/digetal": 1, "magnetic/standard": [3, 16]},
+    "max_digit_anchors": 18,
+    "tableaux_all_24_digits": 0
+  },
+  "null": {
+    "within_m26_r7_linear": {"mean": 0.275, "sd": 0.708, "max": 4},
+    "within_m26_r7_affine": {"mean": 4.84, "sd": 2.642, "max": 15, "ge_9": 17, "p_plus_one": 0.0896},
+    "all_other_cells": "0 in all 200 shuffles",
+    "per_seed_agreement_with_analyst": "11200 of 11200 (56 cells x 200 seeds) identical"
+  },
+  "control": {"planted_accepted": "5600/5600", "other_accept_rate_max": 1.403e-3, "other_nontwin_rate_max": 1.23e-3, "seed": 424242},
+  "brute_force": {"tableau_level_comparisons": 591408, "mismatches": 0, "positive_fits": 63}
+}
